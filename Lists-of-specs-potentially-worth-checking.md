@@ -1,3 +1,4737 @@
+
+# Analyzing features in `web-features`
+
+Features in `web-features` reference BCD keys (and/or specs directly). BCD keys can be used to collect a list of W3C specs that define concepts that compose a given feature.
+Comparing the Baseline status of the feature with the status of these specs on the [W3C Recommendation track](https://www.w3.org/2023/Process-20231103/#rec-track) yields the following lists of specs that may be worth looking into.
+
+
+## Late incubations?
+
+W3C specs that are still in incubation and that define well-supported features.
+
+<details>
+    <summary>Specs linked to Baseline high features (21)</summary>
+
+- [compositing-2](https://drafts.csswg.org/compositing-2/) is referenced by BCD keys used to define feature `background-blend-mode`:
+  - [`css.properties.background-blend-mode`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-blend-mode)
+  - [`css.types.blend-mode`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/blend-mode)
+- [compositing-2](https://drafts.csswg.org/compositing-2/) is referenced by BCD keys used to define feature `isolation`:
+  - [`css.properties.isolation`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/isolation)
+- [compositing-2](https://drafts.csswg.org/compositing-2/) is referenced by BCD keys used to define feature `mix-blend-mode`:
+  - [`css.properties.mix-blend-mode`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mix-blend-mode)
+  - `css.properties.mix-blend-mode.plus-darker`
+  - `css.properties.mix-blend-mode.plus-lighter`
+  - `css.properties.mix-blend-mode.svg_elements`
+- [css-shadow-1](https://drafts.csswg.org/css-shadow-1/) is referenced by BCD keys used to define feature `host`:
+  - [`css.selectors.host`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
+  - [`css.selectors.hostfunction`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host_function)
+- [css-shadow-1](https://drafts.csswg.org/css-shadow-1/) is referenced by BCD keys used to define feature `shadow-parts`:
+  - [`api.Element.part`](https://developer.mozilla.org/docs/Web/API/Element/part)
+  - [`css.selectors.part`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
+  - [`html.global_attributes.exportparts`](https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/exportparts)
+  - [`html.global_attributes.part`](https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/part)
+- [css-shadow-1](https://drafts.csswg.org/css-shadow-1/) is referenced by BCD keys used to define feature `slot`:
+  - [`css.selectors.slotted`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
+- [entries-api](https://wicg.github.io/entries-api/) is referenced by BCD keys used to define feature `input-file-multiple`:
+  - [`api.HTMLInputElement.webkitEntries`](https://developer.mozilla.org/docs/Web/API/HTMLInputElement/webkitEntries)
+- [file-system-access](https://wicg.github.io/file-system-access/) is referenced by BCD keys used to define feature `draganddrop`:
+  - [`api.DataTransferItem.getAsFileSystemHandle`](https://developer.mozilla.org/docs/Web/API/DataTransferItem/getAsFileSystemHandle)
+- [gamepad-extensions](https://w3c.github.io/gamepad/extensions.html) is referenced by BCD keys used to define feature `gamepad`:
+  - [`api.Gamepad`](https://developer.mozilla.org/docs/Web/API/Gamepad)
+- [media-playback-quality](https://w3c.github.io/media-playback-quality/) is referenced by BCD keys used to define feature `media-playback-quality`:
+  - [`api.HTMLVideoElement.getVideoPlaybackQuality`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/getVideoPlaybackQuality)
+  - [`api.VideoPlaybackQuality`](https://developer.mozilla.org/docs/Web/API/VideoPlaybackQuality)
+  - [`api.VideoPlaybackQuality.creationTime`](https://developer.mozilla.org/docs/Web/API/VideoPlaybackQuality/creationTime)
+  - [`api.VideoPlaybackQuality.droppedVideoFrames`](https://developer.mozilla.org/docs/Web/API/VideoPlaybackQuality/droppedVideoFrames)
+  - [`api.VideoPlaybackQuality.totalVideoFrames`](https://developer.mozilla.org/docs/Web/API/VideoPlaybackQuality/totalVideoFrames)
+- [permissions-request](https://wicg.github.io/permissions-request/) is referenced by BCD keys used to define feature `permissions`:
+  - `api.Permissions.request`
+- [png-4](https://w3c.github.io/png/) is referenced by BCD keys used to define feature `png`:
+  - [`mediatypes.image.png`](https://developer.mozilla.org/docs/Web/Media/Guides/Formats/Image_types#png_portable_network_graphics)
+  - `mediatypes.image.png.animation`
+- [speech-api](https://webaudio.github.io/web-speech-api/) is referenced by BCD keys used to define feature `speech-synthesis`:
+  - [`api.SpeechSynthesis`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis)
+  - [`api.SpeechSynthesis.cancel`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/cancel)
+  - [`api.SpeechSynthesis.getVoices`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/getVoices)
+  - [`api.SpeechSynthesis.pause`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/pause)
+  - [`api.SpeechSynthesis.paused`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/paused)
+  - [`api.SpeechSynthesis.pending`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/pending)
+  - [`api.SpeechSynthesis.resume`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/resume)
+  - [`api.SpeechSynthesis.speak`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/speak)
+  - [`api.SpeechSynthesis.speaking`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/speaking)
+  - [`api.SpeechSynthesis.voiceschanged_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesis/voiceschanged_event)
+  - [`api.SpeechSynthesisErrorEvent`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisErrorEvent)
+  - [`api.SpeechSynthesisErrorEvent.SpeechSynthesisErrorEvent`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisErrorEvent/SpeechSynthesisErrorEvent)
+  - [`api.SpeechSynthesisErrorEvent.error`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisErrorEvent/error)
+  - [`api.SpeechSynthesisEvent`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent)
+  - [`api.SpeechSynthesisEvent.SpeechSynthesisEvent`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent/SpeechSynthesisEvent)
+  - [`api.SpeechSynthesisEvent.charIndex`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent/charIndex)
+  - [`api.SpeechSynthesisEvent.charLength`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent/charLength)
+  - [`api.SpeechSynthesisEvent.elapsedTime`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent/elapsedTime)
+  - [`api.SpeechSynthesisEvent.name`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent/name)
+  - [`api.SpeechSynthesisEvent.utterance`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisEvent/utterance)
+  - [`api.SpeechSynthesisUtterance`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance)
+  - [`api.SpeechSynthesisUtterance.SpeechSynthesisUtterance`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/SpeechSynthesisUtterance)
+  - [`api.SpeechSynthesisUtterance.boundary_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/boundary_event)
+  - [`api.SpeechSynthesisUtterance.end_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/end_event)
+  - [`api.SpeechSynthesisUtterance.error_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/error_event)
+  - [`api.SpeechSynthesisUtterance.lang`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/lang)
+  - [`api.SpeechSynthesisUtterance.mark_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/mark_event)
+  - [`api.SpeechSynthesisUtterance.pause_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/pause_event)
+  - [`api.SpeechSynthesisUtterance.pitch`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/pitch)
+  - [`api.SpeechSynthesisUtterance.rate`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/rate)
+  - [`api.SpeechSynthesisUtterance.resume_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/resume_event)
+  - [`api.SpeechSynthesisUtterance.start_event`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/start_event)
+  - [`api.SpeechSynthesisUtterance.text`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/text)
+  - [`api.SpeechSynthesisUtterance.voice`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/voice)
+  - [`api.SpeechSynthesisUtterance.volume`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisUtterance/volume)
+  - [`api.SpeechSynthesisVoice`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisVoice)
+  - [`api.SpeechSynthesisVoice.default`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisVoice/default)
+  - [`api.SpeechSynthesisVoice.lang`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisVoice/lang)
+  - [`api.SpeechSynthesisVoice.localService`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisVoice/localService)
+  - [`api.SpeechSynthesisVoice.name`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisVoice/name)
+  - [`api.SpeechSynthesisVoice.voiceURI`](https://developer.mozilla.org/docs/Web/API/SpeechSynthesisVoice/voiceURI)
+  - [`api.Window.speechSynthesis`](https://developer.mozilla.org/docs/Web/API/Window/speechSynthesis)
+- [storage-access](https://privacycg.github.io/storage-access/) is referenced by BCD keys used to define feature `storage-access`:
+  - [`api.Document.hasStorageAccess`](https://developer.mozilla.org/docs/Web/API/Document/hasStorageAccess)
+  - [`api.Document.requestStorageAccess`](https://developer.mozilla.org/docs/Web/API/Document/requestStorageAccess)
+  - `api.Permissions.permission_storage-access`
+  - `html.elements.iframe.allow.storage-access`
+  - [`http.headers.Permissions-Policy.storage-access`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/storage-access)
+- [svg-animations](https://svgwg.org/specs/animations/) is referenced by BCD keys used to define feature `smil-svg-animations`:
+  - [`api.SVGAnimateElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimateElement)
+  - [`api.SVGAnimateMotionElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimateMotionElement)
+  - [`api.SVGAnimateTransformElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimateTransformElement)
+  - [`api.SVGAnimationElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement)
+  - [`api.SVGAnimationElement.beginElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/beginElement)
+  - [`api.SVGAnimationElement.beginElementAt`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/beginElementAt)
+  - [`api.SVGAnimationElement.endElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/endElement)
+  - [`api.SVGAnimationElement.endElementAt`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/endElementAt)
+  - [`api.SVGAnimationElement.getCurrentTime`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/getCurrentTime)
+  - [`api.SVGAnimationElement.getSimpleDuration`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/getSimpleDuration)
+  - [`api.SVGAnimationElement.getStartTime`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/getStartTime)
+  - [`api.SVGAnimationElement.targetElement`](https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/targetElement)
+  - [`api.SVGSVGElement.animationsPaused`](https://developer.mozilla.org/docs/Web/API/SVGSVGElement/animationsPaused)
+  - [`api.SVGSVGElement.pauseAnimations`](https://developer.mozilla.org/docs/Web/API/SVGSVGElement/pauseAnimations)
+  - [`api.SVGSVGElement.unpauseAnimations`](https://developer.mozilla.org/docs/Web/API/SVGSVGElement/unpauseAnimations)
+  - [`api.TimeEvent`](https://developer.mozilla.org/docs/Web/API/TimeEvent)
+  - [`api.TimeEvent.detail`](https://developer.mozilla.org/docs/Web/API/TimeEvent/detail)
+  - [`api.TimeEvent.initTimeEvent`](https://developer.mozilla.org/docs/Web/API/TimeEvent/initTimeEvent)
+  - [`api.TimeEvent.view`](https://developer.mozilla.org/docs/Web/API/TimeEvent/view)
+  - [`svg.elements.animate`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/animate)
+  - `svg.elements.animate.attributeName`
+  - [`svg.elements.animate.dur`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/dur)
+  - [`svg.elements.animate.fill`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/fill)
+  - [`svg.elements.animate.from`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/from)
+  - [`svg.elements.animate.href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/href)
+  - [`svg.elements.animate.repeatCount`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/repeatCount)
+  - `svg.elements.animate.to`
+  - [`svg.elements.animateMotion`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/animateMotion)
+  - `svg.elements.animateMotion.calcMode`
+  - [`svg.elements.animateMotion.fill`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/fill)
+  - [`svg.elements.animateMotion.href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/href)
+  - [`svg.elements.animateMotion.keyPoints`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/keyPoints)
+  - `svg.elements.animateMotion.origin`
+  - `svg.elements.animateMotion.path`
+  - [`svg.elements.animateMotion.rotate`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/rotate)
+  - [`svg.elements.animateTransform`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/animateTransform)
+  - [`svg.elements.animateTransform.by`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/by)
+  - [`svg.elements.animateTransform.fill`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/fill)
+  - `svg.elements.animateTransform.from`
+  - [`svg.elements.animateTransform.href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/href)
+  - `svg.elements.animateTransform.to`
+  - `svg.elements.animateTransform.type`
+- [svg-animations](https://svgwg.org/specs/animations/) is referenced by BCD keys used to define feature `svg`:
+  - [`api.SVGMPathElement`](https://developer.mozilla.org/docs/Web/API/SVGMPathElement)
+  - [`api.SVGSVGElement.getCurrentTime`](https://developer.mozilla.org/docs/Web/API/SVGSVGElement/getCurrentTime)
+  - [`api.SVGSVGElement.setCurrentTime`](https://developer.mozilla.org/docs/Web/API/SVGSVGElement/setCurrentTime)
+  - [`api.SVGSetElement`](https://developer.mozilla.org/docs/Web/API/SVGSetElement)
+  - [`svg.elements.mpath`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/mpath)
+  - [`svg.elements.mpath.href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/href)
+  - [`svg.elements.set`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/set)
+  - [`svg.elements.set.fill`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/fill)
+  - [`svg.elements.set.href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/href)
+  - `svg.elements.set.to`
+  - [`svg.elements.text.rotate`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/rotate)
+- [user-preference-media-features-headers](https://wicg.github.io/user-preference-media-features-headers/) is referenced by BCD keys used to define feature `prefers-color-scheme`:
+  - [`http.headers.Sec-CH-Prefers-Color-Scheme`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Prefers-Color-Scheme)
+- [user-preference-media-features-headers](https://wicg.github.io/user-preference-media-features-headers/) is referenced by BCD keys used to define feature `prefers-reduced-motion`:
+  - [`http.headers.Sec-CH-Prefers-Reduced-Motion`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-CH-Prefers-Reduced-Motion)
+- [wasm-js-api-2-fork-exception-handling](https://webassembly.github.io/exception-handling/js-api/) is referenced by BCD keys used to define feature `wasm-exception-handling`:
+  - [`webassembly.api.Exception`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Exception)
+  - [`webassembly.api.Exception.Exception`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Exception/Exception)
+  - [`webassembly.api.Exception.getArg`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Exception/getArg)
+  - [`webassembly.api.Exception.is`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Exception/is)
+  - [`webassembly.api.Tag`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Tag)
+  - [`webassembly.api.Tag.Tag`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Tag/Tag)
+  - [`webassembly.api.Tag.type`](https://developer.mozilla.org/docs/WebAssembly/Reference/JavaScript_interface/Tag/type)
+- [wasm-js-api-2-fork-threads](https://webassembly.github.io/threads/js-api/) is referenced by BCD keys used to define feature `wasm-threads`:
+  - `webassembly.api.Memory.Memory.shared`
+- [webcrypto-secure-curves](https://wicg.github.io/webcrypto-secure-curves/) is referenced by BCD keys used to define feature `web-cryptography`:
+  - `api.SubtleCrypto.deriveBits.x25519`
+  - `api.SubtleCrypto.deriveKey.x25519`
+  - `api.SubtleCrypto.exportKey.ed25519`
+  - `api.SubtleCrypto.exportKey.x25519`
+  - `api.SubtleCrypto.generateKey.ed25519`
+  - `api.SubtleCrypto.generateKey.x25519`
+  - `api.SubtleCrypto.importKey.ed25519`
+  - `api.SubtleCrypto.importKey.x25519`
+  - `api.SubtleCrypto.sign.ed25519`
+  - `api.SubtleCrypto.verify.ed25519`
+</details>
+  
+<details>
+    <summary>Specs linked to Baseline low features (6)</summary>
+
+- [css-shapes-2](https://drafts.csswg.org/css-shapes-2/) is referenced by BCD keys used to define feature `shape-function`:
+  - [`css.types.basic-shape.shape`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/shape)
+- [entries-api](https://wicg.github.io/entries-api/) is referenced by BCD keys used to define feature `input-file-webkitdirectory`:
+  - [`api.File.webkitRelativePath`](https://developer.mozilla.org/docs/Web/API/File/webkitRelativePath)
+  - [`api.HTMLInputElement.webkitdirectory`](https://developer.mozilla.org/docs/Web/API/HTMLInputElement/webkitdirectory)
+  - `html.elements.input.webkitdirectory`
+- [filter-effects-2](https://drafts.csswg.org/filter-effects-2/) is referenced by BCD keys used to define feature `backdrop-filter`:
+  - [`css.properties.backdrop-filter`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backdrop-filter)
+- [scroll-to-text-fragment](https://wicg.github.io/scroll-to-text-fragment/) is referenced by BCD keys used to define feature `scroll-to-text-fragment`:
+  - [`api.Document.fragmentDirective`](https://developer.mozilla.org/docs/Web/API/Document/fragmentDirective)
+  - [`api.FragmentDirective`](https://developer.mozilla.org/docs/Web/API/FragmentDirective)
+- [video-rvfc](https://wicg.github.io/video-rvfc/) is referenced by BCD keys used to define feature `request-video-frame-callback`:
+  - [`api.HTMLVideoElement.cancelVideoFrameCallback`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/cancelVideoFrameCallback)
+  - [`api.HTMLVideoElement.requestVideoFrameCallback`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback)
+- [wasm-core-2-fork-gc](https://webassembly.github.io/gc/core/bikeshed/) is referenced by BCD keys used to define feature `wasm-garbage-collection`:
+  - `webassembly.garbage-collection`
+</details>
+  
+<details>
+    <summary>Specs linked to supported-though-not-yet-Baseline features (6)</summary>
+
+- [crash-reporting](https://wicg.github.io/crash-reporting/) is referenced by BCD keys used to define feature `reporting-crashes`:
+  - `http.headers.Reporting-Endpoints.crash-reporting`
+- [document-picture-in-picture](https://wicg.github.io/document-picture-in-picture/) is referenced by BCD keys used to define feature `document-picture-in-picture`:
+  - [`api.DocumentPictureInPicture`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPicture)
+  - [`api.DocumentPictureInPicture.enter_event`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPicture/enter_event)
+  - [`api.DocumentPictureInPicture.requestWindow`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPicture/requestWindow)
+  - `api.DocumentPictureInPicture.requestWindow.option_disallowReturnToOpener`
+  - `api.DocumentPictureInPicture.requestWindow.option_preferInitialWindowPlacement`
+  - [`api.DocumentPictureInPicture.window`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPicture/window)
+  - [`api.DocumentPictureInPictureEvent`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPictureEvent)
+  - [`api.DocumentPictureInPictureEvent.DocumentPictureInPictureEvent`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPictureEvent/DocumentPictureInPictureEvent)
+  - [`api.DocumentPictureInPictureEvent.window`](https://developer.mozilla.org/docs/Web/API/DocumentPictureInPictureEvent/window)
+  - [`api.Window.documentPictureInPicture`](https://developer.mozilla.org/docs/Web/API/Window/documentPictureInPicture)
+- [gamepad-extensions](https://w3c.github.io/gamepad/extensions.html) is referenced by BCD keys used to define feature `gamepad-haptics`:
+  - [`api.Gamepad.hapticActuators`](https://developer.mozilla.org/docs/Web/API/Gamepad/hapticActuators)
+  - [`api.GamepadHapticActuator.pulse`](https://developer.mozilla.org/docs/Web/API/GamepadHapticActuator/pulse)
+- [prefetch](https://wicg.github.io/nav-speculation/prefetch.html) is referenced by BCD keys used to define feature `link-rel-prefetch`:
+  - [`http.headers.Sec-Purpose`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Purpose)
+  - `http.headers.Sec-Purpose.prefetch`
+- [scheduling-apis](https://wicg.github.io/scheduling-apis/) is referenced by BCD keys used to define feature `scheduler`:
+  - [`api.Scheduler`](https://developer.mozilla.org/docs/Web/API/Scheduler)
+  - [`api.Scheduler.postTask`](https://developer.mozilla.org/docs/Web/API/Scheduler/postTask)
+  - [`api.Scheduler.yield`](https://developer.mozilla.org/docs/Web/API/Scheduler/yield)
+  - [`api.TaskController`](https://developer.mozilla.org/docs/Web/API/TaskController)
+  - [`api.TaskController.TaskController`](https://developer.mozilla.org/docs/Web/API/TaskController/TaskController)
+  - [`api.TaskController.setPriority`](https://developer.mozilla.org/docs/Web/API/TaskController/setPriority)
+  - [`api.TaskPriorityChangeEvent`](https://developer.mozilla.org/docs/Web/API/TaskPriorityChangeEvent)
+  - [`api.TaskPriorityChangeEvent.TaskPriorityChangeEvent`](https://developer.mozilla.org/docs/Web/API/TaskPriorityChangeEvent/TaskPriorityChangeEvent)
+  - [`api.TaskPriorityChangeEvent.previousPriority`](https://developer.mozilla.org/docs/Web/API/TaskPriorityChangeEvent/previousPriority)
+  - [`api.TaskSignal`](https://developer.mozilla.org/docs/Web/API/TaskSignal)
+  - [`api.TaskSignal.any_static`](https://developer.mozilla.org/docs/Web/API/TaskSignal/any_static)
+  - [`api.TaskSignal.priority`](https://developer.mozilla.org/docs/Web/API/TaskSignal/priority)
+  - [`api.TaskSignal.prioritychange_event`](https://developer.mozilla.org/docs/Web/API/TaskSignal/prioritychange_event)
+  - [`api.scheduler`](https://developer.mozilla.org/docs/Web/API/Window/scheduler)
+- [web-otp](https://wicg.github.io/web-otp/) is referenced by BCD keys used to define feature `web-otp`:
+  - `api.CredentialsContainer.get.otp_option`
+  - [`api.OTPCredential`](https://developer.mozilla.org/docs/Web/API/OTPCredential)
+  - [`api.OTPCredential.code`](https://developer.mozilla.org/docs/Web/API/OTPCredential/code)
+  - `html.elements.iframe.allow.otp-credentials`
+  - [`http.headers.Permissions-Policy.otp-credentials`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/otp-credentials)
+</details>
+  
+
+## Worth publishing as Candidate Recommendation?
+
+W3C specs that are still Working Drafts and that define well-supported features.
+
+<details>
+    <summary>Specs linked to Baseline high features (297)</summary>
+
+- [clipboard-apis](https://www.w3.org/TR/clipboard-apis/) is referenced by BCD keys used to define feature `clipboard-events`:
+  - [`api.ClipboardEvent`](https://developer.mozilla.org/docs/Web/API/ClipboardEvent)
+  - [`api.ClipboardEvent.ClipboardEvent`](https://developer.mozilla.org/docs/Web/API/ClipboardEvent/ClipboardEvent)
+  - [`api.ClipboardEvent.clipboardData`](https://developer.mozilla.org/docs/Web/API/ClipboardEvent/clipboardData)
+  - [`api.Element.copy_event`](https://developer.mozilla.org/docs/Web/API/Element/copy_event)
+  - [`api.Element.cut_event`](https://developer.mozilla.org/docs/Web/API/Element/cut_event)
+  - [`api.Element.paste_event`](https://developer.mozilla.org/docs/Web/API/Element/paste_event)
+- [credential-management-1](https://www.w3.org/TR/credential-management-1/) is referenced by BCD keys used to define feature `credential-management`:
+  - [`api.Credential`](https://developer.mozilla.org/docs/Web/API/Credential)
+  - [`api.Credential.id`](https://developer.mozilla.org/docs/Web/API/Credential/id)
+  - [`api.Credential.isConditionalMediationAvailable_static`](https://developer.mozilla.org/docs/Web/API/Credential/isConditionalMediationAvailable_static)
+  - [`api.Credential.type`](https://developer.mozilla.org/docs/Web/API/Credential/type)
+  - [`api.CredentialsContainer`](https://developer.mozilla.org/docs/Web/API/CredentialsContainer)
+  - [`api.CredentialsContainer.create`](https://developer.mozilla.org/docs/Web/API/CredentialsContainer/create)
+  - [`api.CredentialsContainer.get`](https://developer.mozilla.org/docs/Web/API/CredentialsContainer/get)
+  - [`api.CredentialsContainer.preventSilentAccess`](https://developer.mozilla.org/docs/Web/API/CredentialsContainer/preventSilentAccess)
+  - [`api.CredentialsContainer.store`](https://developer.mozilla.org/docs/Web/API/CredentialsContainer/store)
+  - [`api.Navigator.credentials`](https://developer.mozilla.org/docs/Web/API/Navigator/credentials)
+- [csp-embedded-enforcement](https://www.w3.org/TR/csp-embedded-enforcement/) is referenced by BCD keys used to define feature `csp`:
+  - [`api.HTMLIFrameElement.csp`](https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement/csp)
+  - `html.elements.iframe.csp`
+- [CSP3](https://www.w3.org/TR/CSP3/) is referenced by BCD keys used to define feature `csp`:
+  - [`api.Element.securitypolicyviolation_event`](https://developer.mozilla.org/docs/Web/API/Element/securitypolicyviolation_event)
+  - [`api.SecurityPolicyViolationEvent`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent)
+  - [`api.SecurityPolicyViolationEvent.SecurityPolicyViolationEvent`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/SecurityPolicyViolationEvent)
+  - [`api.SecurityPolicyViolationEvent.blockedURI`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/blockedURI)
+  - [`api.SecurityPolicyViolationEvent.columnNumber`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/columnNumber)
+  - [`api.SecurityPolicyViolationEvent.disposition`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/disposition)
+  - [`api.SecurityPolicyViolationEvent.documentURI`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/documentURI)
+  - [`api.SecurityPolicyViolationEvent.effectiveDirective`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/effectiveDirective)
+  - [`api.SecurityPolicyViolationEvent.lineNumber`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/lineNumber)
+  - [`api.SecurityPolicyViolationEvent.originalPolicy`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/originalPolicy)
+  - [`api.SecurityPolicyViolationEvent.referrer`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/referrer)
+  - [`api.SecurityPolicyViolationEvent.sample`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sample)
+  - [`api.SecurityPolicyViolationEvent.sourceFile`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/sourceFile)
+  - [`api.SecurityPolicyViolationEvent.statusCode`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/statusCode)
+  - [`api.SecurityPolicyViolationEvent.violatedDirective`](https://developer.mozilla.org/docs/Web/API/SecurityPolicyViolationEvent/violatedDirective)
+  - `api.SecurityPolicyViolationEvent.worker_support`
+  - [`api.WorkerGlobalScope.securitypolicyviolation_event`](https://developer.mozilla.org/docs/Web/API/WorkerGlobalScope/securitypolicyviolation_event)
+  - [`http.headers.Content-Security-Policy`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy)
+  - [`http.headers.Content-Security-Policy-Report-Only`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy-Report-Only)
+  - [`http.headers.Content-Security-Policy.base-uri`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/base-uri)
+  - [`http.headers.Content-Security-Policy.child-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/child-src)
+  - [`http.headers.Content-Security-Policy.connect-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/connect-src)
+  - [`http.headers.Content-Security-Policy.default-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/default-src)
+  - [`http.headers.Content-Security-Policy.font-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/font-src)
+  - [`http.headers.Content-Security-Policy.form-action`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/form-action)
+  - [`http.headers.Content-Security-Policy.frame-ancestors`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors)
+  - [`http.headers.Content-Security-Policy.frame-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-src)
+  - [`http.headers.Content-Security-Policy.img-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/img-src)
+  - [`http.headers.Content-Security-Policy.manifest-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/manifest-src)
+  - [`http.headers.Content-Security-Policy.media-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/media-src)
+  - `http.headers.Content-Security-Policy.meta-element-support`
+  - [`http.headers.Content-Security-Policy.object-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/object-src)
+  - `http.headers.Content-Security-Policy.report-sample`
+  - [`http.headers.Content-Security-Policy.sandbox`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/sandbox)
+  - [`http.headers.Content-Security-Policy.script-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/script-src)
+  - [`http.headers.Content-Security-Policy.script-src-attr`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/script-src-attr)
+  - [`http.headers.Content-Security-Policy.script-src-elem`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/script-src-elem)
+  - `http.headers.Content-Security-Policy.script-src.external_scripts`
+  - `http.headers.Content-Security-Policy.script-src.wasm-unsafe-eval`
+  - `http.headers.Content-Security-Policy.strict-dynamic`
+  - [`http.headers.Content-Security-Policy.style-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/style-src)
+  - [`http.headers.Content-Security-Policy.style-src-attr`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/style-src-attr)
+  - [`http.headers.Content-Security-Policy.style-src-elem`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/style-src-elem)
+  - `http.headers.Content-Security-Policy.unsafe-hashes`
+  - [`http.headers.Content-Security-Policy.worker-src`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/worker-src)
+  - `http.headers.Content-Security-Policy.worker_support`
+- [css-align-3](https://www.w3.org/TR/css-align-3/) is referenced by BCD keys used to define feature `absolute-positioning`:
+  - `css.properties.align-self.position_absolute_context`
+  - `css.properties.justify-self.position_absolute_context`
+  - `css.properties.place-self.position_absolute_context`
+- [css-align-3](https://www.w3.org/TR/css-align-3/) is referenced by BCD keys used to define feature `flexbox`:
+  - [`css.properties.align-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-content)
+  - `css.properties.align-content.flex_context`
+  - `css.properties.align-content.flex_context.baseline`
+  - `css.properties.align-content.flex_context.first_baseline`
+  - `css.properties.align-content.flex_context.last_baseline`
+  - `css.properties.align-content.flex_context.safe_unsafe`
+  - `css.properties.align-content.flex_context.space-evenly`
+  - `css.properties.align-content.flex_context.start_end`
+  - `css.properties.align-content.normal`
+  - [`css.properties.align-items`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-items)
+  - `css.properties.align-items.flex_context`
+  - `css.properties.align-items.flex_context.first_baseline`
+  - `css.properties.align-items.flex_context.last_baseline`
+  - `css.properties.align-items.flex_context.safe_unsafe`
+  - `css.properties.align-items.flex_context.start_end`
+  - [`css.properties.align-self`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-self)
+  - `css.properties.align-self.auto`
+  - `css.properties.align-self.flex_context`
+  - `css.properties.align-self.flex_context.first_baseline`
+  - `css.properties.align-self.flex_context.last_baseline`
+  - `css.properties.align-self.flex_context.safe_unsafe`
+  - `css.properties.align-self.flex_context.start_end`
+  - `css.properties.align-self.normal`
+  - `css.properties.align-self.stretch`
+  - [`css.properties.justify-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-content)
+  - `css.properties.justify-content.flex_context`
+  - `css.properties.justify-content.flex_context.left_right`
+  - `css.properties.justify-content.flex_context.safe_unsafe`
+  - `css.properties.justify-content.flex_context.space-evenly`
+  - `css.properties.justify-content.flex_context.start_end`
+  - `css.properties.justify-content.flex_context.stretch`
+  - `css.properties.justify-content.left`
+  - `css.properties.justify-content.normal`
+  - `css.properties.justify-content.right`
+  - [`css.properties.justify-items`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-items)
+  - `css.properties.justify-items.center`
+  - `css.properties.justify-items.flex_context`
+  - `css.properties.justify-items.left`
+  - `css.properties.justify-items.legacy`
+  - `css.properties.justify-items.right`
+  - [`css.properties.place-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-content)
+  - `css.properties.place-content.flex_context`
+  - [`css.properties.place-items`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-items)
+  - `css.properties.place-items.flex_context`
+  - [`css.properties.place-self`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-self)
+  - `css.properties.place-self.flex_context`
+- [css-align-3](https://www.w3.org/TR/css-align-3/) is referenced by BCD keys used to define feature `grid`:
+  - `css.properties.align-content.grid_context`
+  - `css.properties.align-items.grid_context`
+  - `css.properties.align-items.grid_context.start_end`
+  - `css.properties.align-self.grid_context`
+  - `css.properties.justify-content.grid_context`
+  - `css.properties.justify-items.grid_context`
+  - [`css.properties.justify-self`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-self)
+  - `css.properties.justify-self.auto`
+  - `css.properties.justify-self.grid_context`
+  - `css.properties.justify-self.left`
+  - `css.properties.justify-self.normal`
+  - `css.properties.justify-self.right`
+  - `css.properties.justify-self.stretch`
+  - `css.properties.place-content.grid_context`
+  - `css.properties.place-items.grid_context`
+  - `css.properties.place-self.grid_context`
+- [css-align-3](https://www.w3.org/TR/css-align-3/) is referenced by BCD keys used to define feature `multi-column`:
+  - `css.properties.align-content.multicol_context`
+- [css-animations-1](https://www.w3.org/TR/css-animations-1/) is referenced by BCD keys used to define feature `animations-css`:
+  - [`api.AnimationEvent`](https://developer.mozilla.org/docs/Web/API/AnimationEvent)
+  - [`api.AnimationEvent.AnimationEvent`](https://developer.mozilla.org/docs/Web/API/AnimationEvent/AnimationEvent)
+  - [`api.AnimationEvent.animationName`](https://developer.mozilla.org/docs/Web/API/AnimationEvent/animationName)
+  - [`api.AnimationEvent.elapsedTime`](https://developer.mozilla.org/docs/Web/API/AnimationEvent/elapsedTime)
+  - [`api.AnimationEvent.pseudoElement`](https://developer.mozilla.org/docs/Web/API/AnimationEvent/pseudoElement)
+  - [`api.CSSKeyframeRule`](https://developer.mozilla.org/docs/Web/API/CSSKeyframeRule)
+  - [`api.CSSKeyframeRule.keyText`](https://developer.mozilla.org/docs/Web/API/CSSKeyframeRule/keyText)
+  - [`api.CSSKeyframeRule.style`](https://developer.mozilla.org/docs/Web/API/CSSKeyframeRule/style)
+  - [`api.CSSKeyframesRule`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule)
+  - [`api.CSSKeyframesRule.appendRule`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/appendRule)
+  - [`api.CSSKeyframesRule.cssRules`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/cssRules)
+  - [`api.CSSKeyframesRule.deleteRule`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/deleteRule)
+  - [`api.CSSKeyframesRule.findRule`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/findRule)
+  - [`api.CSSKeyframesRule.length`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/length)
+  - [`api.CSSKeyframesRule.name`](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/name)
+  - [`css.at-rules.keyframes`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@keyframes)
+  - `css.at-rules.keyframes.ignore_important_declarations`
+  - [`css.properties.animation`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation)
+  - [`css.properties.animation-delay`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-delay)
+  - [`css.properties.animation-direction`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-direction)
+  - `css.properties.animation-direction.alternate`
+  - `css.properties.animation-direction.alternate-reverse`
+  - `css.properties.animation-direction.normal`
+  - `css.properties.animation-direction.reverse`
+  - [`css.properties.animation-fill-mode`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode)
+  - `css.properties.animation-fill-mode.backwards`
+  - `css.properties.animation-fill-mode.both`
+  - `css.properties.animation-fill-mode.forwards`
+  - `css.properties.animation-fill-mode.none`
+  - [`css.properties.animation-iteration-count`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-iteration-count)
+  - `css.properties.animation-iteration-count.infinite`
+  - [`css.properties.animation-name`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-name)
+  - `css.properties.animation-name.none`
+  - [`css.properties.animation-play-state`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-play-state)
+  - `css.properties.animation-play-state.paused`
+  - `css.properties.animation-play-state.running`
+  - [`css.properties.animation-timing-function`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timing-function)
+  - `css.properties.animation.alternate`
+  - `css.properties.animation.alternate-reverse`
+  - `css.properties.animation.backwards`
+  - `css.properties.animation.both`
+  - `css.properties.animation.forwards`
+  - `css.properties.animation.infinite`
+  - `css.properties.animation.none`
+  - `css.properties.animation.normal`
+  - `css.properties.animation.reverse`
+- [css-animations-1](https://www.w3.org/TR/css-animations-1/) is referenced by BCD keys used to define feature `grid-animation`:
+  - `css.properties.grid-template-columns.animation`
+  - `css.properties.grid-template-rows.animation`
+- [css-animations-1](https://www.w3.org/TR/css-animations-1/) is referenced by BCD keys used to define feature `web-animations`:
+  - [`api.Element.animationcancel_event`](https://developer.mozilla.org/docs/Web/API/Element/animationcancel_event)
+  - [`api.Element.animationend_event`](https://developer.mozilla.org/docs/Web/API/Element/animationend_event)
+  - [`api.Element.animationiteration_event`](https://developer.mozilla.org/docs/Web/API/Element/animationiteration_event)
+  - [`api.Element.animationstart_event`](https://developer.mozilla.org/docs/Web/API/Element/animationstart_event)
+- [css-animations-2](https://www.w3.org/TR/css-animations-2/) is referenced by BCD keys used to define feature `animation-composition`:
+  - [`css.properties.animation-composition`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-composition)
+- [css-animations-2](https://www.w3.org/TR/css-animations-2/) is referenced by BCD keys used to define feature `animations-css`:
+  - [`api.CSSAnimation`](https://developer.mozilla.org/docs/Web/API/CSSAnimation)
+  - [`api.CSSAnimation.animationName`](https://developer.mozilla.org/docs/Web/API/CSSAnimation/animationName)
+  - [`css.properties.animation-duration`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration)
+  - `css.properties.animation-duration.auto`
+  - `css.properties.animation.auto`
+- [css-backgrounds-4](https://www.w3.org/TR/css-backgrounds-4/) is referenced by BCD keys used to define feature `background`:
+  - `css.properties.background.repeat`
+- [css-backgrounds-4](https://www.w3.org/TR/css-backgrounds-4/) is referenced by BCD keys used to define feature `background-clip`:
+  - [`css.properties.background-clip`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-clip)
+- [css-backgrounds-4](https://www.w3.org/TR/css-backgrounds-4/) is referenced by BCD keys used to define feature `background-position`:
+  - [`css.properties.background-position-x`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-x)
+  - `css.properties.background-position-x.center`
+  - `css.properties.background-position-x.left`
+  - `css.properties.background-position-x.right`
+  - `css.properties.background-position-x.side-relative_values`
+  - [`css.properties.background-position-y`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-y)
+  - `css.properties.background-position-y.bottom`
+  - `css.properties.background-position-y.center`
+  - `css.properties.background-position-y.side-relative_values`
+  - `css.properties.background-position-y.top`
+- [css-borders-4](https://www.w3.org/TR/css-borders-4/) is referenced by BCD keys used to define feature `outline`:
+  - `css.properties.outline.dashed`
+  - `css.properties.outline.dotted`
+  - `css.properties.outline.double`
+  - `css.properties.outline.groove`
+  - `css.properties.outline.inset`
+  - `css.properties.outline.medium`
+  - `css.properties.outline.none`
+  - `css.properties.outline.outset`
+  - `css.properties.outline.ridge`
+  - `css.properties.outline.solid`
+  - `css.properties.outline.thick`
+  - `css.properties.outline.thin`
+- [css-borders-4](https://www.w3.org/TR/css-borders-4/) is referenced by BCD keys used to define feature `outlines`:
+  - `css.properties.outline-width.medium`
+  - `css.properties.outline-width.thick`
+  - `css.properties.outline-width.thin`
+- [css-box-4](https://www.w3.org/TR/css-box-4/) is referenced by BCD keys used to define feature `margin`:
+  - `css.properties.margin-bottom.auto`
+- [css-box-4](https://www.w3.org/TR/css-box-4/) is referenced by BCD keys used to define feature `motion-path`:
+  - `css.properties.offset-path.border-box`
+  - `css.properties.offset-path.content-box`
+  - `css.properties.offset-path.fill-box`
+  - `css.properties.offset-path.margin-box`
+  - `css.properties.offset-path.padding-box`
+  - `css.properties.offset-path.stroke-box`
+  - `css.properties.offset-path.view-box`
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `color-mix`:
+  - [`css.types.color.color-mix`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value/color-mix)
+- [css-conditional-5](https://www.w3.org/TR/css-conditional-5/) is referenced by BCD keys used to define feature `container-queries`:
+  - [`api.CSSContainerRule`](https://developer.mozilla.org/docs/Web/API/CSSContainerRule)
+  - [`api.CSSContainerRule.containerName`](https://developer.mozilla.org/docs/Web/API/CSSContainerRule/containerName)
+  - [`api.CSSContainerRule.containerQuery`](https://developer.mozilla.org/docs/Web/API/CSSContainerRule/containerQuery)
+  - [`css.at-rules.container`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@container)
+  - [`css.properties.container`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container)
+  - [`css.properties.container-name`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container-name)
+  - `css.properties.container-name.none`
+  - [`css.properties.container-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container-type)
+  - `css.properties.container-type.inline-size`
+  - `css.properties.container-type.normal`
+  - `css.properties.container-type.size`
+  - `css.types.length.container_query_length_units`
+- [css-conditional-5](https://www.w3.org/TR/css-conditional-5/) is referenced by BCD keys used to define feature `supports`:
+  - [`css.at-rules.supports`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@supports)
+  - `css.at-rules.supports.font-format`
+  - `css.at-rules.supports.font-tech`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `contain`:
+  - [`css.properties.contain`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain)
+  - `css.properties.contain.content`
+  - `css.properties.contain.none`
+  - `css.properties.contain.strict`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `contain-inline-size`:
+  - `css.properties.contain.inline-size`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `contain-layout`:
+  - `css.properties.contain.layout`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `contain-paint`:
+  - `css.properties.contain.paint`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `contain-size`:
+  - `css.properties.contain.size`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `contain-style`:
+  - `css.properties.contain.style`
+- [css-content-3](https://www.w3.org/TR/css-content-3/) is referenced by BCD keys used to define feature `content`:
+  - [`css.properties.content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content)
+  - `css.properties.content.close-quote`
+  - `css.properties.content.element_replacement`
+  - `css.properties.content.no-close-quote`
+  - `css.properties.content.no-open-quote`
+  - `css.properties.content.none`
+  - `css.properties.content.normal`
+  - `css.properties.content.open-quote`
+- [css-content-3](https://www.w3.org/TR/css-content-3/) is referenced by BCD keys used to define feature `quotes`:
+  - [`css.properties.quotes`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/quotes)
+  - `css.properties.quotes.auto`
+  - `css.properties.quotes.none`
+- [css-display-4](https://www.w3.org/TR/css-display-4/) is referenced by BCD keys used to define feature `display-table`:
+  - `css.properties.display.table`
+  - `css.properties.display.table-caption`
+  - `css.properties.display.table-cell`
+  - `css.properties.display.table-column`
+  - `css.properties.display.table-column-group`
+  - `css.properties.display.table-footer-group`
+  - `css.properties.display.table-header-group`
+  - `css.properties.display.table-row`
+  - `css.properties.display.table-row-group`
+- [css-easing-2](https://www.w3.org/TR/css-easing-2/) is referenced by BCD keys used to define feature `animations-css`:
+  - `css.properties.animation-timing-function.ease`
+  - `css.properties.animation-timing-function.ease-in`
+  - `css.properties.animation-timing-function.ease-in-out`
+  - `css.properties.animation-timing-function.ease-out`
+  - `css.properties.animation-timing-function.jump`
+  - `css.properties.animation.ease`
+  - `css.properties.animation.ease-in`
+  - `css.properties.animation.ease-in-out`
+  - `css.properties.animation.ease-out`
+  - `css.properties.animation.linear`
+  - `css.properties.animation.step-end`
+  - `css.properties.animation.step-start`
+- [css-easing-2](https://www.w3.org/TR/css-easing-2/) is referenced by BCD keys used to define feature `steps-easing`:
+  - `css.types.easing-function.steps.jump`
+- [css-easing-2](https://www.w3.org/TR/css-easing-2/) is referenced by BCD keys used to define feature `transitions`:
+  - `css.properties.transition-timing-function.ease`
+  - `css.properties.transition-timing-function.ease-in`
+  - `css.properties.transition-timing-function.ease-in-out`
+  - `css.properties.transition-timing-function.ease-out`
+  - `css.properties.transition-timing-function.jump`
+  - `css.properties.transition-timing-function.step-end`
+  - `css.properties.transition-timing-function.step-start`
+  - `css.properties.transition.ease`
+  - `css.properties.transition.ease-in`
+  - `css.properties.transition.ease-in-out`
+  - `css.properties.transition.ease-out`
+  - `css.properties.transition.step-end`
+  - `css.properties.transition.step-start`
+- [css-env-1](https://www.w3.org/TR/css-env-1/) is referenced by BCD keys used to define feature `safe-area-inset`:
+  - [`css.types.env`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/env)
+  - `css.types.env.safe-area-inset-bottom`
+  - `css.types.env.safe-area-inset-left`
+  - `css.types.env.safe-area-inset-right`
+  - `css.types.env.safe-area-inset-top`
+- [css-font-loading-3](https://www.w3.org/TR/css-font-loading-3/) is referenced by BCD keys used to define feature `font-loading`:
+  - [`api.Document.fonts`](https://developer.mozilla.org/docs/Web/API/Document/fonts)
+  - [`api.FontFace`](https://developer.mozilla.org/docs/Web/API/FontFace)
+  - [`api.FontFace.FontFace`](https://developer.mozilla.org/docs/Web/API/FontFace/FontFace)
+  - [`api.FontFace.display`](https://developer.mozilla.org/docs/Web/API/FontFace/display)
+  - [`api.FontFace.family`](https://developer.mozilla.org/docs/Web/API/FontFace/family)
+  - [`api.FontFace.featureSettings`](https://developer.mozilla.org/docs/Web/API/FontFace/featureSettings)
+  - [`api.FontFace.load`](https://developer.mozilla.org/docs/Web/API/FontFace/load)
+  - [`api.FontFace.loaded`](https://developer.mozilla.org/docs/Web/API/FontFace/loaded)
+  - [`api.FontFace.status`](https://developer.mozilla.org/docs/Web/API/FontFace/status)
+  - [`api.FontFace.stretch`](https://developer.mozilla.org/docs/Web/API/FontFace/stretch)
+  - [`api.FontFace.style`](https://developer.mozilla.org/docs/Web/API/FontFace/style)
+  - [`api.FontFace.unicodeRange`](https://developer.mozilla.org/docs/Web/API/FontFace/unicodeRange)
+  - [`api.FontFace.variationSettings`](https://developer.mozilla.org/docs/Web/API/FontFace/variationSettings)
+  - [`api.FontFace.weight`](https://developer.mozilla.org/docs/Web/API/FontFace/weight)
+  - `api.FontFace.worker_support`
+  - [`api.FontFaceSet`](https://developer.mozilla.org/docs/Web/API/FontFaceSet)
+  - `api.FontFaceSet.@@iterator`
+  - [`api.FontFaceSet.add`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/add)
+  - [`api.FontFaceSet.check`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/check)
+  - [`api.FontFaceSet.clear`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/clear)
+  - [`api.FontFaceSet.delete`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/delete)
+  - [`api.FontFaceSet.entries`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/entries)
+  - [`api.FontFaceSet.forEach`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/forEach)
+  - [`api.FontFaceSet.has`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/has)
+  - [`api.FontFaceSet.keys`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/keys)
+  - [`api.FontFaceSet.load`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/load)
+  - [`api.FontFaceSet.loading_event`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/loading_event)
+  - [`api.FontFaceSet.loadingdone_event`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/loadingdone_event)
+  - [`api.FontFaceSet.loadingerror_event`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/loadingerror_event)
+  - [`api.FontFaceSet.ready`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/ready)
+  - [`api.FontFaceSet.size`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/size)
+  - [`api.FontFaceSet.status`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/status)
+  - [`api.FontFaceSet.values`](https://developer.mozilla.org/docs/Web/API/FontFaceSet/values)
+  - `api.FontFaceSet.worker_support`
+  - [`api.FontFaceSetLoadEvent`](https://developer.mozilla.org/docs/Web/API/FontFaceSetLoadEvent)
+  - [`api.FontFaceSetLoadEvent.FontFaceSetLoadEvent`](https://developer.mozilla.org/docs/Web/API/FontFaceSetLoadEvent/FontFaceSetLoadEvent)
+  - [`api.FontFaceSetLoadEvent.fontfaces`](https://developer.mozilla.org/docs/Web/API/FontFaceSetLoadEvent/fontfaces)
+  - `api.FontFaceSetLoadEvent.worker_support`
+  - [`api.WorkerGlobalScope.fonts`](https://developer.mozilla.org/docs/Web/API/WorkerGlobalScope/fonts)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `colrv0`:
+  - `css.at-rules.font-face.OpenType_COLRv0`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-display`:
+  - [`css.at-rules.font-face.font-display`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-display)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-face`:
+  - [`api.CSSFontFaceRule`](https://developer.mozilla.org/docs/Web/API/CSSFontFaceRule)
+  - [`api.CSSFontFaceRule.style`](https://developer.mozilla.org/docs/Web/API/CSSFontFaceRule/style)
+  - [`css.at-rules.font-face`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face)
+  - `css.at-rules.font-face.OpenType_CBDT_CBLC`
+  - `css.at-rules.font-face.OpenType_SBIX`
+  - [`css.at-rules.font-face.font-family`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-family)
+  - [`css.at-rules.font-face.src`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/src)
+  - `css.at-rules.font-face.src.drop_invalid_item`
+  - `css.at-rules.font-face.src.format_keyword`
+  - `css.at-rules.font-face.src.tech_keyword`
+  - [`css.at-rules.font-face.unicode-range`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/unicode-range)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-family`:
+  - [`css.properties.font-family`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-family)
+  - `css.properties.font-family.cursive`
+  - `css.properties.font-family.fantasy`
+  - `css.properties.font-family.monospace`
+  - `css.properties.font-family.sans-serif`
+  - `css.properties.font-family.serif`
+  - [`svg.global_attributes.font-family`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-family)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-family-system`:
+  - `css.properties.font-family.system-ui`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-feature-settings`:
+  - [`css.at-rules.font-face.font-feature-settings`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-feature-settings)
+  - [`css.properties.font-feature-settings`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-feature-settings)
+  - `css.properties.font-feature-settings.normal`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-kerning`:
+  - [`css.properties.font-kerning`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-kerning)
+  - `css.properties.font-kerning.auto`
+  - `css.properties.font-kerning.none`
+  - `css.properties.font-kerning.normal`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-optical-sizing`:
+  - [`css.properties.font-optical-sizing`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-optical-sizing)
+  - `css.properties.font-optical-sizing.auto`
+  - `css.properties.font-optical-sizing.none`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-palette`:
+  - [`api.CSSFontPaletteValuesRule`](https://developer.mozilla.org/docs/Web/API/CSSFontPaletteValuesRule)
+  - [`api.CSSFontPaletteValuesRule.basePalette`](https://developer.mozilla.org/docs/Web/API/CSSFontPaletteValuesRule/basePalette)
+  - [`api.CSSFontPaletteValuesRule.fontFamily`](https://developer.mozilla.org/docs/Web/API/CSSFontPaletteValuesRule/fontFamily)
+  - [`api.CSSFontPaletteValuesRule.name`](https://developer.mozilla.org/docs/Web/API/CSSFontPaletteValuesRule/name)
+  - [`api.CSSFontPaletteValuesRule.overrideColors`](https://developer.mozilla.org/docs/Web/API/CSSFontPaletteValuesRule/overrideColors)
+  - [`css.at-rules.font-palette-values`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-palette-values)
+  - [`css.at-rules.font-palette-values.base-palette`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-palette-values/base-palette)
+  - [`css.at-rules.font-palette-values.font-family`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-palette-values/font-family)
+  - [`css.at-rules.font-palette-values.override-colors`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-palette-values/override-colors)
+  - [`css.properties.font-palette`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-palette)
+  - `css.properties.font-palette.dark`
+  - `css.properties.font-palette.light`
+  - `css.properties.font-palette.normal`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-shorthand`:
+  - [`css.properties.font`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font)
+  - `css.properties.font.caption`
+  - `css.properties.font.icon`
+  - `css.properties.font.menu`
+  - `css.properties.font.message-box`
+  - `css.properties.font.small-caption`
+  - `css.properties.font.status-bar`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-size`:
+  - [`css.properties.font-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-size)
+  - `css.properties.font-size.large`
+  - `css.properties.font-size.larger`
+  - `css.properties.font-size.medium`
+  - `css.properties.font-size.rem_values`
+  - `css.properties.font-size.small`
+  - `css.properties.font-size.smaller`
+  - `css.properties.font-size.x-large`
+  - `css.properties.font-size.x-small`
+  - `css.properties.font-size.xx-large`
+  - `css.properties.font-size.xx-small`
+  - `css.properties.font-size.xxx-large`
+  - [`svg.global_attributes.font-size`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-size)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-stretch`:
+  - [`css.at-rules.font-face.font-stretch`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-stretch)
+  - [`css.properties.font-stretch`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-stretch)
+  - `css.properties.font-stretch.condensed`
+  - `css.properties.font-stretch.expanded`
+  - `css.properties.font-stretch.extra-condensed`
+  - `css.properties.font-stretch.extra-expanded`
+  - `css.properties.font-stretch.normal`
+  - `css.properties.font-stretch.semi-condensed`
+  - `css.properties.font-stretch.semi-expanded`
+  - `css.properties.font-stretch.ultra-condensed`
+  - `css.properties.font-stretch.ultra-expanded`
+  - `css.properties.font.font-width_keyword_values`
+  - [`svg.global_attributes.font-stretch`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-stretch)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-style`:
+  - [`css.at-rules.font-face.font-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-style)
+  - [`css.properties.font-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-style)
+  - `css.properties.font-style.italic`
+  - `css.properties.font-style.normal`
+  - `css.properties.font-style.oblique-angle`
+  - [`svg.global_attributes.font-style`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-style)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-synthesis`:
+  - [`css.properties.font-synthesis`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis)
+  - `css.properties.font-synthesis.position`
+  - `css.properties.font-synthesis.small-caps`
+  - `css.properties.font-synthesis.style`
+  - `css.properties.font-synthesis.weight`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-synthesis-small-caps`:
+  - [`css.properties.font-synthesis-small-caps`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-small-caps)
+  - `css.properties.font-synthesis-small-caps.auto`
+  - `css.properties.font-synthesis-small-caps.none`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-synthesis-style`:
+  - [`css.properties.font-synthesis-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-style)
+  - `css.properties.font-synthesis-style.auto`
+  - `css.properties.font-synthesis-style.none`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-synthesis-weight`:
+  - [`css.properties.font-synthesis-weight`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-weight)
+  - `css.properties.font-synthesis-weight.auto`
+  - `css.properties.font-synthesis-weight.none`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant`:
+  - [`css.properties.font-variant`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant)
+  - `css.properties.font-variant.css_fonts_shorthand`
+  - `css.properties.font-variant.historical-forms`
+  - `css.properties.font-variant.none`
+  - `css.properties.font-variant.normal`
+  - `css.properties.font-variant.sub`
+  - `css.properties.font-variant.super`
+  - [`svg.global_attributes.font-variant`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-variant)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant-alternates`:
+  - [`api.CSSFontFeatureValuesMap`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap)
+  - `api.CSSFontFeatureValuesMap.@@iterator`
+  - [`api.CSSFontFeatureValuesMap.clear`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/clear)
+  - [`api.CSSFontFeatureValuesMap.delete`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/delete)
+  - [`api.CSSFontFeatureValuesMap.entries`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/entries)
+  - [`api.CSSFontFeatureValuesMap.forEach`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/forEach)
+  - [`api.CSSFontFeatureValuesMap.get`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/get)
+  - [`api.CSSFontFeatureValuesMap.has`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/has)
+  - [`api.CSSFontFeatureValuesMap.keys`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/keys)
+  - [`api.CSSFontFeatureValuesMap.set`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/set)
+  - [`api.CSSFontFeatureValuesMap.size`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/size)
+  - [`api.CSSFontFeatureValuesMap.values`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesMap/values)
+  - [`api.CSSFontFeatureValuesRule`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule)
+  - [`api.CSSFontFeatureValuesRule.annotation`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/annotation)
+  - [`api.CSSFontFeatureValuesRule.characterVariant`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/characterVariant)
+  - [`api.CSSFontFeatureValuesRule.fontFamily`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/fontFamily)
+  - [`api.CSSFontFeatureValuesRule.ornaments`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/ornaments)
+  - [`api.CSSFontFeatureValuesRule.styleset`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/styleset)
+  - [`api.CSSFontFeatureValuesRule.stylistic`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/stylistic)
+  - [`api.CSSFontFeatureValuesRule.swash`](https://developer.mozilla.org/docs/Web/API/CSSFontFeatureValuesRule/swash)
+  - [`css.at-rules.font-feature-values`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-feature-values)
+  - `css.at-rules.font-feature-values.annotation`
+  - `css.at-rules.font-feature-values.character-variant`
+  - `css.at-rules.font-feature-values.historical-forms`
+  - `css.at-rules.font-feature-values.ornaments`
+  - `css.at-rules.font-feature-values.styleset`
+  - `css.at-rules.font-feature-values.stylistic`
+  - `css.at-rules.font-feature-values.swash`
+  - [`css.properties.font-variant-alternates`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-alternates)
+  - `css.properties.font-variant-alternates.annotation`
+  - `css.properties.font-variant-alternates.character_variant`
+  - `css.properties.font-variant-alternates.historical-forms`
+  - `css.properties.font-variant-alternates.normal`
+  - `css.properties.font-variant-alternates.ornaments`
+  - `css.properties.font-variant-alternates.styleset`
+  - `css.properties.font-variant-alternates.stylistic`
+  - `css.properties.font-variant-alternates.swash`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant-caps`:
+  - [`css.properties.font-variant-caps`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-caps)
+  - `css.properties.font-variant-caps.all-petite-caps`
+  - `css.properties.font-variant-caps.all-small-caps`
+  - `css.properties.font-variant-caps.normal`
+  - `css.properties.font-variant-caps.petite-caps`
+  - `css.properties.font-variant-caps.small-caps`
+  - `css.properties.font-variant-caps.titling-caps`
+  - `css.properties.font-variant-caps.unicase`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant-east-asian`:
+  - [`css.properties.font-variant-east-asian`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-east-asian)
+  - `css.properties.font-variant-east-asian.full-width`
+  - `css.properties.font-variant-east-asian.jis04`
+  - `css.properties.font-variant-east-asian.jis78`
+  - `css.properties.font-variant-east-asian.jis83`
+  - `css.properties.font-variant-east-asian.jis90`
+  - `css.properties.font-variant-east-asian.normal`
+  - `css.properties.font-variant-east-asian.proportional-width`
+  - `css.properties.font-variant-east-asian.ruby`
+  - `css.properties.font-variant-east-asian.simplified`
+  - `css.properties.font-variant-east-asian.traditional`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant-ligatures`:
+  - [`css.properties.font-variant-ligatures`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-ligatures)
+  - `css.properties.font-variant-ligatures.common-ligatures`
+  - `css.properties.font-variant-ligatures.contextual`
+  - `css.properties.font-variant-ligatures.discretionary-ligatures`
+  - `css.properties.font-variant-ligatures.historical-ligatures`
+  - `css.properties.font-variant-ligatures.no-common-ligatures`
+  - `css.properties.font-variant-ligatures.no-contextual`
+  - `css.properties.font-variant-ligatures.no-discretionary-ligatures`
+  - `css.properties.font-variant-ligatures.no-historical-ligatures`
+  - `css.properties.font-variant-ligatures.none`
+  - `css.properties.font-variant-ligatures.normal`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant-numeric`:
+  - [`css.properties.font-variant-numeric`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-numeric)
+  - `css.properties.font-variant-numeric.diagonal-fractions`
+  - `css.properties.font-variant-numeric.lining-nums`
+  - `css.properties.font-variant-numeric.normal`
+  - `css.properties.font-variant-numeric.oldstyle-nums`
+  - `css.properties.font-variant-numeric.ordinal`
+  - `css.properties.font-variant-numeric.proportional-nums`
+  - `css.properties.font-variant-numeric.slashed-zero`
+  - `css.properties.font-variant-numeric.stacked-fractions`
+  - `css.properties.font-variant-numeric.tabular-nums`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variation-settings`:
+  - [`css.at-rules.font-face.font-variation-settings`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-variation-settings)
+  - [`css.properties.font-variation-settings`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variation-settings)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-weight`:
+  - [`css.at-rules.font-face.font-weight`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/font-weight)
+  - [`css.properties.font-weight`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-weight)
+  - `css.properties.font-weight.bold`
+  - `css.properties.font-weight.bolder`
+  - `css.properties.font-weight.lighter`
+  - `css.properties.font-weight.normal`
+  - [`svg.global_attributes.font-weight`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-weight)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `mathml`:
+  - `css.properties.font-size.math`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `svg`:
+  - `css.at-rules.font-face.OpenType_SVG`
+- [css-gaps-1](https://www.w3.org/TR/css-gaps-1/) is referenced by BCD keys used to define feature `flexbox-gap`:
+  - `css.properties.column-gap.flex_context`
+  - `css.properties.gap.flex_context`
+  - `css.properties.row-gap.flex_context`
+- [css-gaps-1](https://www.w3.org/TR/css-gaps-1/) is referenced by BCD keys used to define feature `grid`:
+  - `css.properties.column-gap.grid_context`
+  - [`css.properties.gap`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/gap)
+  - `css.properties.gap.grid_context`
+  - `css.properties.gap.normal`
+  - [`css.properties.row-gap`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-gap)
+  - `css.properties.row-gap.grid_context`
+  - `css.properties.row-gap.normal`
+- [css-gaps-1](https://www.w3.org/TR/css-gaps-1/) is referenced by BCD keys used to define feature `multi-column`:
+  - [`css.properties.column-gap`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-gap)
+  - `css.properties.column-gap.multicol_context`
+  - `css.properties.column-gap.normal`
+  - `css.properties.gap.multicol_context`
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `calc`:
+  - `css.types.calc.gradient_color_stops`
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `conic-gradients`:
+  - [`css.types.gradient.conic-gradient`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/gradient/conic-gradient)
+  - `css.types.gradient.conic-gradient.doubleposition`
+  - `css.types.gradient.conic-gradient.single_color_stop`
+  - [`css.types.gradient.repeating-conic-gradient`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/gradient/repeating-conic-gradient)
+  - `css.types.gradient.repeating-conic-gradient.single_color_stop`
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `content`:
+  - [`css.properties.content.gradient`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/gradient)
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `gradients`:
+  - [`css.properties.background-image.gradients`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/gradient)
+  - [`css.types.gradient`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/gradient)
+  - `css.types.gradient.linear-gradient.interpolation_hints`
+  - `css.types.gradient.linear-gradient.single_color_stop`
+  - `css.types.gradient.radial-gradient.interpolation_hints`
+  - `css.types.gradient.radial-gradient.single_color_stop`
+  - `css.types.gradient.repeating-linear-gradient.interpolation_hints`
+  - `css.types.gradient.repeating-linear-gradient.single_color_stop`
+  - `css.types.gradient.repeating-radial-gradient.interpolation_hints`
+  - `css.types.gradient.repeating-radial-gradient.single_color_stop`
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `image-set`:
+  - [`css.properties.background-image.image-set`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/image/image-set)
+  - [`css.properties.content.image-set`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/image/image-set)
+  - [`css.types.image.image-set`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/image/image-set)
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `transitions`:
+  - `css.properties.transition.gradients_can_animate`
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `dominant-baseline`:
+  - [`css.properties.dominant-baseline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dominant-baseline)
+  - `css.properties.dominant-baseline.alphabetic`
+  - `css.properties.dominant-baseline.auto`
+  - `css.properties.dominant-baseline.central`
+  - `css.properties.dominant-baseline.hanging`
+  - `css.properties.dominant-baseline.ideographic`
+  - `css.properties.dominant-baseline.mathematical`
+  - `css.properties.dominant-baseline.middle`
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `line-height`:
+  - [`css.properties.line-height`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-height)
+  - `css.properties.line-height.normal`
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `svg`:
+  - [`svg.global_attributes.alignment-baseline`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/alignment-baseline)
+  - [`svg.global_attributes.baseline-shift`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/baseline-shift)
+  - [`svg.global_attributes.dominant-baseline`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/dominant-baseline)
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `vertical-align`:
+  - [`css.properties.vertical-align`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/vertical-align)
+  - `css.properties.vertical-align.baseline`
+  - `css.properties.vertical-align.bottom`
+  - `css.properties.vertical-align.sub`
+  - `css.properties.vertical-align.super`
+  - `css.properties.vertical-align.text-top`
+  - `css.properties.vertical-align.top`
+- [css-lists-3](https://www.w3.org/TR/css-lists-3/) is referenced by BCD keys used to define feature `counter-set`:
+  - [`css.properties.counter-set`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-set)
+  - `css.properties.counter-set.list-item`
+  - `css.properties.counter-set.none`
+- [css-lists-3](https://www.w3.org/TR/css-lists-3/) is referenced by BCD keys used to define feature `counters`:
+  - [`css.properties.counter-increment`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-increment)
+  - `css.properties.counter-increment.list-item`
+  - `css.properties.counter-increment.none`
+  - [`css.properties.counter-reset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-reset)
+  - `css.properties.counter-reset.list-item`
+  - `css.properties.counter-reset.none`
+  - `css.properties.counter-reset.reset_does_not_affect_siblings`
+  - [`css.types.counter`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/counter)
+  - [`css.types.counters`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/counters)
+- [css-lists-3](https://www.w3.org/TR/css-lists-3/) is referenced by BCD keys used to define feature `list-style`:
+  - [`css.properties.list-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style)
+  - [`css.properties.list-style-image`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-image)
+  - `css.properties.list-style-image.none`
+  - [`css.properties.list-style-position`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-position)
+  - `css.properties.list-style-position.inside`
+  - `css.properties.list-style-position.outside`
+  - [`css.properties.list-style-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-type)
+  - `css.properties.list-style-type.none`
+  - `css.properties.list-style.inside`
+  - `css.properties.list-style.none`
+  - `css.properties.list-style.outside`
+- [css-logical-1](https://www.w3.org/TR/css-logical-1/) is referenced by BCD keys used to define feature `borders`:
+  - [`css.properties.border-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-color)
+- [css-logical-1](https://www.w3.org/TR/css-logical-1/) is referenced by BCD keys used to define feature `float-clear`:
+  - [`css.properties.clear`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear)
+  - [`css.properties.float`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/float)
+- [css-logical-1](https://www.w3.org/TR/css-logical-1/) is referenced by BCD keys used to define feature `logical-properties`:
+  - [`css.properties.block-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/block-size)
+  - [`css.properties.border-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block)
+  - [`css.properties.border-block-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-color)
+  - [`css.properties.border-block-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end)
+  - [`css.properties.border-block-end-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-color)
+  - [`css.properties.border-block-end-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-style)
+  - [`css.properties.border-block-end-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-width)
+  - [`css.properties.border-block-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start)
+  - [`css.properties.border-block-start-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-color)
+  - [`css.properties.border-block-start-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-style)
+  - [`css.properties.border-block-start-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-width)
+  - [`css.properties.border-block-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-style)
+  - [`css.properties.border-block-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-width)
+  - [`css.properties.border-end-end-radius`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-end-radius)
+  - [`css.properties.border-end-start-radius`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-start-radius)
+  - [`css.properties.border-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline)
+  - [`css.properties.border-inline-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-color)
+  - [`css.properties.border-inline-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end)
+  - [`css.properties.border-inline-end-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-color)
+  - [`css.properties.border-inline-end-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-style)
+  - [`css.properties.border-inline-end-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-width)
+  - [`css.properties.border-inline-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start)
+  - [`css.properties.border-inline-start-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-color)
+  - [`css.properties.border-inline-start-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-style)
+  - [`css.properties.border-inline-start-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-width)
+  - [`css.properties.border-inline-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-style)
+  - [`css.properties.border-inline-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-width)
+  - [`css.properties.border-start-end-radius`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-end-radius)
+  - [`css.properties.border-start-start-radius`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-start-radius)
+  - `css.properties.clear.inline-end`
+  - `css.properties.clear.inline-start`
+  - `css.properties.float.inline-end`
+  - `css.properties.float.inline-start`
+  - [`css.properties.inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inline-size)
+  - [`css.properties.inset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset)
+  - [`css.properties.inset-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block)
+  - [`css.properties.inset-block-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-end)
+  - [`css.properties.inset-block-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-start)
+  - [`css.properties.inset-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline)
+  - [`css.properties.inset-inline-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-end)
+  - [`css.properties.inset-inline-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-start)
+  - [`css.properties.margin-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block)
+  - [`css.properties.margin-block-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block-end)
+  - [`css.properties.margin-block-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block-start)
+  - [`css.properties.margin-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline)
+  - [`css.properties.margin-inline-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline-end)
+  - [`css.properties.margin-inline-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline-start)
+  - [`css.properties.max-block-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-block-size)
+  - [`css.properties.max-inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-inline-size)
+  - [`css.properties.min-block-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-block-size)
+  - [`css.properties.min-inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-inline-size)
+  - [`css.properties.padding-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block)
+  - [`css.properties.padding-block-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block-end)
+  - [`css.properties.padding-block-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block-start)
+  - [`css.properties.padding-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline)
+  - [`css.properties.padding-inline-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline-end)
+  - [`css.properties.padding-inline-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline-start)
+- [css-logical-1](https://www.w3.org/TR/css-logical-1/) is referenced by BCD keys used to define feature `table`:
+  - [`css.properties.caption-side`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caption-side)
+- [css-logical-1](https://www.w3.org/TR/css-logical-1/) is referenced by BCD keys used to define feature `text-align`:
+  - [`css.properties.text-align`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-align)
+- [css-multicol-2](https://www.w3.org/TR/css-multicol-2/) is referenced by BCD keys used to define feature `multi-column`:
+  - [`css.properties.column-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-width)
+  - `css.properties.column-width.auto`
+  - [`css.properties.columns`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/columns)
+- [css-nesting-1](https://www.w3.org/TR/css-nesting-1/) is referenced by BCD keys used to define feature `nesting`:
+  - [`api.CSSNestedDeclarations`](https://developer.mozilla.org/docs/Web/API/CSSNestedDeclarations)
+  - [`api.CSSNestedDeclarations.style`](https://developer.mozilla.org/docs/Web/API/CSSNestedDeclarations/style)
+  - [`css.selectors.nesting`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Nesting_selector)
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `logical-properties`:
+  - [`css.properties.overflow-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-block)
+  - `css.properties.overflow-block.overlay`
+  - [`css.properties.overflow-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-inline)
+  - `css.properties.overflow-inline.overlay`
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `overflow-clip`:
+  - `css.properties.overflow-x.clip`
+  - `css.properties.overflow-y.clip`
+  - `css.properties.overflow.clip`
+  - `css.types.overflow.clip`
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `overflow-shorthand`:
+  - [`css.properties.overflow`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow)
+  - [`css.properties.overflow-x`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-x)
+  - `css.properties.overflow-x.auto`
+  - `css.properties.overflow-x.hidden`
+  - `css.properties.overflow-x.scroll`
+  - `css.properties.overflow-x.visible`
+  - [`css.properties.overflow-y`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-y)
+  - `css.properties.overflow-y.auto`
+  - `css.properties.overflow-y.hidden`
+  - `css.properties.overflow-y.scroll`
+  - `css.properties.overflow-y.visible`
+  - `css.properties.overflow.auto`
+  - `css.properties.overflow.hidden`
+  - `css.properties.overflow.multiple_keywords`
+  - `css.properties.overflow.scroll`
+  - `css.properties.overflow.visible`
+  - [`css.types.overflow`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/overflow_value)
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `scroll-behavior`:
+  - [`css.properties.scroll-behavior`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-behavior)
+  - `css.properties.scroll-behavior.auto`
+  - `css.properties.scroll-behavior.smooth`
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `svg`:
+  - [`svg.global_attributes.overflow`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/overflow)
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `text-overflow`:
+  - [`css.properties.text-overflow`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-overflow)
+  - `css.properties.text-overflow.clip`
+  - `css.properties.text-overflow.ellipsis`
+  - [`svg.global_attributes.text-overflow`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/text-overflow)
+- [css-overflow-4](https://www.w3.org/TR/css-overflow-4/) is referenced by BCD keys used to define feature `text-overflow`:
+  - `css.properties.text-overflow.two_value_syntax`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `absolute-positioning`:
+  - `css.properties.position.absolute`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `fixed-positioning`:
+  - `css.properties.position.fixed`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `logical-properties`:
+  - [`css.properties.inset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset)
+  - [`css.properties.inset-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block)
+  - [`css.properties.inset-block-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-end)
+  - `css.properties.inset-block-end.auto`
+  - [`css.properties.inset-block-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-start)
+  - `css.properties.inset-block-start.auto`
+  - `css.properties.inset-block.auto`
+  - [`css.properties.inset-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline)
+  - [`css.properties.inset-inline-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-end)
+  - `css.properties.inset-inline-end.auto`
+  - [`css.properties.inset-inline-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-start)
+  - `css.properties.inset-inline-start.auto`
+  - `css.properties.inset-inline.auto`
+  - `css.properties.inset.auto`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `physical-properties`:
+  - [`css.properties.bottom`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/bottom)
+  - `css.properties.bottom.auto`
+  - [`css.properties.left`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/left)
+  - `css.properties.left.auto`
+  - [`css.properties.right`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/right)
+  - `css.properties.right.auto`
+  - [`css.properties.top`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/top)
+  - `css.properties.top.auto`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `position`:
+  - [`css.properties.position`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position)
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `relative-positioning`:
+  - `css.properties.position.relative`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `static-positioning`:
+  - `css.properties.position.static`
+- [css-position-3](https://www.w3.org/TR/css-position-3/) is referenced by BCD keys used to define feature `sticky-positioning`:
+  - `css.properties.position.position_sticky_table_elements`
+  - `css.properties.position.sticky`
+- [css-position-4](https://www.w3.org/TR/css-position-4/) is referenced by BCD keys used to define feature `backdrop`:
+  - [`css.selectors.backdrop`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::backdrop)
+  - `css.selectors.backdrop.dialog`
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `before-after`:
+  - [`css.selectors.after`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::after)
+  - [`css.selectors.before`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::before)
+  - `css.selectors.before.animation_and_transition_support`
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `css-object-model`:
+  - [`api.CSSPseudoElement`](https://developer.mozilla.org/docs/Web/API/CSSPseudoElement)
+  - [`api.CSSPseudoElement.element`](https://developer.mozilla.org/docs/Web/API/CSSPseudoElement/element)
+  - [`api.CSSPseudoElement.type`](https://developer.mozilla.org/docs/Web/API/CSSPseudoElement/type)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `file-selector-button`:
+  - [`css.selectors.file-selector-button`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::file-selector-button)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `first-letter`:
+  - [`css.selectors.first-letter`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::first-letter)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `first-line`:
+  - [`css.selectors.first-line`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::first-line)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `placeholder`:
+  - [`css.selectors.placeholder`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::placeholder)
+- [css-regions-1](https://www.w3.org/TR/css-regions-1/) is referenced by BCD keys used to define feature `page-breaks`:
+  - `css.properties.break-after.paged_context`
+  - [`css.properties.break-before`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before)
+  - `css.properties.break-before.paged_context`
+  - [`css.properties.break-inside`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-inside)
+  - `css.properties.break-inside.paged_context`
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `box-sizing`:
+  - [`css.properties.box-sizing`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-sizing)
+  - `css.properties.box-sizing.border-box`
+  - `css.properties.box-sizing.content-box`
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `fit-content`:
+  - `css.properties.height.fit-content`
+  - `css.properties.max-height.fit-content`
+  - `css.properties.max-width.fit-content`
+  - `css.properties.min-height.fit-content`
+  - `css.properties.min-width.fit-content`
+  - [`css.properties.width.fit-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/fit-content)
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `flexbox`:
+  - `css.properties.flex-basis.fit-content`
+  - `css.properties.flex-basis.max-content`
+  - `css.properties.flex-basis.min-content`
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `logical-properties`:
+  - `css.properties.block-size.fit-content`
+  - `css.properties.block-size.max-content`
+  - `css.properties.block-size.min-content`
+  - [`css.properties.inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inline-size)
+  - `css.properties.inline-size.fit-content`
+  - `css.properties.inline-size.max-content`
+  - `css.properties.inline-size.min-content`
+  - [`css.properties.max-block-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-block-size)
+  - `css.properties.max-block-size.fit-content`
+  - `css.properties.max-block-size.max-content`
+  - `css.properties.max-block-size.min-content`
+  - [`css.properties.max-inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-inline-size)
+  - `css.properties.max-inline-size.fit-content`
+  - `css.properties.max-inline-size.max-content`
+  - `css.properties.max-inline-size.min-content`
+  - [`css.properties.min-block-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-block-size)
+  - `css.properties.min-block-size.fit-content`
+  - `css.properties.min-block-size.max-content`
+  - `css.properties.min-block-size.min-content`
+  - [`css.properties.min-inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-inline-size)
+  - `css.properties.min-inline-size.fit-content`
+  - `css.properties.min-inline-size.max-content`
+  - `css.properties.min-inline-size.min-content`
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `min-max-content`:
+  - `css.properties.height.max-content`
+  - `css.properties.height.min-content`
+  - `css.properties.max-height.max-content`
+  - `css.properties.max-height.min-content`
+  - `css.properties.max-width.max-content`
+  - `css.properties.max-width.min-content`
+  - `css.properties.min-height.max-content`
+  - `css.properties.min-height.min-content`
+  - `css.properties.min-width.max-content`
+  - `css.properties.min-width.min-content`
+  - [`css.properties.width.max-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/max-content)
+  - [`css.properties.width.min-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/min-content)
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `min-max-width-height`:
+  - [`css.properties.max-height`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-height)
+  - `css.properties.max-height.none`
+  - [`css.properties.max-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-width)
+  - `css.properties.max-width.none`
+  - [`css.properties.min-height`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-height)
+  - `css.properties.min-height.auto`
+  - [`css.properties.min-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-width)
+  - `css.properties.min-width.auto`
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `width-height`:
+  - [`css.properties.height`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/height)
+  - `css.properties.height.auto`
+  - [`css.properties.width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/width)
+  - `css.properties.width.auto`
+  - `css.properties.width.is_animatable`
+- [css-sizing-4](https://www.w3.org/TR/css-sizing-4/) is referenced by BCD keys used to define feature `aspect-ratio`:
+  - [`css.properties.aspect-ratio`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/aspect-ratio)
+  - `css.properties.aspect-ratio.auto`
+- [css-sizing-4](https://www.w3.org/TR/css-sizing-4/) is referenced by BCD keys used to define feature `contain-intrinsic-size`:
+  - [`css.properties.contain-intrinsic-block-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-block-size)
+  - `css.properties.contain-intrinsic-block-size.none`
+  - [`css.properties.contain-intrinsic-height`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-height)
+  - `css.properties.contain-intrinsic-height.none`
+  - [`css.properties.contain-intrinsic-inline-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-inline-size)
+  - `css.properties.contain-intrinsic-inline-size.none`
+  - [`css.properties.contain-intrinsic-size`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-size)
+  - `css.properties.contain-intrinsic-size.auto_none`
+  - `css.properties.contain-intrinsic-size.none`
+  - [`css.properties.contain-intrinsic-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-width)
+  - `css.properties.contain-intrinsic-width.none`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `hyphenate-character`:
+  - [`css.properties.hyphenate-character`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-character)
+  - `css.properties.hyphenate-character.auto`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `mathml`:
+  - `css.properties.text-transform.math-auto`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `text-transform`:
+  - [`css.properties.text-transform`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-transform)
+  - `css.properties.text-transform.capitalize`
+  - `css.properties.text-transform.full-size-kana`
+  - `css.properties.text-transform.full-width`
+  - `css.properties.text-transform.lowercase`
+  - `css.properties.text-transform.none`
+  - `css.properties.text-transform.uppercase`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `white-space`:
+  - [`css.properties.white-space`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/white-space)
+  - `css.properties.white-space.shorthand_values`
+  - `css.properties.white-space.svg_elements`
+  - `css.properties.white-space.textarea_support`
+  - [`svg.global_attributes.white-space`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/white-space)
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `white-space-collapse`:
+  - [`css.properties.white-space-collapse`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/white-space-collapse)
+  - `css.properties.white-space-collapse.break-spaces`
+  - `css.properties.white-space-collapse.collapse`
+  - `css.properties.white-space-collapse.preserve`
+  - `css.properties.white-space-collapse.preserve-breaks`
+  - `css.properties.white-space-collapse.preserve-spaces`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-decoration`:
+  - [`css.properties.text-decoration`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration)
+  - `css.properties.text-decoration-style.wavy`
+  - [`css.properties.text-decoration-thickness`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-thickness)
+  - `css.properties.text-decoration-thickness.auto`
+  - `css.properties.text-decoration-thickness.from-font`
+  - `css.properties.text-decoration.includes_color-and-style`
+  - `css.properties.text-decoration.includes_thickness`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-decoration-skip-ink`:
+  - [`css.properties.text-decoration-skip-ink`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink)
+  - `css.properties.text-decoration-skip-ink.auto`
+  - `css.properties.text-decoration-skip-ink.none`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-shadow`:
+  - `css.properties.text-shadow.none`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-underline-offset`:
+  - [`css.properties.text-underline-offset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-underline-offset)
+  - `css.properties.text-underline-offset.auto`
+  - `css.properties.text-underline-offset.percentage`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-underline-position`:
+  - `css.properties.text-underline-position.from-font`
+- [css-transforms-2](https://www.w3.org/TR/css-transforms-2/) is referenced by BCD keys used to define feature `individual-transforms`:
+  - [`css.properties.rotate`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rotate)
+  - `css.properties.rotate.none`
+  - `css.properties.rotate.x_y_z_angle`
+  - [`css.properties.scale`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scale)
+  - `css.properties.scale.none`
+  - [`css.properties.translate`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/translate)
+  - `css.properties.translate.none`
+- [css-transforms-2](https://www.w3.org/TR/css-transforms-2/) is referenced by BCD keys used to define feature `transforms2d`:
+  - [`css.properties.transform`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform)
+  - [`css.types.transform-function`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function)
+- [css-transforms-2](https://www.w3.org/TR/css-transforms-2/) is referenced by BCD keys used to define feature `transforms3d`:
+  - [`css.properties.backface-visibility`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backface-visibility)
+  - [`css.properties.perspective`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/perspective)
+  - [`css.properties.perspective-origin`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/perspective-origin)
+  - `css.properties.perspective-origin.bottom`
+  - `css.properties.perspective-origin.center`
+  - `css.properties.perspective-origin.left`
+  - `css.properties.perspective-origin.right`
+  - `css.properties.perspective-origin.top`
+  - `css.properties.perspective.none`
+  - [`css.properties.transform-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-style)
+  - `css.properties.transform.3d`
+  - [`css.types.transform-function.matrix3d`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/matrix3d)
+  - [`css.types.transform-function.perspective`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/perspective)
+  - `css.types.transform-function.perspective.none`
+  - [`css.types.transform-function.rotate3d`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/rotate3d)
+  - [`css.types.transform-function.rotateX`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/rotateX)
+  - [`css.types.transform-function.rotateY`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/rotateY)
+  - [`css.types.transform-function.rotateZ`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/rotateZ)
+  - [`css.types.transform-function.scale3d`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/scale3d)
+  - [`css.types.transform-function.scaleZ`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/scaleZ)
+  - [`css.types.transform-function.translate3d`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/translate3d)
+  - [`css.types.transform-function.translateZ`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/translateZ)
+- [css-transitions-1](https://www.w3.org/TR/css-transitions-1/) is referenced by BCD keys used to define feature `transitions`:
+  - [`api.Element.transitioncancel_event`](https://developer.mozilla.org/docs/Web/API/Element/transitioncancel_event)
+  - [`api.Element.transitionend_event`](https://developer.mozilla.org/docs/Web/API/Element/transitionend_event)
+  - [`api.Element.transitionrun_event`](https://developer.mozilla.org/docs/Web/API/Element/transitionrun_event)
+  - [`api.Element.transitionstart_event`](https://developer.mozilla.org/docs/Web/API/Element/transitionstart_event)
+  - [`api.TransitionEvent`](https://developer.mozilla.org/docs/Web/API/TransitionEvent)
+  - [`api.TransitionEvent.TransitionEvent`](https://developer.mozilla.org/docs/Web/API/TransitionEvent/TransitionEvent)
+  - [`api.TransitionEvent.elapsedTime`](https://developer.mozilla.org/docs/Web/API/TransitionEvent/elapsedTime)
+  - [`api.TransitionEvent.propertyName`](https://developer.mozilla.org/docs/Web/API/TransitionEvent/propertyName)
+  - [`api.TransitionEvent.pseudoElement`](https://developer.mozilla.org/docs/Web/API/TransitionEvent/pseudoElement)
+  - [`css.properties.transition`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition)
+  - [`css.properties.transition-delay`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-delay)
+  - [`css.properties.transition-duration`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-duration)
+  - [`css.properties.transition-property`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-property)
+  - `css.properties.transition-property.IDENT_value`
+  - `css.properties.transition-property.all`
+  - `css.properties.transition-property.none`
+  - [`css.properties.transition-timing-function`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-timing-function)
+  - `css.properties.transition.all`
+  - `css.properties.transition.none`
+- [css-transitions-2](https://www.w3.org/TR/css-transitions-2/) is referenced by BCD keys used to define feature `transitions`:
+  - [`api.CSSTransition`](https://developer.mozilla.org/docs/Web/API/CSSTransition)
+  - [`api.CSSTransition.transitionProperty`](https://developer.mozilla.org/docs/Web/API/CSSTransition/transitionProperty)
+- [css-typed-om-1](https://www.w3.org/TR/css-typed-om-1/) is referenced by BCD keys used to define feature `mathml`:
+  - [`api.MathMLElement.attributeStyleMap`](https://developer.mozilla.org/docs/Web/API/MathMLElement/attributeStyleMap)
+- [css-typed-om-1](https://www.w3.org/TR/css-typed-om-1/) is referenced by BCD keys used to define feature `svg`:
+  - [`api.SVGElement.attributeStyleMap`](https://developer.mozilla.org/docs/Web/API/SVGElement/attributeStyleMap)
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `appearance`:
+  - [`css.properties.appearance`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/appearance)
+  - `css.properties.appearance.auto`
+  - `css.properties.appearance.button`
+  - `css.properties.appearance.checkbox`
+  - `css.properties.appearance.listbox`
+  - `css.properties.appearance.menulist`
+  - `css.properties.appearance.menulist-button`
+  - `css.properties.appearance.meter`
+  - `css.properties.appearance.none`
+  - `css.properties.appearance.progress-bar`
+  - `css.properties.appearance.radio`
+  - `css.properties.appearance.searchfield`
+  - `css.properties.appearance.textarea`
+  - `css.properties.appearance.textfield`
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `caret-color`:
+  - [`css.properties.caret-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-color)
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `outline`:
+  - [`css.properties.outline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline)
+  - `css.properties.outline.auto`
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `outlines`:
+  - [`css.properties.outline-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-color)
+  - [`css.properties.outline-offset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-offset)
+  - [`css.properties.outline-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-style)
+  - `css.properties.outline-style.auto`
+  - [`css.properties.outline-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-width)
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `pointer-events`:
+  - [`css.properties.pointer-events`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/pointer-events)
+  - `css.properties.pointer-events.html_elements`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `animations-css`:
+  - [`css.types.time`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/time)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `calc`:
+  - [`css.types.calc`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc)
+  - `css.types.calc.nested`
+  - `css.types.calc.number_values`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `calc-constants`:
+  - [`css.types.calc-keyword`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc-keyword)
+  - `css.types.calc-keyword.NaN`
+  - `css.types.calc-keyword.e`
+  - `css.types.calc-keyword.infinity`
+  - `css.types.calc-keyword.pi`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `cap`:
+  - `css.types.length.cap`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `ch`:
+  - `css.types.length.ch`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `color-function`:
+  - `css.types.color.color.mixed_type_parameters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `content`:
+  - [`css.properties.content.url`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/url_function)
+  - [`css.types.string`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/string)
+  - `css.types.string.unicode_escaped_characters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `em-unit`:
+  - `css.types.length.em`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `ex`:
+  - `css.types.length.ex`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `exp-functions`:
+  - [`css.types.exp`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/exp)
+  - [`css.types.hypot`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/hypot)
+  - [`css.types.log`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/log)
+  - [`css.types.pow`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/pow)
+  - [`css.types.sqrt`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sqrt)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `font-face`:
+  - [`css.types.url`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/url_function)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `font-stretch`:
+  - `css.properties.font-stretch.percentage`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `font-weight`:
+  - `css.properties.font-weight.number`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `gradients`:
+  - `css.types.gradient.linear-gradient.unitless_0_angle`
+  - `css.types.gradient.repeating-linear-gradient.unitless_0_angle`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `grid`:
+  - `css.properties.gap.grid_context.calc_values`
+  - `css.properties.gap.grid_context.percentage_values`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `hsl`:
+  - `css.types.color.hsl.mixed_type_parameters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `hwb`:
+  - `css.types.color.hwb.mixed_type_parameters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `ic`:
+  - `css.types.length.ic`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `lab`:
+  - `css.types.color.lab.mixed_type_parameters`
+  - `css.types.color.lch.mixed_type_parameters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `lh`:
+  - `css.types.length.lh`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `list-style`:
+  - `css.properties.list-style-type.string`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `media-queries`:
+  - [`css.at-rules.media.calc`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/calc)
+  - [`css.types.ratio`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/ratio)
+  - `css.types.ratio.number_value`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `min-max-clamp`:
+  - [`css.types.clamp`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/clamp)
+  - [`css.types.max`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/max)
+  - [`css.types.min`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/min)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `motion-path`:
+  - `css.properties.offset-anchor.bottom`
+  - `css.properties.offset-anchor.center`
+  - `css.properties.offset-anchor.left`
+  - `css.properties.offset-anchor.right`
+  - `css.properties.offset-anchor.top`
+  - `css.properties.offset-position.bottom`
+  - `css.properties.offset-position.center`
+  - `css.properties.offset-position.left`
+  - `css.properties.offset-position.right`
+  - `css.properties.offset-position.top`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `multi-column`:
+  - `css.properties.column-gap.multicol_context.calc_values`
+  - `css.properties.column-gap.multicol_context.percentage_values`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `oklab`:
+  - `css.types.color.oklab.mixed_type_parameters`
+  - `css.types.color.oklch.mixed_type_parameters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `opacity`:
+  - `css.properties.opacity.percentages`
+  - [`css.types.number`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/number)
+  - `css.types.number.scientific_notation`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `q-unit`:
+  - `css.types.length.Q`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `rem`:
+  - `css.types.length.rem`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `resolution`:
+  - [`css.types.resolution`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/resolution)
+  - `css.types.resolution.dpcm`
+  - `css.types.resolution.dpi`
+  - `css.types.resolution.dppx`
+  - `css.types.resolution.x`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `rgb`:
+  - `css.types.color.rgb.float_values`
+  - `css.types.color.rgb.mixed_type_parameters`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `rlh`:
+  - `css.types.length.rlh`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `shape-outside`:
+  - `css.properties.shape-image-threshold.percentages`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `tab-size`:
+  - [`css.properties.tab-size.length`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `text-decoration`:
+  - `css.properties.text-decoration-thickness.percentage`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `transforms2d`:
+  - [`css.types.angle`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle)
+  - [`css.types.angle-percentage`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle-percentage)
+  - `css.types.angle.deg`
+  - `css.types.angle.grad`
+  - `css.types.angle.rad`
+  - `css.types.angle.turn`
+  - [`css.types.position`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/position_value)
+  - `css.types.position.four_value_syntax`
+  - `css.types.position.keyword_value_syntax`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `transitions`:
+  - `css.properties.transition-property.IDENT_value`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `trig-functions`:
+  - [`css.types.acos`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/acos)
+  - [`css.types.asin`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/asin)
+  - [`css.types.atan`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/atan)
+  - [`css.types.atan2`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/atan2)
+  - [`css.types.cos`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/cos)
+  - [`css.types.sin`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sin)
+  - [`css.types.tan`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/tan)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `viewport-unit-variants`:
+  - `css.types.length.vb`
+  - `css.types.length.vi`
+  - `css.types.length.viewport_percentage_units_dynamic`
+  - `css.types.length.viewport_percentage_units_large`
+  - `css.types.length.viewport_percentage_units_small`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `viewport-units`:
+  - `css.types.length.vh`
+  - `css.types.length.vmax`
+  - `css.types.length.vmin`
+  - `css.types.length.vw`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `width-height`:
+  - [`css.types.dimension`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/dimension)
+  - [`css.types.length`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length)
+  - [`css.types.length-percentage`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length-percentage)
+  - [`css.types.percentage`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/percentage)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `z-index`:
+  - [`css.types.integer`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/integer)
+- [css-values-5](https://www.w3.org/TR/css-values-5/) is referenced by BCD keys used to define feature `attr-contents`:
+  - [`css.types.attr`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/attr)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `cascade-layers`:
+  - [`api.CSSImportRule.layerName`](https://developer.mozilla.org/docs/Web/API/CSSImportRule/layerName)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `constructed-stylesheets`:
+  - [`api.CSSStyleSheet.CSSStyleSheet`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/CSSStyleSheet)
+  - `api.CSSStyleSheet.CSSStyleSheet.options_baseURL_parameter`
+  - [`api.CSSStyleSheet.replace`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/replace)
+  - [`api.CSSStyleSheet.replaceSync`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/replaceSync)
+  - [`api.Document.adoptedStyleSheets`](https://developer.mozilla.org/docs/Web/API/Document/adoptedStyleSheets)
+  - [`api.ShadowRoot.adoptedStyleSheets`](https://developer.mozilla.org/docs/Web/API/ShadowRoot/adoptedStyleSheets)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `css-escape`:
+  - [`api.CSS.escape_static`](https://developer.mozilla.org/docs/Web/API/CSS/escape_static)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `css-object-model`:
+  - [`api.CSS`](https://developer.mozilla.org/docs/Web/API/CSS)
+  - [`api.CSSGroupingRule`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule)
+  - [`api.CSSGroupingRule.cssRules`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule/cssRules)
+  - [`api.CSSGroupingRule.deleteRule`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule/deleteRule)
+  - [`api.CSSGroupingRule.insertRule`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule/insertRule)
+  - `api.CSSMarginRule`
+  - `api.CSSMarginRule.name`
+  - `api.CSSMarginRule.style`
+  - [`api.CSSPageDescriptors`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors)
+  - [`api.CSSPageDescriptors.margin`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin)
+  - [`api.CSSPageDescriptors.margin-bottom`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-bottom)
+  - [`api.CSSPageDescriptors.margin-left`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-left)
+  - [`api.CSSPageDescriptors.margin-right`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-right)
+  - [`api.CSSPageDescriptors.margin-top`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-top)
+  - [`api.CSSPageDescriptors.marginBottom`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#marginbottom)
+  - [`api.CSSPageDescriptors.marginLeft`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#marginleft)
+  - [`api.CSSPageDescriptors.marginRight`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#marginright)
+  - [`api.CSSPageDescriptors.marginTop`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margintop)
+  - [`api.CSSPageDescriptors.page-orientation`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#page-orientation)
+  - [`api.CSSPageDescriptors.pageOrientation`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#pageorientation)
+  - [`api.CSSPageDescriptors.size`](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#size)
+  - [`api.CSSPageRule`](https://developer.mozilla.org/docs/Web/API/CSSPageRule)
+  - [`api.CSSPageRule.selectorText`](https://developer.mozilla.org/docs/Web/API/CSSPageRule/selectorText)
+  - [`api.CSSPageRule.style`](https://developer.mozilla.org/docs/Web/API/CSSPageRule/style)
+  - `api.CSSPageRule.style.type_CSSPageDescriptors`
+  - [`api.CSSRule`](https://developer.mozilla.org/docs/Web/API/CSSRule)
+  - [`api.CSSRule.cssText`](https://developer.mozilla.org/docs/Web/API/CSSRule/cssText)
+  - [`api.CSSRule.parentRule`](https://developer.mozilla.org/docs/Web/API/CSSRule/parentRule)
+  - [`api.CSSRule.parentStyleSheet`](https://developer.mozilla.org/docs/Web/API/CSSRule/parentStyleSheet)
+  - [`api.CSSRuleList`](https://developer.mozilla.org/docs/Web/API/CSSRuleList)
+  - [`api.CSSRuleList.item`](https://developer.mozilla.org/docs/Web/API/CSSRuleList/item)
+  - [`api.CSSRuleList.length`](https://developer.mozilla.org/docs/Web/API/CSSRuleList/length)
+  - [`api.CSSStyleDeclaration`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration)
+  - `api.CSSStyleDeclaration.@@iterator`
+  - [`api.CSSStyleDeclaration.cssText`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/cssText)
+  - [`api.CSSStyleDeclaration.getPropertyPriority`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/getPropertyPriority)
+  - [`api.CSSStyleDeclaration.getPropertyValue`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/getPropertyValue)
+  - [`api.CSSStyleDeclaration.item`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/item)
+  - [`api.CSSStyleDeclaration.length`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/length)
+  - [`api.CSSStyleDeclaration.parentRule`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/parentRule)
+  - [`api.CSSStyleDeclaration.removeProperty`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/removeProperty)
+  - [`api.CSSStyleDeclaration.setProperty`](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/setProperty)
+  - [`api.CSSStyleRule`](https://developer.mozilla.org/docs/Web/API/CSSStyleRule)
+  - [`api.CSSStyleRule.selectorText`](https://developer.mozilla.org/docs/Web/API/CSSStyleRule/selectorText)
+  - [`api.CSSStyleRule.style`](https://developer.mozilla.org/docs/Web/API/CSSStyleRule/style)
+  - [`api.CSSStyleSheet`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet)
+  - [`api.CSSStyleSheet.cssRules`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/cssRules)
+  - [`api.CSSStyleSheet.deleteRule`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/deleteRule)
+  - [`api.CSSStyleSheet.insertRule`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/insertRule)
+  - `api.CSSStyleSheet.insertRule.index_parameter_optional`
+  - [`api.CSSStyleSheet.ownerRule`](https://developer.mozilla.org/docs/Web/API/CSSStyleSheet/ownerRule)
+  - [`api.Document.styleSheets`](https://developer.mozilla.org/docs/Web/API/Document/styleSheets)
+  - [`api.HTMLElement.style`](https://developer.mozilla.org/docs/Web/API/HTMLElement/style)
+  - [`api.HTMLLinkElement.sheet`](https://developer.mozilla.org/docs/Web/API/HTMLLinkElement/sheet)
+  - [`api.HTMLStyleElement.sheet`](https://developer.mozilla.org/docs/Web/API/HTMLStyleElement/sheet)
+  - [`api.MediaList`](https://developer.mozilla.org/docs/Web/API/MediaList)
+  - [`api.MediaList.appendMedium`](https://developer.mozilla.org/docs/Web/API/MediaList/appendMedium)
+  - [`api.MediaList.deleteMedium`](https://developer.mozilla.org/docs/Web/API/MediaList/deleteMedium)
+  - [`api.MediaList.item`](https://developer.mozilla.org/docs/Web/API/MediaList/item)
+  - [`api.MediaList.length`](https://developer.mozilla.org/docs/Web/API/MediaList/length)
+  - [`api.MediaList.mediaText`](https://developer.mozilla.org/docs/Web/API/MediaList/mediaText)
+  - [`api.MediaList.toString`](https://developer.mozilla.org/docs/Web/API/MediaList/toString)
+  - [`api.ProcessingInstruction.sheet`](https://developer.mozilla.org/docs/Web/API/ProcessingInstruction/sheet)
+  - [`api.ShadowRoot.styleSheets`](https://developer.mozilla.org/docs/Web/API/ShadowRoot/styleSheets)
+  - [`api.StyleSheet`](https://developer.mozilla.org/docs/Web/API/StyleSheet)
+  - [`api.StyleSheet.disabled`](https://developer.mozilla.org/docs/Web/API/StyleSheet/disabled)
+  - [`api.StyleSheet.href`](https://developer.mozilla.org/docs/Web/API/StyleSheet/href)
+  - [`api.StyleSheet.media`](https://developer.mozilla.org/docs/Web/API/StyleSheet/media)
+  - [`api.StyleSheet.ownerNode`](https://developer.mozilla.org/docs/Web/API/StyleSheet/ownerNode)
+  - [`api.StyleSheet.parentStyleSheet`](https://developer.mozilla.org/docs/Web/API/StyleSheet/parentStyleSheet)
+  - [`api.StyleSheet.title`](https://developer.mozilla.org/docs/Web/API/StyleSheet/title)
+  - [`api.StyleSheet.type`](https://developer.mozilla.org/docs/Web/API/StyleSheet/type)
+  - [`api.StyleSheetList`](https://developer.mozilla.org/docs/Web/API/StyleSheetList)
+  - [`api.StyleSheetList.item`](https://developer.mozilla.org/docs/Web/API/StyleSheetList/item)
+  - [`api.StyleSheetList.length`](https://developer.mozilla.org/docs/Web/API/StyleSheetList/length)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `get-computed-style`:
+  - [`api.Window.getComputedStyle`](https://developer.mozilla.org/docs/Web/API/Window/getComputedStyle)
+  - `api.Window.getComputedStyle.pseudo_element_support`
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `import`:
+  - [`api.CSSImportRule`](https://developer.mozilla.org/docs/Web/API/CSSImportRule)
+  - [`api.CSSImportRule.href`](https://developer.mozilla.org/docs/Web/API/CSSImportRule/href)
+  - [`api.CSSImportRule.media`](https://developer.mozilla.org/docs/Web/API/CSSImportRule/media)
+  - [`api.CSSImportRule.styleSheet`](https://developer.mozilla.org/docs/Web/API/CSSImportRule/styleSheet)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `mathml`:
+  - [`api.MathMLElement.style`](https://developer.mozilla.org/docs/Web/API/MathMLElement/style)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `namespace`:
+  - [`api.CSSNamespaceRule`](https://developer.mozilla.org/docs/Web/API/CSSNamespaceRule)
+  - [`api.CSSNamespaceRule.namespaceURI`](https://developer.mozilla.org/docs/Web/API/CSSNamespaceRule/namespaceURI)
+  - [`api.CSSNamespaceRule.prefix`](https://developer.mozilla.org/docs/Web/API/CSSNamespaceRule/prefix)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `nesting`:
+  - [`api.CSSStyleRule.cssRules`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule/cssRules)
+  - [`api.CSSStyleRule.deleteRule`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule/deleteRule)
+  - [`api.CSSStyleRule.insertRule`](https://developer.mozilla.org/docs/Web/API/CSSGroupingRule/insertRule)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `supports`:
+  - [`api.CSSImportRule.supportsText`](https://developer.mozilla.org/docs/Web/API/CSSImportRule/supportsText)
+- [cssom-1](https://www.w3.org/TR/cssom-1/) is referenced by BCD keys used to define feature `svg`:
+  - [`api.SVGElement.style`](https://developer.mozilla.org/docs/Web/API/SVGElement/style)
+  - [`api.SVGStyleElement.sheet`](https://developer.mozilla.org/docs/Web/API/SVGStyleElement/sheet)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `check-visibility`:
+  - [`api.Element.checkVisibility`](https://developer.mozilla.org/docs/Web/API/Element/checkVisibility)
+  - `api.Element.checkVisibility.options_checkOpacity_parameter`
+  - `api.Element.checkVisibility.options_checkVisibilityCSS_parameter`
+  - `api.Element.checkVisibility.options_contentVisibilityAuto_parameter`
+  - `api.Element.checkVisibility.options_opacityProperty_parameter`
+  - `api.Element.checkVisibility.options_visibilityProperty_parameter`
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `dom`:
+  - [`api.Document`](https://developer.mozilla.org/docs/Web/API/Document)
+  - [`api.Element`](https://developer.mozilla.org/docs/Web/API/Element)
+  - [`api.Element.clientHeight`](https://developer.mozilla.org/docs/Web/API/Element/clientHeight)
+  - [`api.Element.clientLeft`](https://developer.mozilla.org/docs/Web/API/Element/clientLeft)
+  - [`api.Element.clientTop`](https://developer.mozilla.org/docs/Web/API/Element/clientTop)
+  - [`api.Element.clientWidth`](https://developer.mozilla.org/docs/Web/API/Element/clientWidth)
+  - [`api.Element.currentCSSZoom`](https://developer.mozilla.org/docs/Web/API/Element/currentCSSZoom)
+  - [`api.Element.getBoundingClientRect`](https://developer.mozilla.org/docs/Web/API/Element/getBoundingClientRect)
+  - [`api.Element.getClientRects`](https://developer.mozilla.org/docs/Web/API/Element/getClientRects)
+  - [`api.HTMLElement.offsetHeight`](https://developer.mozilla.org/docs/Web/API/HTMLElement/offsetHeight)
+  - [`api.HTMLElement.offsetLeft`](https://developer.mozilla.org/docs/Web/API/HTMLElement/offsetLeft)
+  - [`api.HTMLElement.offsetParent`](https://developer.mozilla.org/docs/Web/API/HTMLElement/offsetParent)
+  - [`api.HTMLElement.offsetTop`](https://developer.mozilla.org/docs/Web/API/HTMLElement/offsetTop)
+  - [`api.HTMLElement.offsetWidth`](https://developer.mozilla.org/docs/Web/API/HTMLElement/offsetWidth)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `element-from-point`:
+  - [`api.Document.elementFromPoint`](https://developer.mozilla.org/docs/Web/API/Document/elementFromPoint)
+  - [`api.Document.elementsFromPoint`](https://developer.mozilla.org/docs/Web/API/Document/elementsFromPoint)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `img`:
+  - [`api.HTMLImageElement.x`](https://developer.mozilla.org/docs/Web/API/HTMLImageElement/x)
+  - [`api.HTMLImageElement.y`](https://developer.mozilla.org/docs/Web/API/HTMLImageElement/y)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `matchmedia`:
+  - [`api.MediaQueryList`](https://developer.mozilla.org/docs/Web/API/MediaQueryList)
+  - `api.MediaQueryList.EventTarget_inheritance`
+  - [`api.MediaQueryList.change_event`](https://developer.mozilla.org/docs/Web/API/MediaQueryList/change_event)
+  - [`api.MediaQueryList.matches`](https://developer.mozilla.org/docs/Web/API/MediaQueryList/matches)
+  - [`api.MediaQueryList.media`](https://developer.mozilla.org/docs/Web/API/MediaQueryList/media)
+  - [`api.MediaQueryListEvent`](https://developer.mozilla.org/docs/Web/API/MediaQueryListEvent)
+  - [`api.MediaQueryListEvent.MediaQueryListEvent`](https://developer.mozilla.org/docs/Web/API/MediaQueryListEvent/MediaQueryListEvent)
+  - [`api.MediaQueryListEvent.matches`](https://developer.mozilla.org/docs/Web/API/MediaQueryListEvent/matches)
+  - [`api.MediaQueryListEvent.media`](https://developer.mozilla.org/docs/Web/API/MediaQueryListEvent/media)
+  - [`api.Window.matchMedia`](https://developer.mozilla.org/docs/Web/API/Window/matchMedia)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `mouse-events`:
+  - [`api.MouseEvent`](https://developer.mozilla.org/docs/Web/API/MouseEvent)
+  - [`api.MouseEvent.offsetX`](https://developer.mozilla.org/docs/Web/API/MouseEvent/offsetX)
+  - [`api.MouseEvent.offsetY`](https://developer.mozilla.org/docs/Web/API/MouseEvent/offsetY)
+  - [`api.MouseEvent.pageX`](https://developer.mozilla.org/docs/Web/API/MouseEvent/pageX)
+  - [`api.MouseEvent.pageY`](https://developer.mozilla.org/docs/Web/API/MouseEvent/pageY)
+  - [`api.MouseEvent.x`](https://developer.mozilla.org/docs/Web/API/MouseEvent/x)
+  - [`api.MouseEvent.y`](https://developer.mozilla.org/docs/Web/API/MouseEvent/y)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `screen`:
+  - [`api.Screen`](https://developer.mozilla.org/docs/Web/API/Screen)
+  - [`api.Screen.availHeight`](https://developer.mozilla.org/docs/Web/API/Screen/availHeight)
+  - [`api.Screen.availWidth`](https://developer.mozilla.org/docs/Web/API/Screen/availWidth)
+  - [`api.Screen.colorDepth`](https://developer.mozilla.org/docs/Web/API/Screen/colorDepth)
+  - [`api.Screen.height`](https://developer.mozilla.org/docs/Web/API/Screen/height)
+  - [`api.Screen.pixelDepth`](https://developer.mozilla.org/docs/Web/API/Screen/pixelDepth)
+  - [`api.Screen.width`](https://developer.mozilla.org/docs/Web/API/Screen/width)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `scroll-elements`:
+  - [`api.Document.scroll_event`](https://developer.mozilla.org/docs/Web/API/Document/scroll_event)
+  - [`api.Document.scrollingElement`](https://developer.mozilla.org/docs/Web/API/Document/scrollingElement)
+  - [`api.Element.scroll`](https://developer.mozilla.org/docs/Web/API/Element/scroll)
+  - `api.Element.scroll.options_behavior_parameter`
+  - `api.Element.scroll.options_left_parameter`
+  - `api.Element.scroll.options_top_parameter`
+  - [`api.Element.scrollBy`](https://developer.mozilla.org/docs/Web/API/Element/scrollBy)
+  - `api.Element.scrollBy.options_behavior_parameter`
+  - `api.Element.scrollBy.options_left_parameter`
+  - `api.Element.scrollBy.options_top_parameter`
+  - [`api.Element.scrollHeight`](https://developer.mozilla.org/docs/Web/API/Element/scrollHeight)
+  - [`api.Element.scrollLeft`](https://developer.mozilla.org/docs/Web/API/Element/scrollLeft)
+  - [`api.Element.scrollTo`](https://developer.mozilla.org/docs/Web/API/Element/scrollTo)
+  - `api.Element.scrollTo.options_behavior_parameter`
+  - `api.Element.scrollTo.options_left_parameter`
+  - `api.Element.scrollTo.options_top_parameter`
+  - [`api.Element.scrollTop`](https://developer.mozilla.org/docs/Web/API/Element/scrollTop)
+  - [`api.Element.scrollWidth`](https://developer.mozilla.org/docs/Web/API/Element/scrollWidth)
+  - [`api.Element.scroll_event`](https://developer.mozilla.org/docs/Web/API/Element/scroll_event)
+  - [`api.Window.scroll`](https://developer.mozilla.org/docs/Web/API/Window/scroll)
+  - `api.Window.scroll.options_behavior_parameter`
+  - `api.Window.scroll.options_left_parameter`
+  - `api.Window.scroll.options_top_parameter`
+  - [`api.Window.scrollBy`](https://developer.mozilla.org/docs/Web/API/Window/scrollBy)
+  - `api.Window.scrollBy.options_behavior_parameter`
+  - `api.Window.scrollBy.options_left_parameter`
+  - `api.Window.scrollBy.options_top_parameter`
+  - [`api.Window.scrollTo`](https://developer.mozilla.org/docs/Web/API/Window/scrollTo)
+  - `api.Window.scrollTo.options_behavior_parameter`
+  - `api.Window.scrollTo.options_left_parameter`
+  - `api.Window.scrollTo.options_top_parameter`
+  - [`api.Window.scrollX`](https://developer.mozilla.org/docs/Web/API/Window/scrollX)
+  - `api.Window.scrollX.subpixel_precision`
+  - [`api.Window.scrollY`](https://developer.mozilla.org/docs/Web/API/Window/scrollY)
+  - `api.Window.scrollY.subpixel_precision`
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `scroll-into-view`:
+  - [`api.Element.scrollIntoView`](https://developer.mozilla.org/docs/Web/API/Element/scrollIntoView)
+  - `api.Element.scrollIntoView.options_parameter`
+  - `api.Element.scrollIntoView.options_parameter.block_option`
+  - `api.Element.scrollIntoView.options_parameter.inline_option`
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `selection-api`:
+  - [`api.Range`](https://developer.mozilla.org/docs/Web/API/Range)
+  - [`api.Range.getBoundingClientRect`](https://developer.mozilla.org/docs/Web/API/Range/getBoundingClientRect)
+  - [`api.Range.getClientRects`](https://developer.mozilla.org/docs/Web/API/Range/getClientRects)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `visual-viewport`:
+  - [`api.VisualViewport`](https://developer.mozilla.org/docs/Web/API/VisualViewport)
+  - [`api.VisualViewport.height`](https://developer.mozilla.org/docs/Web/API/VisualViewport/height)
+  - [`api.VisualViewport.offsetLeft`](https://developer.mozilla.org/docs/Web/API/VisualViewport/offsetLeft)
+  - [`api.VisualViewport.offsetTop`](https://developer.mozilla.org/docs/Web/API/VisualViewport/offsetTop)
+  - [`api.VisualViewport.pageLeft`](https://developer.mozilla.org/docs/Web/API/VisualViewport/pageLeft)
+  - [`api.VisualViewport.pageTop`](https://developer.mozilla.org/docs/Web/API/VisualViewport/pageTop)
+  - [`api.VisualViewport.resize_event`](https://developer.mozilla.org/docs/Web/API/VisualViewport/resize_event)
+  - [`api.VisualViewport.scale`](https://developer.mozilla.org/docs/Web/API/VisualViewport/scale)
+  - [`api.VisualViewport.scroll_event`](https://developer.mozilla.org/docs/Web/API/VisualViewport/scroll_event)
+  - [`api.VisualViewport.scrollend_event`](https://developer.mozilla.org/docs/Web/API/VisualViewport/scrollend_event)
+  - [`api.VisualViewport.width`](https://developer.mozilla.org/docs/Web/API/VisualViewport/width)
+  - [`api.Window.visualViewport`](https://developer.mozilla.org/docs/Web/API/Window/visualViewport)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `window`:
+  - [`api.Window.innerHeight`](https://developer.mozilla.org/docs/Web/API/Window/innerHeight)
+  - [`api.Window.innerWidth`](https://developer.mozilla.org/docs/Web/API/Window/innerWidth)
+  - [`api.Window.moveBy`](https://developer.mozilla.org/docs/Web/API/Window/moveBy)
+  - [`api.Window.moveTo`](https://developer.mozilla.org/docs/Web/API/Window/moveTo)
+  - [`api.Window.open`](https://developer.mozilla.org/docs/Web/API/Window/open)
+  - [`api.Window.outerHeight`](https://developer.mozilla.org/docs/Web/API/Window/outerHeight)
+  - [`api.Window.outerWidth`](https://developer.mozilla.org/docs/Web/API/Window/outerWidth)
+  - [`api.Window.resizeBy`](https://developer.mozilla.org/docs/Web/API/Window/resizeBy)
+  - [`api.Window.resizeTo`](https://developer.mozilla.org/docs/Web/API/Window/resizeTo)
+  - [`api.Window.resize_event`](https://developer.mozilla.org/docs/Web/API/Window/resize_event)
+  - [`api.Window.screen`](https://developer.mozilla.org/docs/Web/API/Window/screen)
+  - [`api.Window.screenLeft`](https://developer.mozilla.org/docs/Web/API/Window/screenLeft)
+  - [`api.Window.screenTop`](https://developer.mozilla.org/docs/Web/API/Window/screenTop)
+  - [`api.Window.screenX`](https://developer.mozilla.org/docs/Web/API/Window/screenX)
+  - [`api.Window.screenY`](https://developer.mozilla.org/docs/Web/API/Window/screenY)
+- [DOM-Parsing](https://www.w3.org/TR/DOM-Parsing/) is referenced by BCD keys used to define feature `dom`:
+  - [`api.Element`](https://developer.mozilla.org/docs/Web/API/Element)
+- [DOM-Parsing](https://www.w3.org/TR/DOM-Parsing/) is referenced by BCD keys used to define feature `selection-api`:
+  - [`api.Range`](https://developer.mozilla.org/docs/Web/API/Range)
+- [encrypted-media-2](https://www.w3.org/TR/encrypted-media-2/) is referenced by BCD keys used to define feature `encrypted-media-extensions`:
+  - [`api.HTMLMediaElement.encrypted_event`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/encrypted_event)
+  - [`api.HTMLMediaElement.mediaKeys`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/mediaKeys)
+  - [`api.HTMLMediaElement.setMediaKeys`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/setMediaKeys)
+  - [`api.HTMLMediaElement.waitingforkey_event`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/waitingforkey_event)
+  - [`api.MediaEncryptedEvent`](https://developer.mozilla.org/docs/Web/API/MediaEncryptedEvent)
+  - [`api.MediaEncryptedEvent.MediaEncryptedEvent`](https://developer.mozilla.org/docs/Web/API/MediaEncryptedEvent/MediaEncryptedEvent)
+  - [`api.MediaEncryptedEvent.initData`](https://developer.mozilla.org/docs/Web/API/MediaEncryptedEvent/initData)
+  - [`api.MediaEncryptedEvent.initDataType`](https://developer.mozilla.org/docs/Web/API/MediaEncryptedEvent/initDataType)
+  - [`api.MediaKeyMessageEvent`](https://developer.mozilla.org/docs/Web/API/MediaKeyMessageEvent)
+  - [`api.MediaKeyMessageEvent.MediaKeyMessageEvent`](https://developer.mozilla.org/docs/Web/API/MediaKeyMessageEvent/MediaKeyMessageEvent)
+  - [`api.MediaKeyMessageEvent.message`](https://developer.mozilla.org/docs/Web/API/MediaKeyMessageEvent/message)
+  - [`api.MediaKeyMessageEvent.messageType`](https://developer.mozilla.org/docs/Web/API/MediaKeyMessageEvent/messageType)
+  - [`api.MediaKeySession`](https://developer.mozilla.org/docs/Web/API/MediaKeySession)
+  - [`api.MediaKeySession.close`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/close)
+  - [`api.MediaKeySession.closed`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/closed)
+  - [`api.MediaKeySession.expiration`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/expiration)
+  - [`api.MediaKeySession.generateRequest`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/generateRequest)
+  - [`api.MediaKeySession.keyStatuses`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/keyStatuses)
+  - [`api.MediaKeySession.keystatuseschange_event`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/keystatuseschange_event)
+  - [`api.MediaKeySession.load`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/load)
+  - [`api.MediaKeySession.message_event`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/message_event)
+  - [`api.MediaKeySession.remove`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/remove)
+  - [`api.MediaKeySession.sessionId`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/sessionId)
+  - [`api.MediaKeySession.update`](https://developer.mozilla.org/docs/Web/API/MediaKeySession/update)
+  - [`api.MediaKeyStatusMap`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap)
+  - `api.MediaKeyStatusMap.@@iterator`
+  - [`api.MediaKeyStatusMap.entries`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/entries)
+  - [`api.MediaKeyStatusMap.forEach`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/forEach)
+  - [`api.MediaKeyStatusMap.get`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/get)
+  - [`api.MediaKeyStatusMap.has`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/has)
+  - [`api.MediaKeyStatusMap.keys`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/keys)
+  - [`api.MediaKeyStatusMap.size`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/size)
+  - [`api.MediaKeyStatusMap.values`](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/values)
+  - [`api.MediaKeySystemAccess`](https://developer.mozilla.org/docs/Web/API/MediaKeySystemAccess)
+  - [`api.MediaKeySystemAccess.createMediaKeys`](https://developer.mozilla.org/docs/Web/API/MediaKeySystemAccess/createMediaKeys)
+  - [`api.MediaKeySystemAccess.getConfiguration`](https://developer.mozilla.org/docs/Web/API/MediaKeySystemAccess/getConfiguration)
+  - [`api.MediaKeySystemAccess.keySystem`](https://developer.mozilla.org/docs/Web/API/MediaKeySystemAccess/keySystem)
+  - [`api.MediaKeys`](https://developer.mozilla.org/docs/Web/API/MediaKeys)
+  - [`api.MediaKeys.createSession`](https://developer.mozilla.org/docs/Web/API/MediaKeys/createSession)
+  - [`api.MediaKeys.getStatusForPolicy`](https://developer.mozilla.org/docs/Web/API/MediaKeys/getStatusForPolicy)
+  - [`api.MediaKeys.setServerCertificate`](https://developer.mozilla.org/docs/Web/API/MediaKeys/setServerCertificate)
+  - [`api.Navigator.requestMediaKeySystemAccess`](https://developer.mozilla.org/docs/Web/API/Navigator/requestMediaKeySystemAccess)
+  - `html.elements.iframe.allow.encrypted-media`
+  - [`http.headers.Permissions-Policy.encrypted-media`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/encrypted-media)
+- [FileAPI](https://www.w3.org/TR/FileAPI/) is referenced by BCD keys used to define feature `file`:
+  - [`api.Blob`](https://developer.mozilla.org/docs/Web/API/Blob)
+  - [`api.Blob.Blob`](https://developer.mozilla.org/docs/Web/API/Blob/Blob)
+  - [`api.Blob.arrayBuffer`](https://developer.mozilla.org/docs/Web/API/Blob/arrayBuffer)
+  - [`api.Blob.bytes`](https://developer.mozilla.org/docs/Web/API/Blob/bytes)
+  - [`api.Blob.size`](https://developer.mozilla.org/docs/Web/API/Blob/size)
+  - [`api.Blob.slice`](https://developer.mozilla.org/docs/Web/API/Blob/slice)
+  - [`api.Blob.stream`](https://developer.mozilla.org/docs/Web/API/Blob/stream)
+  - [`api.Blob.text`](https://developer.mozilla.org/docs/Web/API/Blob/text)
+  - [`api.Blob.type`](https://developer.mozilla.org/docs/Web/API/Blob/type)
+  - [`api.File`](https://developer.mozilla.org/docs/Web/API/File)
+  - [`api.File.File`](https://developer.mozilla.org/docs/Web/API/File/File)
+  - [`api.File.lastModified`](https://developer.mozilla.org/docs/Web/API/File/lastModified)
+  - [`api.File.name`](https://developer.mozilla.org/docs/Web/API/File/name)
+  - [`api.FileList`](https://developer.mozilla.org/docs/Web/API/FileList)
+  - [`api.FileList.item`](https://developer.mozilla.org/docs/Web/API/FileList/item)
+  - [`api.FileList.length`](https://developer.mozilla.org/docs/Web/API/FileList/length)
+  - [`api.FileReader`](https://developer.mozilla.org/docs/Web/API/FileReader)
+  - [`api.FileReader.FileReader`](https://developer.mozilla.org/docs/Web/API/FileReader/FileReader)
+  - [`api.FileReader.abort`](https://developer.mozilla.org/docs/Web/API/FileReader/abort)
+  - [`api.FileReader.abort_event`](https://developer.mozilla.org/docs/Web/API/FileReader/abort_event)
+  - [`api.FileReader.error`](https://developer.mozilla.org/docs/Web/API/FileReader/error)
+  - [`api.FileReader.error_event`](https://developer.mozilla.org/docs/Web/API/FileReader/error_event)
+  - [`api.FileReader.load_event`](https://developer.mozilla.org/docs/Web/API/FileReader/load_event)
+  - [`api.FileReader.loadend_event`](https://developer.mozilla.org/docs/Web/API/FileReader/loadend_event)
+  - [`api.FileReader.loadstart_event`](https://developer.mozilla.org/docs/Web/API/FileReader/loadstart_event)
+  - [`api.FileReader.progress_event`](https://developer.mozilla.org/docs/Web/API/FileReader/progress_event)
+  - [`api.FileReader.readAsArrayBuffer`](https://developer.mozilla.org/docs/Web/API/FileReader/readAsArrayBuffer)
+  - [`api.FileReader.readAsDataURL`](https://developer.mozilla.org/docs/Web/API/FileReader/readAsDataURL)
+  - [`api.FileReader.readAsText`](https://developer.mozilla.org/docs/Web/API/FileReader/readAsText)
+  - [`api.FileReader.readyState`](https://developer.mozilla.org/docs/Web/API/FileReader/readyState)
+  - [`api.FileReader.result`](https://developer.mozilla.org/docs/Web/API/FileReader/result)
+  - `api.FileReader.worker_support`
+  - [`api.FileReaderSync`](https://developer.mozilla.org/docs/Web/API/FileReaderSync)
+  - [`api.FileReaderSync.FileReaderSync`](https://developer.mozilla.org/docs/Web/API/FileReaderSync/FileReaderSync)
+  - [`api.FileReaderSync.readAsArrayBuffer`](https://developer.mozilla.org/docs/Web/API/FileReaderSync/readAsArrayBuffer)
+  - [`api.FileReaderSync.readAsDataURL`](https://developer.mozilla.org/docs/Web/API/FileReaderSync/readAsDataURL)
+  - [`api.FileReaderSync.readAsText`](https://developer.mozilla.org/docs/Web/API/FileReaderSync/readAsText)
+  - `api.FileReaderSync.worker_support`
+  - [`api.URL.createObjectURL_static`](https://developer.mozilla.org/docs/Web/API/URL/createObjectURL_static)
+  - [`api.URL.revokeObjectURL_static`](https://developer.mozilla.org/docs/Web/API/URL/revokeObjectURL_static)
+- [fill-stroke-3](https://www.w3.org/TR/fill-stroke-3/) is referenced by BCD keys used to define feature `opacity-svg`:
+  - [`css.properties.fill-opacity`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill-opacity)
+  - [`css.properties.stroke-opacity`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-opacity)
+- [fill-stroke-3](https://www.w3.org/TR/fill-stroke-3/) is referenced by BCD keys used to define feature `svg`:
+  - [`css.properties.fill-rule`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill-rule)
+  - `css.properties.fill-rule.evenodd`
+  - `css.properties.fill-rule.nonzero`
+  - `css.properties.stroke-color`
+  - [`css.properties.stroke-dasharray`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-dasharray)
+  - `css.properties.stroke-dasharray.none`
+  - [`css.properties.stroke-dashoffset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-dashoffset)
+  - [`css.properties.stroke-linecap`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-linecap)
+  - `css.properties.stroke-linecap.butt`
+  - `css.properties.stroke-linecap.round`
+  - `css.properties.stroke-linecap.square`
+  - [`css.properties.stroke-linejoin`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-linejoin)
+  - `css.properties.stroke-linejoin.bevel`
+  - `css.properties.stroke-linejoin.miter`
+  - `css.properties.stroke-linejoin.round`
+  - [`css.properties.stroke-miterlimit`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-miterlimit)
+  - [`css.properties.stroke-width`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-width)
+- [filter-effects-1](https://www.w3.org/TR/filter-effects-1/) is referenced by BCD keys used to define feature `filter`:
+  - [`css.properties.filter`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/filter)
+  - `css.properties.filter.blur`
+  - `css.properties.filter.brightness`
+  - `css.properties.filter.contrast`
+  - `css.properties.filter.drop-shadow`
+  - `css.properties.filter.grayscale`
+  - `css.properties.filter.hue-rotate`
+  - `css.properties.filter.invert`
+  - `css.properties.filter.opacity`
+  - `css.properties.filter.saturate`
+  - `css.properties.filter.sepia`
+  - [`css.types.filter-function`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function)
+  - [`css.types.filter-function.blur`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/blur)
+  - [`css.types.filter-function.brightness`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/brightness)
+  - [`css.types.filter-function.contrast`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/contrast)
+  - [`css.types.filter-function.drop-shadow`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/drop-shadow)
+  - [`css.types.filter-function.grayscale`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/grayscale)
+  - [`css.types.filter-function.hue-rotate`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/hue-rotate)
+  - [`css.types.filter-function.invert`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/invert)
+  - [`css.types.filter-function.opacity`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/opacity)
+  - [`css.types.filter-function.saturate`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/saturate)
+  - [`css.types.filter-function.sepia`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/filter-function/sepia)
+- [filter-effects-1](https://www.w3.org/TR/filter-effects-1/) is referenced by BCD keys used to define feature `svg`:
+  - [`api.SVGComponentTransferFunctionElement`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement)
+  - [`api.SVGComponentTransferFunctionElement.amplitude`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/amplitude)
+  - [`api.SVGComponentTransferFunctionElement.exponent`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/exponent)
+  - [`api.SVGComponentTransferFunctionElement.intercept`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/intercept)
+  - [`api.SVGComponentTransferFunctionElement.offset`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/offset)
+  - [`api.SVGComponentTransferFunctionElement.slope`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/slope)
+  - [`api.SVGComponentTransferFunctionElement.tableValues`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/tableValues)
+  - [`api.SVGComponentTransferFunctionElement.type`](https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement/type)
+  - [`svg.global_attributes.color-interpolation-filters`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/color-interpolation-filters)
+  - [`svg.global_attributes.lighting-color`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/lighting-color)
+- [filter-effects-1](https://www.w3.org/TR/filter-effects-1/) is referenced by BCD keys used to define feature `svg-filters`:
+  - [`api.SVGFEBlendElement`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement)
+  - [`api.SVGFEBlendElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/height)
+  - [`api.SVGFEBlendElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/in1)
+  - [`api.SVGFEBlendElement.in2`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/in2)
+  - [`api.SVGFEBlendElement.mode`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/mode)
+  - [`api.SVGFEBlendElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/result)
+  - [`api.SVGFEBlendElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/width)
+  - [`api.SVGFEBlendElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/x)
+  - [`api.SVGFEBlendElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement/y)
+  - [`api.SVGFEColorMatrixElement`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement)
+  - [`api.SVGFEColorMatrixElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/height)
+  - [`api.SVGFEColorMatrixElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/in1)
+  - [`api.SVGFEColorMatrixElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/result)
+  - [`api.SVGFEColorMatrixElement.type`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/type)
+  - [`api.SVGFEColorMatrixElement.values`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/values)
+  - [`api.SVGFEColorMatrixElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/width)
+  - [`api.SVGFEColorMatrixElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/x)
+  - [`api.SVGFEColorMatrixElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement/y)
+  - [`api.SVGFEComponentTransferElement`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement)
+  - [`api.SVGFEComponentTransferElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement/height)
+  - [`api.SVGFEComponentTransferElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement/in1)
+  - [`api.SVGFEComponentTransferElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement/result)
+  - [`api.SVGFEComponentTransferElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement/width)
+  - [`api.SVGFEComponentTransferElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement/x)
+  - [`api.SVGFEComponentTransferElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement/y)
+  - [`api.SVGFECompositeElement`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement)
+  - [`api.SVGFECompositeElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/height)
+  - [`api.SVGFECompositeElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/in1)
+  - [`api.SVGFECompositeElement.in2`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/in2)
+  - [`api.SVGFECompositeElement.k1`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/k1)
+  - [`api.SVGFECompositeElement.k2`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/k2)
+  - [`api.SVGFECompositeElement.k3`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/k3)
+  - [`api.SVGFECompositeElement.k4`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/k4)
+  - [`api.SVGFECompositeElement.operator`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/operator)
+  - [`api.SVGFECompositeElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/result)
+  - [`api.SVGFECompositeElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/width)
+  - [`api.SVGFECompositeElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/x)
+  - [`api.SVGFECompositeElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement/y)
+  - [`api.SVGFEConvolveMatrixElement`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement)
+  - [`api.SVGFEConvolveMatrixElement.bias`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/bias)
+  - [`api.SVGFEConvolveMatrixElement.divisor`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/divisor)
+  - [`api.SVGFEConvolveMatrixElement.edgeMode`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/edgeMode)
+  - [`api.SVGFEConvolveMatrixElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/height)
+  - [`api.SVGFEConvolveMatrixElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/in1)
+  - [`api.SVGFEConvolveMatrixElement.kernelMatrix`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/kernelMatrix)
+  - [`api.SVGFEConvolveMatrixElement.kernelUnitLengthX`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/kernelUnitLengthX)
+  - [`api.SVGFEConvolveMatrixElement.kernelUnitLengthY`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/kernelUnitLengthY)
+  - [`api.SVGFEConvolveMatrixElement.orderX`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/orderX)
+  - [`api.SVGFEConvolveMatrixElement.orderY`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/orderY)
+  - [`api.SVGFEConvolveMatrixElement.preserveAlpha`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/preserveAlpha)
+  - [`api.SVGFEConvolveMatrixElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/result)
+  - [`api.SVGFEConvolveMatrixElement.targetX`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/targetX)
+  - [`api.SVGFEConvolveMatrixElement.targetY`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/targetY)
+  - [`api.SVGFEConvolveMatrixElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/width)
+  - [`api.SVGFEConvolveMatrixElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/x)
+  - [`api.SVGFEConvolveMatrixElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement/y)
+  - [`api.SVGFEDiffuseLightingElement`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement)
+  - [`api.SVGFEDiffuseLightingElement.diffuseConstant`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/diffuseConstant)
+  - [`api.SVGFEDiffuseLightingElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/height)
+  - [`api.SVGFEDiffuseLightingElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/in1)
+  - [`api.SVGFEDiffuseLightingElement.kernelUnitLengthX`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/kernelUnitLengthX)
+  - [`api.SVGFEDiffuseLightingElement.kernelUnitLengthY`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/kernelUnitLengthY)
+  - [`api.SVGFEDiffuseLightingElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/result)
+  - [`api.SVGFEDiffuseLightingElement.surfaceScale`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/surfaceScale)
+  - [`api.SVGFEDiffuseLightingElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/width)
+  - [`api.SVGFEDiffuseLightingElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/x)
+  - [`api.SVGFEDiffuseLightingElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement/y)
+  - [`api.SVGFEDisplacementMapElement`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement)
+  - [`api.SVGFEDisplacementMapElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/height)
+  - [`api.SVGFEDisplacementMapElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/in1)
+  - [`api.SVGFEDisplacementMapElement.in2`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/in2)
+  - [`api.SVGFEDisplacementMapElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/result)
+  - [`api.SVGFEDisplacementMapElement.scale`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/scale)
+  - [`api.SVGFEDisplacementMapElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/width)
+  - [`api.SVGFEDisplacementMapElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/x)
+  - [`api.SVGFEDisplacementMapElement.xChannelSelector`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/xChannelSelector)
+  - [`api.SVGFEDisplacementMapElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/y)
+  - [`api.SVGFEDisplacementMapElement.yChannelSelector`](https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement/yChannelSelector)
+  - [`api.SVGFEDistantLightElement`](https://developer.mozilla.org/docs/Web/API/SVGFEDistantLightElement)
+  - [`api.SVGFEDistantLightElement.azimuth`](https://developer.mozilla.org/docs/Web/API/SVGFEDistantLightElement/azimuth)
+  - [`api.SVGFEDistantLightElement.elevation`](https://developer.mozilla.org/docs/Web/API/SVGFEDistantLightElement/elevation)
+  - [`api.SVGFEDropShadowElement`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement)
+  - [`api.SVGFEDropShadowElement.dx`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/dx)
+  - [`api.SVGFEDropShadowElement.dy`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/dy)
+  - [`api.SVGFEDropShadowElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/height)
+  - [`api.SVGFEDropShadowElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/in1)
+  - [`api.SVGFEDropShadowElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/result)
+  - [`api.SVGFEDropShadowElement.setStdDeviation`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/setStdDeviation)
+  - [`api.SVGFEDropShadowElement.stdDeviationX`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/stdDeviationX)
+  - [`api.SVGFEDropShadowElement.stdDeviationY`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/stdDeviationY)
+  - [`api.SVGFEDropShadowElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/width)
+  - [`api.SVGFEDropShadowElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/x)
+  - [`api.SVGFEDropShadowElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEDropShadowElement/y)
+  - [`api.SVGFEFloodElement`](https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement)
+  - [`api.SVGFEFloodElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement/height)
+  - [`api.SVGFEFloodElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement/result)
+  - [`api.SVGFEFloodElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement/width)
+  - [`api.SVGFEFloodElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement/x)
+  - [`api.SVGFEFloodElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement/y)
+  - [`api.SVGFEFuncAElement`](https://developer.mozilla.org/docs/Web/API/SVGFEFuncAElement)
+  - [`api.SVGFEFuncBElement`](https://developer.mozilla.org/docs/Web/API/SVGFEFuncBElement)
+  - [`api.SVGFEFuncGElement`](https://developer.mozilla.org/docs/Web/API/SVGFEFuncGElement)
+  - [`api.SVGFEFuncRElement`](https://developer.mozilla.org/docs/Web/API/SVGFEFuncRElement)
+  - [`api.SVGFEGaussianBlurElement`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement)
+  - [`api.SVGFEGaussianBlurElement.edgeMode`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/edgeMode)
+  - [`api.SVGFEGaussianBlurElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/height)
+  - [`api.SVGFEGaussianBlurElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/in1)
+  - [`api.SVGFEGaussianBlurElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/result)
+  - [`api.SVGFEGaussianBlurElement.setStdDeviation`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/setStdDeviation)
+  - [`api.SVGFEGaussianBlurElement.stdDeviationX`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/stdDeviationX)
+  - [`api.SVGFEGaussianBlurElement.stdDeviationY`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/stdDeviationY)
+  - [`api.SVGFEGaussianBlurElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/width)
+  - [`api.SVGFEGaussianBlurElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/x)
+  - [`api.SVGFEGaussianBlurElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement/y)
+  - [`api.SVGFEImageElement`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement)
+  - `api.SVGFEImageElement.crossOrigin`
+  - [`api.SVGFEImageElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement/height)
+  - [`api.SVGFEImageElement.preserveAspectRatio`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement/preserveAspectRatio)
+  - [`api.SVGFEImageElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement/result)
+  - [`api.SVGFEImageElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement/width)
+  - [`api.SVGFEImageElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement/x)
+  - [`api.SVGFEImageElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEImageElement/y)
+  - [`api.SVGFEMergeElement`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement)
+  - [`api.SVGFEMergeElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement/height)
+  - [`api.SVGFEMergeElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement/result)
+  - [`api.SVGFEMergeElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement/width)
+  - [`api.SVGFEMergeElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement/x)
+  - [`api.SVGFEMergeElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement/y)
+  - [`api.SVGFEMergeNodeElement`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeNodeElement)
+  - [`api.SVGFEMergeNodeElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEMergeNodeElement/in1)
+  - [`api.SVGFEMorphologyElement`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement)
+  - [`api.SVGFEMorphologyElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/height)
+  - [`api.SVGFEMorphologyElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/in1)
+  - [`api.SVGFEMorphologyElement.operator`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/operator)
+  - [`api.SVGFEMorphologyElement.radiusX`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/radiusX)
+  - [`api.SVGFEMorphologyElement.radiusY`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/radiusY)
+  - [`api.SVGFEMorphologyElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/result)
+  - [`api.SVGFEMorphologyElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/width)
+  - [`api.SVGFEMorphologyElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/x)
+  - [`api.SVGFEMorphologyElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement/y)
+  - [`api.SVGFEOffsetElement`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement)
+  - [`api.SVGFEOffsetElement.dx`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/dx)
+  - [`api.SVGFEOffsetElement.dy`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/dy)
+  - [`api.SVGFEOffsetElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/height)
+  - [`api.SVGFEOffsetElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/in1)
+  - [`api.SVGFEOffsetElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/result)
+  - [`api.SVGFEOffsetElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/width)
+  - [`api.SVGFEOffsetElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/x)
+  - [`api.SVGFEOffsetElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement/y)
+  - [`api.SVGFEPointLightElement`](https://developer.mozilla.org/docs/Web/API/SVGFEPointLightElement)
+  - [`api.SVGFEPointLightElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFEPointLightElement/x)
+  - [`api.SVGFEPointLightElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFEPointLightElement/y)
+  - [`api.SVGFEPointLightElement.z`](https://developer.mozilla.org/docs/Web/API/SVGFEPointLightElement/z)
+  - [`api.SVGFESpecularLightingElement`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement)
+  - [`api.SVGFESpecularLightingElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/height)
+  - [`api.SVGFESpecularLightingElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/in1)
+  - [`api.SVGFESpecularLightingElement.kernelUnitLengthX`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/kernelUnitLengthX)
+  - [`api.SVGFESpecularLightingElement.kernelUnitLengthY`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/kernelUnitLengthY)
+  - [`api.SVGFESpecularLightingElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/result)
+  - [`api.SVGFESpecularLightingElement.specularConstant`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/specularConstant)
+  - [`api.SVGFESpecularLightingElement.specularExponent`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/specularExponent)
+  - [`api.SVGFESpecularLightingElement.surfaceScale`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/surfaceScale)
+  - [`api.SVGFESpecularLightingElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/width)
+  - [`api.SVGFESpecularLightingElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/x)
+  - [`api.SVGFESpecularLightingElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement/y)
+  - [`api.SVGFESpotLightElement`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement)
+  - [`api.SVGFESpotLightElement.limitingConeAngle`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/limitingConeAngle)
+  - [`api.SVGFESpotLightElement.pointsAtX`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/pointsAtX)
+  - [`api.SVGFESpotLightElement.pointsAtY`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/pointsAtY)
+  - [`api.SVGFESpotLightElement.pointsAtZ`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/pointsAtZ)
+  - [`api.SVGFESpotLightElement.specularExponent`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/specularExponent)
+  - [`api.SVGFESpotLightElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/x)
+  - [`api.SVGFESpotLightElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/y)
+  - [`api.SVGFESpotLightElement.z`](https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement/z)
+  - [`api.SVGFETileElement`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement)
+  - [`api.SVGFETileElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement/height)
+  - [`api.SVGFETileElement.in1`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement/in1)
+  - [`api.SVGFETileElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement/result)
+  - [`api.SVGFETileElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement/width)
+  - [`api.SVGFETileElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement/x)
+  - [`api.SVGFETileElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFETileElement/y)
+  - [`api.SVGFETurbulenceElement`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement)
+  - [`api.SVGFETurbulenceElement.baseFrequencyX`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/baseFrequencyX)
+  - [`api.SVGFETurbulenceElement.baseFrequencyY`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/baseFrequencyY)
+  - [`api.SVGFETurbulenceElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/height)
+  - [`api.SVGFETurbulenceElement.numOctaves`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/numOctaves)
+  - [`api.SVGFETurbulenceElement.result`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/result)
+  - [`api.SVGFETurbulenceElement.seed`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/seed)
+  - [`api.SVGFETurbulenceElement.stitchTiles`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/stitchTiles)
+  - [`api.SVGFETurbulenceElement.type`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/type)
+  - [`api.SVGFETurbulenceElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/width)
+  - [`api.SVGFETurbulenceElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/x)
+  - [`api.SVGFETurbulenceElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement/y)
+  - [`api.SVGFilterElement`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement)
+  - [`api.SVGFilterElement.filterUnits`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement/filterUnits)
+  - [`api.SVGFilterElement.height`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement/height)
+  - [`api.SVGFilterElement.primitiveUnits`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement/primitiveUnits)
+  - [`api.SVGFilterElement.width`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement/width)
+  - [`api.SVGFilterElement.x`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement/x)
+  - [`api.SVGFilterElement.y`](https://developer.mozilla.org/docs/Web/API/SVGFilterElement/y)
+  - [`css.properties.color-interpolation-filters`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters)
+  - `css.properties.color-interpolation-filters.auto`
+  - `css.properties.color-interpolation-filters.linearRGB`
+  - `css.properties.color-interpolation-filters.sRGB`
+  - `css.properties.filter.svg_elements`
+  - [`css.properties.flood-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flood-color)
+  - [`css.properties.flood-opacity`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flood-opacity)
+  - [`css.properties.lighting-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/lighting-color)
+  - [`svg.elements.feBlend`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feBlend)
+  - `svg.elements.feBlend.in`
+  - `svg.elements.feBlend.in2`
+  - [`svg.elements.feBlend.mode`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/mode)
+  - [`svg.elements.feColorMatrix`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feColorMatrix)
+  - `svg.elements.feColorMatrix.in`
+  - `svg.elements.feColorMatrix.type`
+  - `svg.elements.feColorMatrix.values`
+  - [`svg.elements.feComponentTransfer`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feComponentTransfer)
+  - `svg.elements.feComponentTransfer.in`
+  - [`svg.elements.feComposite`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feComposite)
+  - `svg.elements.feComposite.in`
+  - `svg.elements.feComposite.in2`
+  - [`svg.elements.feComposite.k1`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/k1)
+  - [`svg.elements.feComposite.k2`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/k2)
+  - [`svg.elements.feComposite.k3`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/k3)
+  - [`svg.elements.feComposite.k4`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/k4)
+  - `svg.elements.feComposite.operator`
+  - `svg.elements.feComposite.operator.lighter_value`
+  - [`svg.elements.feConvolveMatrix`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feConvolveMatrix)
+  - [`svg.elements.feConvolveMatrix.bias`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/bias)
+  - [`svg.elements.feConvolveMatrix.divisor`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/divisor)
+  - [`svg.elements.feConvolveMatrix.edgeMode`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/edgeMode)
+  - [`svg.elements.feConvolveMatrix.in`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/in)
+  - [`svg.elements.feConvolveMatrix.kernelMatrix`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/kernelMatrix)
+  - [`svg.elements.feConvolveMatrix.kernelUnitLength`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/kernelUnitLength)
+  - [`svg.elements.feConvolveMatrix.order`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/order)
+  - [`svg.elements.feConvolveMatrix.preserveAlpha`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/preserveAlpha)
+  - [`svg.elements.feConvolveMatrix.targetX`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/targetX)
+  - [`svg.elements.feConvolveMatrix.targetY`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/targetY)
+  - [`svg.elements.feDiffuseLighting`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feDiffuseLighting)
+  - [`svg.elements.feDiffuseLighting.diffuseConstant`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/diffuseConstant)
+  - [`svg.elements.feDiffuseLighting.in`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/in)
+  - [`svg.elements.feDiffuseLighting.kernelUnitLength`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/kernelUnitLength)
+  - [`svg.elements.feDiffuseLighting.surfaceScale`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/surfaceScale)
+  - [`svg.elements.feDisplacementMap`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feDisplacementMap)
+  - `svg.elements.feDisplacementMap.in`
+  - `svg.elements.feDisplacementMap.in2`
+  - [`svg.elements.feDisplacementMap.scale`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/scale)
+  - [`svg.elements.feDisplacementMap.xChannelSelector`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/xChannelSelector)
+  - [`svg.elements.feDisplacementMap.yChannelSelector`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/yChannelSelector)
+  - [`svg.elements.feDistantLight`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feDistantLight)
+  - [`svg.elements.feDistantLight.azimuth`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/azimuth)
+  - [`svg.elements.feDistantLight.elevation`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/elevation)
+  - [`svg.elements.feDropShadow`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feDropShadow)
+  - `svg.elements.feDropShadow.dx`
+  - `svg.elements.feDropShadow.dy`
+  - `svg.elements.feDropShadow.in`
+  - [`svg.elements.feDropShadow.stdDeviation`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/stdDeviation)
+  - [`svg.elements.feFlood`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feFlood)
+  - [`svg.elements.feFuncA`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feFuncA)
+  - [`svg.elements.feFuncB`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feFuncB)
+  - [`svg.elements.feFuncG`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feFuncG)
+  - [`svg.elements.feFuncR`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feFuncR)
+  - [`svg.elements.feGaussianBlur`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feGaussianBlur)
+  - `svg.elements.feGaussianBlur.edgeMode`
+  - `svg.elements.feGaussianBlur.in`
+  - [`svg.elements.feGaussianBlur.stdDeviation`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/stdDeviation)
+  - [`svg.elements.feImage`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feImage)
+  - [`svg.elements.feImage.crossorigin`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/crossorigin)
+  - [`svg.elements.feImage.href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/href)
+  - `svg.elements.feImage.preserveAspectRatio`
+  - [`svg.elements.feMerge`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feMerge)
+  - [`svg.elements.feMergeNode`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feMergeNode)
+  - `svg.elements.feMergeNode.in`
+  - [`svg.elements.feMorphology`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feMorphology)
+  - `svg.elements.feMorphology.in`
+  - `svg.elements.feMorphology.operator`
+  - [`svg.elements.feMorphology.radius`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/radius)
+  - [`svg.elements.feOffset`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feOffset)
+  - `svg.elements.feOffset.dx`
+  - `svg.elements.feOffset.dy`
+  - `svg.elements.feOffset.in`
+  - [`svg.elements.fePointLight`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/fePointLight)
+  - `svg.elements.fePointLight.x`
+  - `svg.elements.fePointLight.y`
+  - `svg.elements.fePointLight.z`
+  - [`svg.elements.feSpecularLighting`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feSpecularLighting)
+  - `svg.elements.feSpecularLighting.in`
+  - `svg.elements.feSpecularLighting.kernelUnitLength`
+  - [`svg.elements.feSpecularLighting.specularConstant`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/specularConstant)
+  - `svg.elements.feSpecularLighting.specularExponent`
+  - `svg.elements.feSpecularLighting.surfaceScale`
+  - [`svg.elements.feSpotLight`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feSpotLight)
+  - [`svg.elements.feSpotLight.limitingConeAngle`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/limitingConeAngle)
+  - [`svg.elements.feSpotLight.pointsAtX`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/pointsAtX)
+  - [`svg.elements.feSpotLight.pointsAtY`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/pointsAtY)
+  - [`svg.elements.feSpotLight.pointsAtZ`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/pointsAtZ)
+  - `svg.elements.feSpotLight.specularExponent`
+  - `svg.elements.feSpotLight.x`
+  - `svg.elements.feSpotLight.y`
+  - `svg.elements.feSpotLight.z`
+  - [`svg.elements.feTile`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feTile)
+  - `svg.elements.feTile.in`
+  - [`svg.elements.feTurbulence`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feTurbulence)
+  - [`svg.elements.feTurbulence.baseFrequency`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/baseFrequency)
+  - [`svg.elements.feTurbulence.numOctaves`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/numOctaves)
+  - [`svg.elements.feTurbulence.seed`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/seed)
+  - [`svg.elements.feTurbulence.stitchTiles`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/stitchTiles)
+  - [`svg.elements.feTurbulence.type`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/type)
+  - [`svg.elements.filter`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/filter)
+  - [`svg.elements.filter.filterUnits`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/filterUnits)
+  - [`svg.elements.filter.height`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/height)
+  - [`svg.elements.filter.primitiveUnits`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/primitiveUnits)
+  - [`svg.elements.filter.width`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/width)
+  - [`svg.elements.filter.x`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/x)
+  - [`svg.elements.filter.y`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/y)
+  - [`svg.global_attributes.filter`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/filter)
+  - [`svg.global_attributes.flood-color`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/flood-color)
+  - [`svg.global_attributes.flood-opacity`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/flood-opacity)
+- [gamepad](https://www.w3.org/TR/gamepad/) is referenced by BCD keys used to define feature `gamepad`:
+  - [`api.Gamepad`](https://developer.mozilla.org/docs/Web/API/Gamepad)
+  - [`api.Gamepad.axes`](https://developer.mozilla.org/docs/Web/API/Gamepad/axes)
+  - [`api.Gamepad.buttons`](https://developer.mozilla.org/docs/Web/API/Gamepad/buttons)
+  - [`api.Gamepad.connected`](https://developer.mozilla.org/docs/Web/API/Gamepad/connected)
+  - [`api.Gamepad.id`](https://developer.mozilla.org/docs/Web/API/Gamepad/id)
+  - [`api.Gamepad.index`](https://developer.mozilla.org/docs/Web/API/Gamepad/index)
+  - [`api.Gamepad.mapping`](https://developer.mozilla.org/docs/Web/API/Gamepad/mapping)
+  - [`api.Gamepad.timestamp`](https://developer.mozilla.org/docs/Web/API/Gamepad/timestamp)
+  - [`api.GamepadButton`](https://developer.mozilla.org/docs/Web/API/GamepadButton)
+  - [`api.GamepadButton.pressed`](https://developer.mozilla.org/docs/Web/API/GamepadButton/pressed)
+  - [`api.GamepadButton.value`](https://developer.mozilla.org/docs/Web/API/GamepadButton/value)
+  - [`api.GamepadEvent`](https://developer.mozilla.org/docs/Web/API/GamepadEvent)
+  - [`api.GamepadEvent.GamepadEvent`](https://developer.mozilla.org/docs/Web/API/GamepadEvent/GamepadEvent)
+  - [`api.GamepadEvent.gamepad`](https://developer.mozilla.org/docs/Web/API/GamepadEvent/gamepad)
+  - [`api.Navigator.getGamepads`](https://developer.mozilla.org/docs/Web/API/Navigator/getGamepads)
+  - [`api.Window.gamepadconnected_event`](https://developer.mozilla.org/docs/Web/API/Window/gamepadconnected_event)
+  - [`api.Window.gamepaddisconnected_event`](https://developer.mozilla.org/docs/Web/API/Window/gamepaddisconnected_event)
+  - `html.elements.iframe.allow.gamepad`
+- [hr-time-3](https://www.w3.org/TR/hr-time-3/) is referenced by BCD keys used to define feature `performance`:
+  - [`api.Performance`](https://developer.mozilla.org/docs/Web/API/Performance)
+  - [`api.Performance.now`](https://developer.mozilla.org/docs/Web/API/Performance/now)
+  - [`api.Performance.timeOrigin`](https://developer.mozilla.org/docs/Web/API/Performance/timeOrigin)
+  - [`api.Performance.toJSON`](https://developer.mozilla.org/docs/Web/API/Performance/toJSON)
+  - [`api.performance`](https://developer.mozilla.org/docs/Web/API/Window/performance)
+  - `api.performance.worker_support`
+- [IndexedDB-3](https://www.w3.org/TR/IndexedDB-3/) is referenced by BCD keys used to define feature `indexeddb`:
+  - [`api.IDBCursor`](https://developer.mozilla.org/docs/Web/API/IDBCursor)
+  - [`api.IDBCursor.advance`](https://developer.mozilla.org/docs/Web/API/IDBCursor/advance)
+  - [`api.IDBCursor.continue`](https://developer.mozilla.org/docs/Web/API/IDBCursor/continue)
+  - [`api.IDBCursor.continuePrimaryKey`](https://developer.mozilla.org/docs/Web/API/IDBCursor/continuePrimaryKey)
+  - [`api.IDBCursor.delete`](https://developer.mozilla.org/docs/Web/API/IDBCursor/delete)
+  - [`api.IDBCursor.direction`](https://developer.mozilla.org/docs/Web/API/IDBCursor/direction)
+  - [`api.IDBCursor.key`](https://developer.mozilla.org/docs/Web/API/IDBCursor/key)
+  - `api.IDBCursor.key.binary_keys`
+  - [`api.IDBCursor.primaryKey`](https://developer.mozilla.org/docs/Web/API/IDBCursor/primaryKey)
+  - [`api.IDBCursor.request`](https://developer.mozilla.org/docs/Web/API/IDBCursor/request)
+  - [`api.IDBCursor.source`](https://developer.mozilla.org/docs/Web/API/IDBCursor/source)
+  - [`api.IDBCursor.update`](https://developer.mozilla.org/docs/Web/API/IDBCursor/update)
+  - `api.IDBCursor.worker_support`
+  - [`api.IDBCursorWithValue`](https://developer.mozilla.org/docs/Web/API/IDBCursorWithValue)
+  - [`api.IDBCursorWithValue.value`](https://developer.mozilla.org/docs/Web/API/IDBCursorWithValue/value)
+  - `api.IDBCursorWithValue.worker_support`
+  - [`api.IDBDatabase`](https://developer.mozilla.org/docs/Web/API/IDBDatabase)
+  - [`api.IDBDatabase.close`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/close)
+  - [`api.IDBDatabase.close_event`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/close_event)
+  - [`api.IDBDatabase.createObjectStore`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/createObjectStore)
+  - [`api.IDBDatabase.deleteObjectStore`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/deleteObjectStore)
+  - [`api.IDBDatabase.name`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/name)
+  - [`api.IDBDatabase.objectStoreNames`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/objectStoreNames)
+  - [`api.IDBDatabase.transaction`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/transaction)
+  - [`api.IDBDatabase.version`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/version)
+  - [`api.IDBDatabase.versionchange_event`](https://developer.mozilla.org/docs/Web/API/IDBDatabase/versionchange_event)
+  - `api.IDBDatabase.worker_support`
+  - [`api.IDBFactory`](https://developer.mozilla.org/docs/Web/API/IDBFactory)
+  - [`api.IDBFactory.cmp`](https://developer.mozilla.org/docs/Web/API/IDBFactory/cmp)
+  - [`api.IDBFactory.databases`](https://developer.mozilla.org/docs/Web/API/IDBFactory/databases)
+  - [`api.IDBFactory.deleteDatabase`](https://developer.mozilla.org/docs/Web/API/IDBFactory/deleteDatabase)
+  - [`api.IDBFactory.open`](https://developer.mozilla.org/docs/Web/API/IDBFactory/open)
+  - `api.IDBFactory.worker_support`
+  - [`api.IDBIndex`](https://developer.mozilla.org/docs/Web/API/IDBIndex)
+  - [`api.IDBIndex.count`](https://developer.mozilla.org/docs/Web/API/IDBIndex/count)
+  - [`api.IDBIndex.get`](https://developer.mozilla.org/docs/Web/API/IDBIndex/get)
+  - [`api.IDBIndex.getAll`](https://developer.mozilla.org/docs/Web/API/IDBIndex/getAll)
+  - [`api.IDBIndex.getAllKeys`](https://developer.mozilla.org/docs/Web/API/IDBIndex/getAllKeys)
+  - [`api.IDBIndex.getKey`](https://developer.mozilla.org/docs/Web/API/IDBIndex/getKey)
+  - [`api.IDBIndex.keyPath`](https://developer.mozilla.org/docs/Web/API/IDBIndex/keyPath)
+  - [`api.IDBIndex.multiEntry`](https://developer.mozilla.org/docs/Web/API/IDBIndex/multiEntry)
+  - [`api.IDBIndex.name`](https://developer.mozilla.org/docs/Web/API/IDBIndex/name)
+  - `api.IDBIndex.name.renaming_through_name_setter`
+  - [`api.IDBIndex.objectStore`](https://developer.mozilla.org/docs/Web/API/IDBIndex/objectStore)
+  - [`api.IDBIndex.openCursor`](https://developer.mozilla.org/docs/Web/API/IDBIndex/openCursor)
+  - [`api.IDBIndex.openKeyCursor`](https://developer.mozilla.org/docs/Web/API/IDBIndex/openKeyCursor)
+  - [`api.IDBIndex.unique`](https://developer.mozilla.org/docs/Web/API/IDBIndex/unique)
+  - `api.IDBIndex.worker_support`
+  - [`api.IDBKeyRange`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange)
+  - [`api.IDBKeyRange.bound_static`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/bound_static)
+  - [`api.IDBKeyRange.includes`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/includes)
+  - [`api.IDBKeyRange.lower`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lower)
+  - [`api.IDBKeyRange.lowerBound_static`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lowerBound_static)
+  - [`api.IDBKeyRange.lowerOpen`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lowerOpen)
+  - [`api.IDBKeyRange.only_static`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/only_static)
+  - [`api.IDBKeyRange.upper`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upper)
+  - [`api.IDBKeyRange.upperBound_static`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upperBound_static)
+  - [`api.IDBKeyRange.upperOpen`](https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upperOpen)
+  - `api.IDBKeyRange.worker_support`
+  - [`api.IDBObjectStore`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore)
+  - [`api.IDBObjectStore.add`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/add)
+  - [`api.IDBObjectStore.autoIncrement`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/autoIncrement)
+  - [`api.IDBObjectStore.clear`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/clear)
+  - [`api.IDBObjectStore.count`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/count)
+  - [`api.IDBObjectStore.createIndex`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/createIndex)
+  - [`api.IDBObjectStore.delete`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/delete)
+  - [`api.IDBObjectStore.deleteIndex`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/deleteIndex)
+  - [`api.IDBObjectStore.get`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/get)
+  - [`api.IDBObjectStore.getAll`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/getAll)
+  - [`api.IDBObjectStore.getAllKeys`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/getAllKeys)
+  - [`api.IDBObjectStore.getKey`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/getKey)
+  - [`api.IDBObjectStore.index`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/index)
+  - [`api.IDBObjectStore.indexNames`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/indexNames)
+  - [`api.IDBObjectStore.keyPath`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/keyPath)
+  - [`api.IDBObjectStore.name`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/name)
+  - `api.IDBObjectStore.name.renaming_through_name_setter`
+  - [`api.IDBObjectStore.openCursor`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/openCursor)
+  - [`api.IDBObjectStore.openKeyCursor`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/openKeyCursor)
+  - [`api.IDBObjectStore.put`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/put)
+  - [`api.IDBObjectStore.transaction`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/transaction)
+  - `api.IDBObjectStore.worker_support`
+  - [`api.IDBOpenDBRequest`](https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest)
+  - [`api.IDBOpenDBRequest.blocked_event`](https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest/blocked_event)
+  - [`api.IDBOpenDBRequest.upgradeneeded_event`](https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest/upgradeneeded_event)
+  - `api.IDBOpenDBRequest.worker_support`
+  - [`api.IDBRequest`](https://developer.mozilla.org/docs/Web/API/IDBRequest)
+  - [`api.IDBRequest.error`](https://developer.mozilla.org/docs/Web/API/IDBRequest/error)
+  - `api.IDBRequest.error.DOMException`
+  - [`api.IDBRequest.error_event`](https://developer.mozilla.org/docs/Web/API/IDBRequest/error_event)
+  - [`api.IDBRequest.readyState`](https://developer.mozilla.org/docs/Web/API/IDBRequest/readyState)
+  - [`api.IDBRequest.result`](https://developer.mozilla.org/docs/Web/API/IDBRequest/result)
+  - [`api.IDBRequest.source`](https://developer.mozilla.org/docs/Web/API/IDBRequest/source)
+  - [`api.IDBRequest.success_event`](https://developer.mozilla.org/docs/Web/API/IDBRequest/success_event)
+  - [`api.IDBRequest.transaction`](https://developer.mozilla.org/docs/Web/API/IDBRequest/transaction)
+  - `api.IDBRequest.worker_support`
+  - [`api.IDBTransaction`](https://developer.mozilla.org/docs/Web/API/IDBTransaction)
+  - [`api.IDBTransaction.abort`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/abort)
+  - [`api.IDBTransaction.abort_event`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/abort_event)
+  - [`api.IDBTransaction.commit`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/commit)
+  - [`api.IDBTransaction.complete_event`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/complete_event)
+  - [`api.IDBTransaction.db`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/db)
+  - [`api.IDBTransaction.durability`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/durability)
+  - [`api.IDBTransaction.error`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/error)
+  - `api.IDBTransaction.error.DOMException`
+  - [`api.IDBTransaction.error_event`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/error_event)
+  - [`api.IDBTransaction.mode`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/mode)
+  - [`api.IDBTransaction.objectStore`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/objectStore)
+  - [`api.IDBTransaction.objectStoreNames`](https://developer.mozilla.org/docs/Web/API/IDBTransaction/objectStoreNames)
+  - `api.IDBTransaction.worker_support`
+  - [`api.IDBVersionChangeEvent`](https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent)
+  - [`api.IDBVersionChangeEvent.IDBVersionChangeEvent`](https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/IDBVersionChangeEvent)
+  - [`api.IDBVersionChangeEvent.newVersion`](https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/newVersion)
+  - [`api.IDBVersionChangeEvent.oldVersion`](https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/oldVersion)
+  - `api.IDBVersionChangeEvent.worker_support`
+  - [`api.indexedDB`](https://developer.mozilla.org/docs/Web/API/Window/indexedDB)
+  - `api.indexedDB.worker_support`
+- [input-events-2](https://www.w3.org/TR/input-events-2/) is referenced by BCD keys used to define feature `input-event`:
+  - [`api.InputEvent`](https://developer.mozilla.org/docs/Web/API/InputEvent)
+  - [`api.InputEvent.data`](https://developer.mozilla.org/docs/Web/API/InputEvent/data)
+  - [`api.InputEvent.dataTransfer`](https://developer.mozilla.org/docs/Web/API/InputEvent/dataTransfer)
+  - [`api.InputEvent.getTargetRanges`](https://developer.mozilla.org/docs/Web/API/InputEvent/getTargetRanges)
+  - `api.InputEvent.inputType.insertFromPasteAsQuotation`
+- [intersection-observer](https://www.w3.org/TR/intersection-observer/) is referenced by BCD keys used to define feature `intersection-observer`:
+  - [`api.IntersectionObserver`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver)
+  - [`api.IntersectionObserver.IntersectionObserver`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/IntersectionObserver)
+  - `api.IntersectionObserver.IntersectionObserver.options_root_parameter_Document`
+  - [`api.IntersectionObserver.delay`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/delay)
+  - [`api.IntersectionObserver.disconnect`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/disconnect)
+  - [`api.IntersectionObserver.observe`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/observe)
+  - [`api.IntersectionObserver.root`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/root)
+  - [`api.IntersectionObserver.rootMargin`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/rootMargin)
+  - [`api.IntersectionObserver.scrollMargin`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/scrollMargin)
+  - [`api.IntersectionObserver.takeRecords`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/takeRecords)
+  - [`api.IntersectionObserver.thresholds`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/thresholds)
+  - [`api.IntersectionObserver.trackVisibility`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/trackVisibility)
+  - [`api.IntersectionObserver.unobserve`](https://developer.mozilla.org/docs/Web/API/IntersectionObserver/unobserve)
+  - [`api.IntersectionObserverEntry`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry)
+  - [`api.IntersectionObserverEntry.IntersectionObserverEntry`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/IntersectionObserverEntry)
+  - [`api.IntersectionObserverEntry.boundingClientRect`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/boundingClientRect)
+  - [`api.IntersectionObserverEntry.intersectionRatio`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/intersectionRatio)
+  - [`api.IntersectionObserverEntry.intersectionRect`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/intersectionRect)
+  - [`api.IntersectionObserverEntry.isIntersecting`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/isIntersecting)
+  - `api.IntersectionObserverEntry.isVisible`
+  - [`api.IntersectionObserverEntry.rootBounds`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/rootBounds)
+  - [`api.IntersectionObserverEntry.target`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/target)
+  - [`api.IntersectionObserverEntry.time`](https://developer.mozilla.org/docs/Web/API/IntersectionObserverEntry/time)
+- [media-capabilities](https://www.w3.org/TR/media-capabilities/) is referenced by BCD keys used to define feature `encrypted-media-extensions`:
+  - [`api.MediaCapabilities.decodingInfo.configuration_parameter.keySystemConfiguration`](https://developer.mozilla.org/docs/Web/API/MediaCapabilities/decodingInfo#keysystemconfiguration)
+- [media-capabilities](https://www.w3.org/TR/media-capabilities/) is referenced by BCD keys used to define feature `media-capabilities`:
+  - [`api.MediaCapabilities`](https://developer.mozilla.org/docs/Web/API/MediaCapabilities)
+  - [`api.MediaCapabilities.decodingInfo`](https://developer.mozilla.org/docs/Web/API/MediaCapabilities/decodingInfo)
+  - [`api.MediaCapabilities.encodingInfo`](https://developer.mozilla.org/docs/Web/API/MediaCapabilities/encodingInfo)
+  - [`api.Navigator.mediaCapabilities`](https://developer.mozilla.org/docs/Web/API/Navigator/mediaCapabilities)
+  - [`api.WorkerNavigator.mediaCapabilities`](https://developer.mozilla.org/docs/Web/API/WorkerNavigator/mediaCapabilities)
+- [media-source-2](https://www.w3.org/TR/media-source-2/) is referenced by BCD keys used to define feature `video`:
+  - [`api.HTMLMediaElement.buffered`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/buffered)
+  - [`api.HTMLMediaElement.seekable`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/seekable)
+- [mediacapture-fromelement](https://www.w3.org/TR/mediacapture-fromelement/) is referenced by BCD keys used to define feature `capture-stream-canvas`:
+  - [`api.CanvasCaptureMediaStreamTrack`](https://developer.mozilla.org/docs/Web/API/CanvasCaptureMediaStreamTrack)
+  - [`api.CanvasCaptureMediaStreamTrack.canvas`](https://developer.mozilla.org/docs/Web/API/CanvasCaptureMediaStreamTrack/canvas)
+  - [`api.CanvasCaptureMediaStreamTrack.requestFrame`](https://developer.mozilla.org/docs/Web/API/CanvasCaptureMediaStreamTrack/requestFrame)
+  - [`api.HTMLCanvasElement.captureStream`](https://developer.mozilla.org/docs/Web/API/HTMLCanvasElement/captureStream)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `dynamic-range`:
+  - [`css.at-rules.media.dynamic-range`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/dynamic-range)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `forced-colors`:
+  - [`css.at-rules.media.forced-colors`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/forced-colors)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `media-queries`:
+  - [`css.at-rules.media.or_syntax`](https://developer.mozilla.org/docs/Web/CSS/Guides/Media_queries/Using)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `media-query-range-syntax`:
+  - `css.at-rules.media.range_syntax`
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `prefers-color-scheme`:
+  - [`css.at-rules.media.prefers-color-scheme`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `prefers-contrast`:
+  - [`css.at-rules.media.prefers-contrast`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/prefers-contrast)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `prefers-reduced-motion`:
+  - [`css.at-rules.media.prefers-reduced-motion`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `scripting`:
+  - [`css.at-rules.media.scripting`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/scripting)
+- [mediastream-recording](https://www.w3.org/TR/mediastream-recording/) is referenced by BCD keys used to define feature `mediastream-recording`:
+  - [`api.BlobEvent`](https://developer.mozilla.org/docs/Web/API/BlobEvent)
+  - [`api.BlobEvent.BlobEvent`](https://developer.mozilla.org/docs/Web/API/BlobEvent/BlobEvent)
+  - [`api.BlobEvent.data`](https://developer.mozilla.org/docs/Web/API/BlobEvent/data)
+  - [`api.BlobEvent.timecode`](https://developer.mozilla.org/docs/Web/API/BlobEvent/timecode)
+  - [`api.MediaRecorder`](https://developer.mozilla.org/docs/Web/API/MediaRecorder)
+  - [`api.MediaRecorder.MediaRecorder`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/MediaRecorder)
+  - `api.MediaRecorder.MediaRecorder.options_parameter`
+  - [`api.MediaRecorder.audioBitrateMode`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/audioBitrateMode)
+  - [`api.MediaRecorder.audioBitsPerSecond`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/audioBitsPerSecond)
+  - [`api.MediaRecorder.dataavailable_event`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/dataavailable_event)
+  - [`api.MediaRecorder.error_event`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/error_event)
+  - [`api.MediaRecorder.isTypeSupported_static`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/isTypeSupported_static)
+  - [`api.MediaRecorder.mimeType`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/mimeType)
+  - [`api.MediaRecorder.pause`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/pause)
+  - [`api.MediaRecorder.pause_event`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/pause_event)
+  - [`api.MediaRecorder.requestData`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/requestData)
+  - [`api.MediaRecorder.resume`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/resume)
+  - [`api.MediaRecorder.resume_event`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/resume_event)
+  - [`api.MediaRecorder.start`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/start)
+  - [`api.MediaRecorder.start_event`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/start_event)
+  - [`api.MediaRecorder.state`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/state)
+  - [`api.MediaRecorder.stop`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/stop)
+  - [`api.MediaRecorder.stop_event`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/stop_event)
+  - [`api.MediaRecorder.stream`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/stream)
+  - [`api.MediaRecorder.videoBitsPerSecond`](https://developer.mozilla.org/docs/Web/API/MediaRecorder/videoBitsPerSecond)
+- [motion-1](https://www.w3.org/TR/motion-1/) is referenced by BCD keys used to define feature `motion-path`:
+  - [`css.properties.offset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset)
+  - [`css.properties.offset-anchor`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-anchor)
+  - `css.properties.offset-anchor.auto`
+  - [`css.properties.offset-distance`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-distance)
+  - [`css.properties.offset-path`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-path)
+  - `css.properties.offset-path.basic_shape`
+  - `css.properties.offset-path.none`
+  - `css.properties.offset-path.ray`
+  - `css.properties.offset-path.url`
+  - [`css.properties.offset-position`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-position)
+  - `css.properties.offset-position.auto`
+  - `css.properties.offset-position.normal`
+  - [`css.properties.offset-rotate`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate)
+  - `css.properties.offset-rotate.auto`
+  - `css.properties.offset-rotate.reverse`
+  - [`css.types.ray`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/ray)
+  - `css.types.ray.position`
+  - `css.types.ray.size`
+- [navigation-timing-2](https://www.w3.org/TR/navigation-timing-2/) is referenced by BCD keys used to define feature `navigation-timing`:
+  - [`api.PerformanceNavigationTiming`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming)
+  - [`api.PerformanceNavigationTiming.criticalCHRestart`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/criticalCHRestart)
+  - [`api.PerformanceNavigationTiming.domComplete`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/domComplete)
+  - [`api.PerformanceNavigationTiming.domContentLoadedEventEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/domContentLoadedEventEnd)
+  - [`api.PerformanceNavigationTiming.domContentLoadedEventStart`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/domContentLoadedEventStart)
+  - [`api.PerformanceNavigationTiming.domInteractive`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/domInteractive)
+  - [`api.PerformanceNavigationTiming.loadEventEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/loadEventEnd)
+  - [`api.PerformanceNavigationTiming.loadEventStart`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/loadEventStart)
+  - [`api.PerformanceNavigationTiming.redirectCount`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/redirectCount)
+  - [`api.PerformanceNavigationTiming.toJSON`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/toJSON)
+  - [`api.PerformanceNavigationTiming.type`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/type)
+  - [`api.PerformanceNavigationTiming.unloadEventEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/unloadEventEnd)
+  - [`api.PerformanceNavigationTiming.unloadEventStart`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigationTiming/unloadEventStart)
+- [paint-timing](https://www.w3.org/TR/paint-timing/) is referenced by BCD keys used to define feature `paint-timing`:
+  - [`api.PerformancePaintTiming`](https://developer.mozilla.org/docs/Web/API/PerformancePaintTiming)
+  - [`api.PerformancePaintTiming.first-contentful-paint`](https://developer.mozilla.org/docs/Glossary/First_contentful_paint)
+  - [`api.PerformancePaintTiming.first-paint`](https://developer.mozilla.org/docs/Glossary/First_paint)
+  - [`api.PerformancePaintTiming.toJSON`](https://developer.mozilla.org/docs/Web/API/PerformancePaintTiming/toJSON)
+- [permissions](https://www.w3.org/TR/permissions/) is referenced by BCD keys used to define feature `permissions`:
+  - [`api.Navigator.permissions`](https://developer.mozilla.org/docs/Web/API/Navigator/permissions)
+  - [`api.PermissionStatus`](https://developer.mozilla.org/docs/Web/API/PermissionStatus)
+  - [`api.PermissionStatus.change_event`](https://developer.mozilla.org/docs/Web/API/PermissionStatus/change_event)
+  - [`api.PermissionStatus.name`](https://developer.mozilla.org/docs/Web/API/PermissionStatus/name)
+  - [`api.PermissionStatus.state`](https://developer.mozilla.org/docs/Web/API/PermissionStatus/state)
+  - [`api.Permissions`](https://developer.mozilla.org/docs/Web/API/Permissions)
+  - [`api.Permissions.query`](https://developer.mozilla.org/docs/Web/API/Permissions/query)
+  - [`api.WorkerNavigator.permissions`](https://developer.mozilla.org/docs/Web/API/WorkerNavigator/permissions)
+- [pointerevents4](https://www.w3.org/TR/pointerevents4/) is referenced by BCD keys used to define feature `dom`:
+  - [`api.Element`](https://developer.mozilla.org/docs/Web/API/Element)
+- [pointerevents4](https://www.w3.org/TR/pointerevents4/) is referenced by BCD keys used to define feature `mouse-events`:
+  - [`api.Element.auxclick_event`](https://developer.mozilla.org/docs/Web/API/Element/auxclick_event)
+  - [`api.Element.click_event`](https://developer.mozilla.org/docs/Web/API/Element/click_event)
+  - [`api.Element.contextmenu_event`](https://developer.mozilla.org/docs/Web/API/Element/contextmenu_event)
+  - [`api.Element.dblclick_event`](https://developer.mozilla.org/docs/Web/API/Element/dblclick_event)
+  - [`api.Element.mousedown_event`](https://developer.mozilla.org/docs/Web/API/Element/mousedown_event)
+  - [`api.Element.mouseenter_event`](https://developer.mozilla.org/docs/Web/API/Element/mouseenter_event)
+  - [`api.Element.mouseleave_event`](https://developer.mozilla.org/docs/Web/API/Element/mouseleave_event)
+  - [`api.Element.mousemove_event`](https://developer.mozilla.org/docs/Web/API/Element/mousemove_event)
+  - [`api.Element.mouseout_event`](https://developer.mozilla.org/docs/Web/API/Element/mouseout_event)
+  - [`api.Element.mouseover_event`](https://developer.mozilla.org/docs/Web/API/Element/mouseover_event)
+  - [`api.Element.mouseup_event`](https://developer.mozilla.org/docs/Web/API/Element/mouseup_event)
+  - [`api.MouseEvent`](https://developer.mozilla.org/docs/Web/API/MouseEvent)
+  - [`api.MouseEvent.MouseEvent`](https://developer.mozilla.org/docs/Web/API/MouseEvent/MouseEvent)
+  - [`api.MouseEvent.altKey`](https://developer.mozilla.org/docs/Web/API/MouseEvent/altKey)
+  - [`api.MouseEvent.button`](https://developer.mozilla.org/docs/Web/API/MouseEvent/button)
+  - [`api.MouseEvent.buttons`](https://developer.mozilla.org/docs/Web/API/MouseEvent/buttons)
+  - [`api.MouseEvent.clientX`](https://developer.mozilla.org/docs/Web/API/MouseEvent/clientX)
+  - [`api.MouseEvent.clientY`](https://developer.mozilla.org/docs/Web/API/MouseEvent/clientY)
+  - [`api.MouseEvent.ctrlKey`](https://developer.mozilla.org/docs/Web/API/MouseEvent/ctrlKey)
+  - [`api.MouseEvent.getModifierState`](https://developer.mozilla.org/docs/Web/API/MouseEvent/getModifierState)
+  - [`api.MouseEvent.metaKey`](https://developer.mozilla.org/docs/Web/API/MouseEvent/metaKey)
+  - [`api.MouseEvent.relatedTarget`](https://developer.mozilla.org/docs/Web/API/MouseEvent/relatedTarget)
+  - [`api.MouseEvent.screenX`](https://developer.mozilla.org/docs/Web/API/MouseEvent/screenX)
+  - [`api.MouseEvent.screenY`](https://developer.mozilla.org/docs/Web/API/MouseEvent/screenY)
+  - [`api.MouseEvent.shiftKey`](https://developer.mozilla.org/docs/Web/API/MouseEvent/shiftKey)
+- [pointerevents4](https://www.w3.org/TR/pointerevents4/) is referenced by BCD keys used to define feature `pointer-events-api`:
+  - `api.Element.auxclick_event.type_pointerevent`
+  - `api.Element.click_event.type_pointerevent`
+  - `api.Element.contextmenu_event.type_pointerevent`
+  - [`api.Element.gotpointercapture_event`](https://developer.mozilla.org/docs/Web/API/Element/gotpointercapture_event)
+  - [`api.Element.hasPointerCapture`](https://developer.mozilla.org/docs/Web/API/Element/hasPointerCapture)
+  - [`api.Element.lostpointercapture_event`](https://developer.mozilla.org/docs/Web/API/Element/lostpointercapture_event)
+  - [`api.Element.pointercancel_event`](https://developer.mozilla.org/docs/Web/API/Element/pointercancel_event)
+  - [`api.Element.pointerdown_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerdown_event)
+  - [`api.Element.pointerenter_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerenter_event)
+  - [`api.Element.pointerleave_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerleave_event)
+  - [`api.Element.pointermove_event`](https://developer.mozilla.org/docs/Web/API/Element/pointermove_event)
+  - [`api.Element.pointerout_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerout_event)
+  - [`api.Element.pointerover_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerover_event)
+  - [`api.Element.pointerrawupdate_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerrawupdate_event)
+  - [`api.Element.pointerup_event`](https://developer.mozilla.org/docs/Web/API/Element/pointerup_event)
+  - [`api.Element.releasePointerCapture`](https://developer.mozilla.org/docs/Web/API/Element/releasePointerCapture)
+  - [`api.Element.setPointerCapture`](https://developer.mozilla.org/docs/Web/API/Element/setPointerCapture)
+  - [`api.Navigator.maxTouchPoints`](https://developer.mozilla.org/docs/Web/API/Navigator/maxTouchPoints)
+  - [`api.PointerEvent`](https://developer.mozilla.org/docs/Web/API/PointerEvent)
+  - [`api.PointerEvent.PointerEvent`](https://developer.mozilla.org/docs/Web/API/PointerEvent/PointerEvent)
+  - `api.PointerEvent.PointerEvent.options_altitudeAngle_parameter`
+  - `api.PointerEvent.PointerEvent.options_azimuthAngle_parameter`
+  - [`api.PointerEvent.altitudeAngle`](https://developer.mozilla.org/docs/Web/API/PointerEvent/altitudeAngle)
+  - [`api.PointerEvent.azimuthAngle`](https://developer.mozilla.org/docs/Web/API/PointerEvent/azimuthAngle)
+  - [`api.PointerEvent.getCoalescedEvents`](https://developer.mozilla.org/docs/Web/API/PointerEvent/getCoalescedEvents)
+  - [`api.PointerEvent.getPredictedEvents`](https://developer.mozilla.org/docs/Web/API/PointerEvent/getPredictedEvents)
+  - [`api.PointerEvent.height`](https://developer.mozilla.org/docs/Web/API/PointerEvent/height)
+  - [`api.PointerEvent.isPrimary`](https://developer.mozilla.org/docs/Web/API/PointerEvent/isPrimary)
+  - [`api.PointerEvent.persistentDeviceId`](https://developer.mozilla.org/docs/Web/API/PointerEvent/persistentDeviceId)
+  - [`api.PointerEvent.pointerId`](https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerId)
+  - [`api.PointerEvent.pointerType`](https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerType)
+  - `api.PointerEvent.pointerType.fractional_coordinates`
+  - [`api.PointerEvent.pressure`](https://developer.mozilla.org/docs/Web/API/PointerEvent/pressure)
+  - [`api.PointerEvent.tangentialPressure`](https://developer.mozilla.org/docs/Web/API/PointerEvent/tangentialPressure)
+  - [`api.PointerEvent.tiltX`](https://developer.mozilla.org/docs/Web/API/PointerEvent/tiltX)
+  - [`api.PointerEvent.tiltY`](https://developer.mozilla.org/docs/Web/API/PointerEvent/tiltY)
+  - [`api.PointerEvent.twist`](https://developer.mozilla.org/docs/Web/API/PointerEvent/twist)
+  - [`api.PointerEvent.width`](https://developer.mozilla.org/docs/Web/API/PointerEvent/width)
+- [pointerevents4](https://www.w3.org/TR/pointerevents4/) is referenced by BCD keys used to define feature `touch-action`:
+  - [`css.properties.touch-action`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/touch-action)
+  - `css.properties.touch-action.manipulation`
+  - `css.properties.touch-action.none`
+  - `css.properties.touch-action.pan-down`
+  - `css.properties.touch-action.pan-left`
+  - `css.properties.touch-action.pan-right`
+  - `css.properties.touch-action.pan-up`
+  - `css.properties.touch-action.pan-x`
+  - `css.properties.touch-action.pan-y`
+  - `css.properties.touch-action.pinch-zoom`
+- [pointerlock-2](https://www.w3.org/TR/pointerlock-2/) is referenced by BCD keys used to define feature `dom`:
+  - [`api.Document`](https://developer.mozilla.org/docs/Web/API/Document)
+- [pointerlock-2](https://www.w3.org/TR/pointerlock-2/) is referenced by BCD keys used to define feature `mouse-events`:
+  - [`api.MouseEvent`](https://developer.mozilla.org/docs/Web/API/MouseEvent)
+  - [`api.MouseEvent.movementX`](https://developer.mozilla.org/docs/Web/API/MouseEvent/movementX)
+  - [`api.MouseEvent.movementY`](https://developer.mozilla.org/docs/Web/API/MouseEvent/movementY)
+- [push-api](https://www.w3.org/TR/push-api/) is referenced by BCD keys used to define feature `push`:
+  - `api.Permissions.permission_push`
+  - [`api.PushEvent`](https://developer.mozilla.org/docs/Web/API/PushEvent)
+  - [`api.PushEvent.PushEvent`](https://developer.mozilla.org/docs/Web/API/PushEvent/PushEvent)
+  - [`api.PushEvent.data`](https://developer.mozilla.org/docs/Web/API/PushEvent/data)
+  - [`api.PushManager`](https://developer.mozilla.org/docs/Web/API/PushManager)
+  - [`api.PushManager.getSubscription`](https://developer.mozilla.org/docs/Web/API/PushManager/getSubscription)
+  - [`api.PushManager.permissionState`](https://developer.mozilla.org/docs/Web/API/PushManager/permissionState)
+  - [`api.PushManager.subscribe`](https://developer.mozilla.org/docs/Web/API/PushManager/subscribe)
+  - [`api.PushManager.supportedContentEncodings_static`](https://developer.mozilla.org/docs/Web/API/PushManager/supportedContentEncodings_static)
+  - [`api.PushMessageData`](https://developer.mozilla.org/docs/Web/API/PushMessageData)
+  - [`api.PushMessageData.arrayBuffer`](https://developer.mozilla.org/docs/Web/API/PushMessageData/arrayBuffer)
+  - [`api.PushMessageData.blob`](https://developer.mozilla.org/docs/Web/API/PushMessageData/blob)
+  - [`api.PushMessageData.bytes`](https://developer.mozilla.org/docs/Web/API/PushMessageData/bytes)
+  - [`api.PushMessageData.json`](https://developer.mozilla.org/docs/Web/API/PushMessageData/json)
+  - [`api.PushMessageData.text`](https://developer.mozilla.org/docs/Web/API/PushMessageData/text)
+  - [`api.PushSubscription`](https://developer.mozilla.org/docs/Web/API/PushSubscription)
+  - [`api.PushSubscription.endpoint`](https://developer.mozilla.org/docs/Web/API/PushSubscription/endpoint)
+  - [`api.PushSubscription.expirationTime`](https://developer.mozilla.org/docs/Web/API/PushSubscription/expirationTime)
+  - [`api.PushSubscription.getKey`](https://developer.mozilla.org/docs/Web/API/PushSubscription/getKey)
+  - [`api.PushSubscription.options`](https://developer.mozilla.org/docs/Web/API/PushSubscription/options)
+  - [`api.PushSubscription.toJSON`](https://developer.mozilla.org/docs/Web/API/PushSubscription/toJSON)
+  - [`api.PushSubscription.unsubscribe`](https://developer.mozilla.org/docs/Web/API/PushSubscription/unsubscribe)
+  - `api.PushSubscriptionChangeEvent`
+  - `api.PushSubscriptionChangeEvent.PushSubscriptionChangeEvent`
+  - `api.PushSubscriptionChangeEvent.newSubscription`
+  - `api.PushSubscriptionChangeEvent.oldSubscription`
+  - [`api.PushSubscriptionOptions`](https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions)
+  - [`api.PushSubscriptionOptions.applicationServerKey`](https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/applicationServerKey)
+  - [`api.PushSubscriptionOptions.userVisibleOnly`](https://developer.mozilla.org/docs/Web/API/PushSubscriptionOptions/userVisibleOnly)
+  - [`api.ServiceWorkerGlobalScope.push_event`](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope/push_event)
+  - [`api.ServiceWorkerGlobalScope.pushsubscriptionchange_event`](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope/pushsubscriptionchange_event)
+  - [`api.ServiceWorkerRegistration`](https://developer.mozilla.org/docs/Web/API/ServiceWorkerRegistration)
+  - [`api.ServiceWorkerRegistration.pushManager`](https://developer.mozilla.org/docs/Web/API/ServiceWorkerRegistration/pushManager)
+- [resize-observer-1](https://www.w3.org/TR/resize-observer-1/) is referenced by BCD keys used to define feature `resize-observer`:
+  - [`api.ResizeObserver`](https://developer.mozilla.org/docs/Web/API/ResizeObserver)
+  - [`api.ResizeObserver.ResizeObserver`](https://developer.mozilla.org/docs/Web/API/ResizeObserver/ResizeObserver)
+  - [`api.ResizeObserver.disconnect`](https://developer.mozilla.org/docs/Web/API/ResizeObserver/disconnect)
+  - [`api.ResizeObserver.observe`](https://developer.mozilla.org/docs/Web/API/ResizeObserver/observe)
+  - `api.ResizeObserver.observe.options_box_parameter`
+  - [`api.ResizeObserver.unobserve`](https://developer.mozilla.org/docs/Web/API/ResizeObserver/unobserve)
+  - [`api.ResizeObserverEntry`](https://developer.mozilla.org/docs/Web/API/ResizeObserverEntry)
+  - [`api.ResizeObserverEntry.borderBoxSize`](https://developer.mozilla.org/docs/Web/API/ResizeObserverEntry/borderBoxSize)
+  - [`api.ResizeObserverEntry.contentBoxSize`](https://developer.mozilla.org/docs/Web/API/ResizeObserverEntry/contentBoxSize)
+  - [`api.ResizeObserverEntry.contentRect`](https://developer.mozilla.org/docs/Web/API/ResizeObserverEntry/contentRect)
+  - [`api.ResizeObserverEntry.devicePixelContentBoxSize`](https://developer.mozilla.org/docs/Web/API/ResizeObserverEntry/devicePixelContentBoxSize)
+  - [`api.ResizeObserverEntry.target`](https://developer.mozilla.org/docs/Web/API/ResizeObserverEntry/target)
+  - [`api.ResizeObserverSize`](https://developer.mozilla.org/docs/Web/API/ResizeObserverSize)
+  - [`api.ResizeObserverSize.blockSize`](https://developer.mozilla.org/docs/Web/API/ResizeObserverSize/blockSize)
+  - [`api.ResizeObserverSize.inlineSize`](https://developer.mozilla.org/docs/Web/API/ResizeObserverSize/inlineSize)
+- [screen-orientation](https://www.w3.org/TR/screen-orientation/) is referenced by BCD keys used to define feature `screen-orientation`:
+  - [`api.Screen.orientation`](https://developer.mozilla.org/docs/Web/API/Screen/orientation)
+  - [`api.ScreenOrientation`](https://developer.mozilla.org/docs/Web/API/ScreenOrientation)
+  - [`api.ScreenOrientation.angle`](https://developer.mozilla.org/docs/Web/API/ScreenOrientation/angle)
+  - [`api.ScreenOrientation.change_event`](https://developer.mozilla.org/docs/Web/API/ScreenOrientation/change_event)
+  - [`api.ScreenOrientation.type`](https://developer.mozilla.org/docs/Web/API/ScreenOrientation/type)
+- [scroll-animations-1](https://www.w3.org/TR/scroll-animations-1/) is referenced by BCD keys used to define feature `animations-css`:
+  - `css.at-rules.keyframes.named_range_keyframes`
+- [selection-api](https://www.w3.org/TR/selection-api/) is referenced by BCD keys used to define feature `dom`:
+  - [`api.Document`](https://developer.mozilla.org/docs/Web/API/Document)
+- [selection-api](https://www.w3.org/TR/selection-api/) is referenced by BCD keys used to define feature `selection-api`:
+  - [`api.Document.getSelection`](https://developer.mozilla.org/docs/Web/API/Document/getSelection)
+  - [`api.Document.selectionchange_event`](https://developer.mozilla.org/docs/Web/API/Document/selectionchange_event)
+  - [`api.HTMLInputElement.selectionchange_event`](https://developer.mozilla.org/docs/Web/API/HTMLInputElement/selectionchange_event)
+  - [`api.HTMLTextAreaElement.selectionchange_event`](https://developer.mozilla.org/docs/Web/API/HTMLTextAreaElement/selectionchange_event)
+  - [`api.Node.selectstart_event`](https://developer.mozilla.org/docs/Web/API/Node/selectstart_event)
+  - [`api.Selection`](https://developer.mozilla.org/docs/Web/API/Selection)
+  - [`api.Selection.addRange`](https://developer.mozilla.org/docs/Web/API/Selection/addRange)
+  - [`api.Selection.anchorNode`](https://developer.mozilla.org/docs/Web/API/Selection/anchorNode)
+  - [`api.Selection.anchorOffset`](https://developer.mozilla.org/docs/Web/API/Selection/anchorOffset)
+  - [`api.Selection.collapse`](https://developer.mozilla.org/docs/Web/API/Selection/collapse)
+  - [`api.Selection.collapseToEnd`](https://developer.mozilla.org/docs/Web/API/Selection/collapseToEnd)
+  - [`api.Selection.collapseToStart`](https://developer.mozilla.org/docs/Web/API/Selection/collapseToStart)
+  - [`api.Selection.containsNode`](https://developer.mozilla.org/docs/Web/API/Selection/containsNode)
+  - [`api.Selection.deleteFromDocument`](https://developer.mozilla.org/docs/Web/API/Selection/deleteFromDocument)
+  - [`api.Selection.direction`](https://developer.mozilla.org/docs/Web/API/Selection/direction)
+  - [`api.Selection.empty`](https://developer.mozilla.org/docs/Web/API/Selection/empty)
+  - [`api.Selection.extend`](https://developer.mozilla.org/docs/Web/API/Selection/extend)
+  - [`api.Selection.focusNode`](https://developer.mozilla.org/docs/Web/API/Selection/focusNode)
+  - [`api.Selection.focusOffset`](https://developer.mozilla.org/docs/Web/API/Selection/focusOffset)
+  - [`api.Selection.getRangeAt`](https://developer.mozilla.org/docs/Web/API/Selection/getRangeAt)
+  - [`api.Selection.isCollapsed`](https://developer.mozilla.org/docs/Web/API/Selection/isCollapsed)
+  - [`api.Selection.modify`](https://developer.mozilla.org/docs/Web/API/Selection/modify)
+  - [`api.Selection.rangeCount`](https://developer.mozilla.org/docs/Web/API/Selection/rangeCount)
+  - [`api.Selection.removeAllRanges`](https://developer.mozilla.org/docs/Web/API/Selection/removeAllRanges)
+  - [`api.Selection.removeRange`](https://developer.mozilla.org/docs/Web/API/Selection/removeRange)
+  - [`api.Selection.selectAllChildren`](https://developer.mozilla.org/docs/Web/API/Selection/selectAllChildren)
+  - [`api.Selection.setBaseAndExtent`](https://developer.mozilla.org/docs/Web/API/Selection/setBaseAndExtent)
+  - [`api.Selection.setPosition`](https://developer.mozilla.org/docs/Web/API/Selection/setPosition)
+  - [`api.Selection.toString`](https://developer.mozilla.org/docs/Web/API/Selection/toString)
+  - [`api.Selection.type`](https://developer.mozilla.org/docs/Web/API/Selection/type)
+  - [`api.Window.getSelection`](https://developer.mozilla.org/docs/Web/API/Window/getSelection)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `autonomous-custom-elements`:
+  - [`css.selectors.defined`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:defined)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `case-insensitive-attributes`:
+  - `css.selectors.attribute.case_insensitive_modifier`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `default`:
+  - [`css.selectors.default`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:default)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `dir-pseudo`:
+  - [`css.selectors.dir`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `empty`:
+  - [`css.selectors.empty`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:empty)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `focus-visible`:
+  - [`css.selectors.focus-visible`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus-visible)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `focus-within`:
+  - [`css.selectors.focus-within`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus-within)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `form-validity-pseudos`:
+  - [`css.selectors.in-range`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:in-range)
+  - [`css.selectors.invalid`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:invalid)
+  - [`css.selectors.optional`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:optional)
+  - [`css.selectors.out-of-range`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:out-of-range)
+  - [`css.selectors.required`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:required)
+  - [`css.selectors.valid`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:valid)
+  - `css.selectors.valid.form`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `has`:
+  - [`css.selectors.has`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `indeterminate`:
+  - [`css.selectors.indeterminate`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:indeterminate)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `input-selectors`:
+  - [`css.selectors.checked`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:checked)
+  - [`css.selectors.disabled`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:disabled)
+  - [`css.selectors.enabled`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:enabled)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `is`:
+  - [`css.selectors.is`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
+  - `css.selectors.is.forgiving_selector_list`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `lang`:
+  - [`css.selectors.lang`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
+  - `css.selectors.lang.argument_list`
+  - `css.selectors.lang.wildcards`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `link-selectors`:
+  - [`css.selectors.any-link`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:any-link)
+  - `css.selectors.any-link.not_match_link`
+  - [`css.selectors.link`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:link)
+  - `css.selectors.link.not_match_link`
+  - [`css.selectors.visited`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:visited)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `modal`:
+  - [`css.selectors.modal`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:modal)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `not`:
+  - [`css.selectors.not`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
+  - `css.selectors.not.selector_list`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `nth-child`:
+  - [`css.selectors.first-child`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:first-child)
+  - `css.selectors.first-child.no_parent_required`
+  - [`css.selectors.last-child`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:last-child)
+  - `css.selectors.last-child.no_parent_required`
+  - [`css.selectors.nth-child`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
+  - `css.selectors.nth-child.no_parent_required`
+  - [`css.selectors.nth-last-child`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
+  - `css.selectors.nth-last-child.no_parent_required`
+  - [`css.selectors.only-child`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:only-child)
+  - `css.selectors.only-child.no_parent_required`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `nth-child-of`:
+  - `css.selectors.nth-child.of_syntax`
+  - `css.selectors.nth-last-child.of_syntax`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `nth-of-type`:
+  - [`css.selectors.first-of-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:first-of-type)
+  - [`css.selectors.last-of-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:last-of-type)
+  - [`css.selectors.nth-last-of-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
+  - [`css.selectors.nth-of-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
+  - [`css.selectors.only-of-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:only-of-type)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `placeholder-shown`:
+  - [`css.selectors.placeholder-shown`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:placeholder-shown)
+  - `css.selectors.placeholder-shown.non_text_types`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `read-write-pseudos`:
+  - [`css.selectors.read-only`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:read-only)
+  - [`css.selectors.read-write`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:read-write)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `root`:
+  - [`css.selectors.root`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:root)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `scope-pseudo`:
+  - [`css.selectors.scope`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:scope)
+  - `css.selectors.scope.dom_api`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `selectors`:
+  - [`css.selectors.attribute`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Attribute_selectors)
+  - [`css.selectors.child`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Child_combinator)
+  - [`css.selectors.class`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Class_selectors)
+  - [`css.selectors.descendant`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Descendant_combinator)
+  - [`css.selectors.id`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/ID_selectors)
+  - [`css.selectors.list`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Selector_list)
+  - [`css.selectors.next-sibling`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Next-sibling_combinator)
+  - [`css.selectors.subsequent-sibling`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Subsequent-sibling_combinator)
+  - [`css.selectors.type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Type_selectors)
+  - `css.selectors.type.namespaces`
+  - [`css.selectors.universal`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/Universal_selectors)
+  - `css.selectors.universal.namespaces`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `target`:
+  - [`css.selectors.target`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:target)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `user-action-pseudos`:
+  - [`css.selectors.active`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active)
+  - `css.selectors.active.non_a_elements`
+  - [`css.selectors.focus`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:focus)
+  - [`css.selectors.hover`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:hover)
+  - `css.selectors.hover.a_elements`
+  - `css.selectors.hover.all_elements`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `user-pseudos`:
+  - [`css.selectors.user-invalid`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:user-invalid)
+  - [`css.selectors.user-valid`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:user-valid)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `where`:
+  - [`css.selectors.where`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
+  - `css.selectors.where.forgiving_selector_list`
+- [server-timing](https://www.w3.org/TR/server-timing/) is referenced by BCD keys used to define feature `server-timing`:
+  - [`api.PerformanceResourceTiming.serverTiming`](https://developer.mozilla.org/docs/Web/API/PerformanceResourceTiming/serverTiming)
+  - [`api.PerformanceServerTiming`](https://developer.mozilla.org/docs/Web/API/PerformanceServerTiming)
+  - [`api.PerformanceServerTiming.description`](https://developer.mozilla.org/docs/Web/API/PerformanceServerTiming/description)
+  - [`api.PerformanceServerTiming.duration`](https://developer.mozilla.org/docs/Web/API/PerformanceServerTiming/duration)
+  - [`api.PerformanceServerTiming.name`](https://developer.mozilla.org/docs/Web/API/PerformanceServerTiming/name)
+  - [`api.PerformanceServerTiming.toJSON`](https://developer.mozilla.org/docs/Web/API/PerformanceServerTiming/toJSON)
+  - [`http.headers.Server-Timing`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Server-Timing)
+  - `http.headers.Server-Timing.trailer`
+- [sri-2](https://www.w3.org/TR/sri-2/) is referenced by BCD keys used to define feature `subresource-integrity`:
+  - [`html.elements.link.integrity`](https://developer.mozilla.org/docs/Web/HTML/Reference/Attributes/integrity)
+  - [`html.elements.script.integrity`](https://developer.mozilla.org/docs/Web/HTML/Reference/Attributes/integrity)
+- [svg-paths](https://www.w3.org/TR/svg-paths/) is referenced by BCD keys used to define feature `svg`:
+  - [`api.SVGPathElement.getPointAtLength`](https://developer.mozilla.org/docs/Web/API/SVGPathElement/getPointAtLength)
+  - [`api.SVGPathElement.getTotalLength`](https://developer.mozilla.org/docs/Web/API/SVGPathElement/getTotalLength)
+  - [`api.SVGPathElement.pathLength`](https://developer.mozilla.org/docs/Web/API/SVGPathElement/pathLength)
+- [trusted-types](https://www.w3.org/TR/trusted-types/) is referenced by BCD keys used to define feature `script`:
+  - [`api.HTMLScriptElement.innerText`](https://developer.mozilla.org/docs/Web/API/HTMLScriptElement/innerText)
+  - [`api.HTMLScriptElement.textContent`](https://developer.mozilla.org/docs/Web/API/HTMLScriptElement/textContent)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `composition-events`:
+  - [`api.CompositionEvent`](https://developer.mozilla.org/docs/Web/API/CompositionEvent)
+  - [`api.CompositionEvent.CompositionEvent`](https://developer.mozilla.org/docs/Web/API/CompositionEvent/CompositionEvent)
+  - [`api.CompositionEvent.data`](https://developer.mozilla.org/docs/Web/API/CompositionEvent/data)
+  - [`api.Element.compositionend_event`](https://developer.mozilla.org/docs/Web/API/Element/compositionend_event)
+  - [`api.Element.compositionstart_event`](https://developer.mozilla.org/docs/Web/API/Element/compositionstart_event)
+  - [`api.Element.compositionupdate_event`](https://developer.mozilla.org/docs/Web/API/Element/compositionupdate_event)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `dom`:
+  - [`api.HTMLElement.error_event`](https://developer.mozilla.org/docs/Web/API/HTMLElement/error_event)
+  - [`api.HTMLElement.load_event`](https://developer.mozilla.org/docs/Web/API/HTMLElement/load_event)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `focus-events`:
+  - [`api.Element.blur_event`](https://developer.mozilla.org/docs/Web/API/Element/blur_event)
+  - [`api.Element.focus_event`](https://developer.mozilla.org/docs/Web/API/Element/focus_event)
+  - [`api.Element.focusin_event`](https://developer.mozilla.org/docs/Web/API/Element/focusin_event)
+  - [`api.Element.focusout_event`](https://developer.mozilla.org/docs/Web/API/Element/focusout_event)
+  - [`api.FocusEvent`](https://developer.mozilla.org/docs/Web/API/FocusEvent)
+  - [`api.FocusEvent.FocusEvent`](https://developer.mozilla.org/docs/Web/API/FocusEvent/FocusEvent)
+  - [`api.FocusEvent.relatedTarget`](https://developer.mozilla.org/docs/Web/API/FocusEvent/relatedTarget)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `input-event`:
+  - [`api.Element.beforeinput_event`](https://developer.mozilla.org/docs/Web/API/Element/beforeinput_event)
+  - [`api.Element.input_event`](https://developer.mozilla.org/docs/Web/API/Element/input_event)
+  - [`api.InputEvent`](https://developer.mozilla.org/docs/Web/API/InputEvent)
+  - [`api.InputEvent.InputEvent`](https://developer.mozilla.org/docs/Web/API/InputEvent/InputEvent)
+  - [`api.InputEvent.inputType`](https://developer.mozilla.org/docs/Web/API/InputEvent/inputType)
+  - [`api.InputEvent.isComposing`](https://developer.mozilla.org/docs/Web/API/InputEvent/isComposing)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `keyboard-events`:
+  - [`api.Element.keydown_event`](https://developer.mozilla.org/docs/Web/API/Element/keydown_event)
+  - [`api.Element.keyup_event`](https://developer.mozilla.org/docs/Web/API/Element/keyup_event)
+  - [`api.KeyboardEvent`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent)
+  - [`api.KeyboardEvent.KeyboardEvent`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/KeyboardEvent)
+  - [`api.KeyboardEvent.altKey`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/altKey)
+  - [`api.KeyboardEvent.code`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/code)
+  - [`api.KeyboardEvent.ctrlKey`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/ctrlKey)
+  - [`api.KeyboardEvent.getModifierState`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/getModifierState)
+  - [`api.KeyboardEvent.isComposing`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/isComposing)
+  - [`api.KeyboardEvent.key`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/key)
+  - `api.KeyboardEvent.key.dead_key`
+  - `api.KeyboardEvent.key.non_printable_keys`
+  - `api.KeyboardEvent.key.printable_key`
+  - [`api.KeyboardEvent.location`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/location)
+  - [`api.KeyboardEvent.metaKey`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/metaKey)
+  - [`api.KeyboardEvent.repeat`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/repeat)
+  - [`api.KeyboardEvent.shiftKey`](https://developer.mozilla.org/docs/Web/API/KeyboardEvent/shiftKey)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `mouse-events`:
+  - [`api.UIEvent`](https://developer.mozilla.org/docs/Web/API/UIEvent)
+  - [`api.UIEvent.UIEvent`](https://developer.mozilla.org/docs/Web/API/UIEvent/UIEvent)
+  - [`api.UIEvent.detail`](https://developer.mozilla.org/docs/Web/API/UIEvent/detail)
+  - [`api.UIEvent.view`](https://developer.mozilla.org/docs/Web/API/UIEvent/view)
+- [uievents](https://www.w3.org/TR/uievents/) is referenced by BCD keys used to define feature `window`:
+  - [`api.Window.blur_event`](https://developer.mozilla.org/docs/Web/API/Window/blur_event)
+  - [`api.Window.focus_event`](https://developer.mozilla.org/docs/Web/API/Window/focus_event)
+  - [`api.Window.load_event`](https://developer.mozilla.org/docs/Web/API/Window/load_event)
+- [wai-aria-1.3](https://www.w3.org/TR/wai-aria-1.3/) is referenced by BCD keys used to define feature `aria-attribute-reflection`:
+  - [`api.Element.ariaActiveDescendantElement`](https://developer.mozilla.org/docs/Web/API/Element/ariaActiveDescendantElement)
+  - [`api.Element.ariaAtomic`](https://developer.mozilla.org/docs/Web/API/Element/ariaAtomic)
+  - [`api.Element.ariaAutoComplete`](https://developer.mozilla.org/docs/Web/API/Element/ariaAutoComplete)
+  - [`api.Element.ariaBrailleLabel`](https://developer.mozilla.org/docs/Web/API/Element/ariaBrailleLabel)
+  - [`api.Element.ariaBrailleRoleDescription`](https://developer.mozilla.org/docs/Web/API/Element/ariaBrailleRoleDescription)
+  - [`api.Element.ariaBusy`](https://developer.mozilla.org/docs/Web/API/Element/ariaBusy)
+  - [`api.Element.ariaChecked`](https://developer.mozilla.org/docs/Web/API/Element/ariaChecked)
+  - [`api.Element.ariaColCount`](https://developer.mozilla.org/docs/Web/API/Element/ariaColCount)
+  - [`api.Element.ariaColIndex`](https://developer.mozilla.org/docs/Web/API/Element/ariaColIndex)
+  - [`api.Element.ariaColIndexText`](https://developer.mozilla.org/docs/Web/API/Element/ariaColIndexText)
+  - [`api.Element.ariaColSpan`](https://developer.mozilla.org/docs/Web/API/Element/ariaColSpan)
+  - [`api.Element.ariaControlsElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaControlsElements)
+  - [`api.Element.ariaCurrent`](https://developer.mozilla.org/docs/Web/API/Element/ariaCurrent)
+  - [`api.Element.ariaDescribedByElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaDescribedByElements)
+  - [`api.Element.ariaDescription`](https://developer.mozilla.org/docs/Web/API/Element/ariaDescription)
+  - [`api.Element.ariaDetailsElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaDetailsElements)
+  - [`api.Element.ariaDisabled`](https://developer.mozilla.org/docs/Web/API/Element/ariaDisabled)
+  - [`api.Element.ariaErrorMessageElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaErrorMessageElements)
+  - [`api.Element.ariaExpanded`](https://developer.mozilla.org/docs/Web/API/Element/ariaExpanded)
+  - [`api.Element.ariaFlowToElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaFlowToElements)
+  - [`api.Element.ariaHasPopup`](https://developer.mozilla.org/docs/Web/API/Element/ariaHasPopup)
+  - [`api.Element.ariaHidden`](https://developer.mozilla.org/docs/Web/API/Element/ariaHidden)
+  - [`api.Element.ariaInvalid`](https://developer.mozilla.org/docs/Web/API/Element/ariaInvalid)
+  - [`api.Element.ariaKeyShortcuts`](https://developer.mozilla.org/docs/Web/API/Element/ariaKeyShortcuts)
+  - [`api.Element.ariaLabel`](https://developer.mozilla.org/docs/Web/API/Element/ariaLabel)
+  - [`api.Element.ariaLabelledByElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaLabelledByElements)
+  - [`api.Element.ariaLevel`](https://developer.mozilla.org/docs/Web/API/Element/ariaLevel)
+  - [`api.Element.ariaLive`](https://developer.mozilla.org/docs/Web/API/Element/ariaLive)
+  - [`api.Element.ariaModal`](https://developer.mozilla.org/docs/Web/API/Element/ariaModal)
+  - [`api.Element.ariaMultiLine`](https://developer.mozilla.org/docs/Web/API/Element/ariaMultiLine)
+  - [`api.Element.ariaMultiSelectable`](https://developer.mozilla.org/docs/Web/API/Element/ariaMultiSelectable)
+  - [`api.Element.ariaOrientation`](https://developer.mozilla.org/docs/Web/API/Element/ariaOrientation)
+  - [`api.Element.ariaOwnsElements`](https://developer.mozilla.org/docs/Web/API/Element/ariaOwnsElements)
+  - [`api.Element.ariaPlaceholder`](https://developer.mozilla.org/docs/Web/API/Element/ariaPlaceholder)
+  - [`api.Element.ariaPosInSet`](https://developer.mozilla.org/docs/Web/API/Element/ariaPosInSet)
+  - [`api.Element.ariaPressed`](https://developer.mozilla.org/docs/Web/API/Element/ariaPressed)
+  - [`api.Element.ariaReadOnly`](https://developer.mozilla.org/docs/Web/API/Element/ariaReadOnly)
+  - [`api.Element.ariaRequired`](https://developer.mozilla.org/docs/Web/API/Element/ariaRequired)
+  - [`api.Element.ariaRoleDescription`](https://developer.mozilla.org/docs/Web/API/Element/ariaRoleDescription)
+  - [`api.Element.ariaRowCount`](https://developer.mozilla.org/docs/Web/API/Element/ariaRowCount)
+  - [`api.Element.ariaRowIndex`](https://developer.mozilla.org/docs/Web/API/Element/ariaRowIndex)
+  - [`api.Element.ariaRowIndexText`](https://developer.mozilla.org/docs/Web/API/Element/ariaRowIndexText)
+  - [`api.Element.ariaRowSpan`](https://developer.mozilla.org/docs/Web/API/Element/ariaRowSpan)
+  - [`api.Element.ariaSelected`](https://developer.mozilla.org/docs/Web/API/Element/ariaSelected)
+  - [`api.Element.ariaSetSize`](https://developer.mozilla.org/docs/Web/API/Element/ariaSetSize)
+  - [`api.Element.ariaSort`](https://developer.mozilla.org/docs/Web/API/Element/ariaSort)
+  - [`api.Element.ariaValueMax`](https://developer.mozilla.org/docs/Web/API/Element/ariaValueMax)
+  - [`api.Element.ariaValueMin`](https://developer.mozilla.org/docs/Web/API/Element/ariaValueMin)
+  - [`api.Element.ariaValueNow`](https://developer.mozilla.org/docs/Web/API/Element/ariaValueNow)
+  - [`api.Element.ariaValueText`](https://developer.mozilla.org/docs/Web/API/Element/ariaValueText)
+  - [`api.Element.role`](https://developer.mozilla.org/docs/Web/API/Element/role)
+  - [`api.ElementInternals.ariaActiveDescendantElement`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaActiveDescendantElement)
+  - [`api.ElementInternals.ariaAtomic`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaAtomic)
+  - [`api.ElementInternals.ariaAutoComplete`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaAutoComplete)
+  - [`api.ElementInternals.ariaBrailleLabel`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaBrailleLabel)
+  - [`api.ElementInternals.ariaBrailleRoleDescription`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaBrailleRoleDescription)
+  - [`api.ElementInternals.ariaBusy`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaBusy)
+  - [`api.ElementInternals.ariaChecked`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaChecked)
+  - [`api.ElementInternals.ariaColCount`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaColCount)
+  - [`api.ElementInternals.ariaColIndex`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaColIndex)
+  - [`api.ElementInternals.ariaColIndexText`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaColIndexText)
+  - [`api.ElementInternals.ariaColSpan`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaColSpan)
+  - [`api.ElementInternals.ariaControlsElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaControlsElements)
+  - [`api.ElementInternals.ariaCurrent`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaCurrent)
+  - [`api.ElementInternals.ariaDescribedByElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaDescribedByElements)
+  - [`api.ElementInternals.ariaDescription`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaDescription)
+  - [`api.ElementInternals.ariaDetailsElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaDetailsElements)
+  - [`api.ElementInternals.ariaDisabled`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaDisabled)
+  - [`api.ElementInternals.ariaErrorMessageElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaErrorMessageElements)
+  - [`api.ElementInternals.ariaExpanded`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaExpanded)
+  - [`api.ElementInternals.ariaFlowToElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaFlowToElements)
+  - [`api.ElementInternals.ariaHasPopup`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaHasPopup)
+  - [`api.ElementInternals.ariaHidden`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaHidden)
+  - [`api.ElementInternals.ariaInvalid`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaInvalid)
+  - [`api.ElementInternals.ariaKeyShortcuts`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaKeyShortcuts)
+  - [`api.ElementInternals.ariaLabel`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaLabel)
+  - [`api.ElementInternals.ariaLabelledByElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaLabelledByElements)
+  - [`api.ElementInternals.ariaLevel`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaLevel)
+  - [`api.ElementInternals.ariaLive`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaLive)
+  - [`api.ElementInternals.ariaModal`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaModal)
+  - [`api.ElementInternals.ariaMultiLine`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaMultiLine)
+  - [`api.ElementInternals.ariaMultiSelectable`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaMultiSelectable)
+  - [`api.ElementInternals.ariaOrientation`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaOrientation)
+  - [`api.ElementInternals.ariaOwnsElements`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaOwnsElements)
+  - [`api.ElementInternals.ariaPlaceholder`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaPlaceholder)
+  - [`api.ElementInternals.ariaPosInSet`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaPosInSet)
+  - [`api.ElementInternals.ariaPressed`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaPressed)
+  - [`api.ElementInternals.ariaReadOnly`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaReadOnly)
+  - [`api.ElementInternals.ariaRequired`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaRequired)
+  - [`api.ElementInternals.ariaRoleDescription`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaRoleDescription)
+  - [`api.ElementInternals.ariaRowCount`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaRowCount)
+  - [`api.ElementInternals.ariaRowIndex`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaRowIndex)
+  - [`api.ElementInternals.ariaRowIndexText`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaRowIndexText)
+  - [`api.ElementInternals.ariaRowSpan`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaRowSpan)
+  - [`api.ElementInternals.ariaSelected`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaSelected)
+  - [`api.ElementInternals.ariaSetSize`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaSetSize)
+  - [`api.ElementInternals.ariaSort`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaSort)
+  - [`api.ElementInternals.ariaValueMax`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaValueMax)
+  - [`api.ElementInternals.ariaValueMin`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaValueMin)
+  - [`api.ElementInternals.ariaValueNow`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaValueNow)
+  - [`api.ElementInternals.ariaValueText`](https://developer.mozilla.org/docs/Web/API/ElementInternals/ariaValueText)
+  - [`api.ElementInternals.role`](https://developer.mozilla.org/docs/Web/API/ElementInternals/role)
+- [web-animations-1](https://www.w3.org/TR/web-animations-1/) is referenced by BCD keys used to define feature `web-animations`:
+  - [`api.Animation`](https://developer.mozilla.org/docs/Web/API/Animation)
+  - [`api.Animation.Animation`](https://developer.mozilla.org/docs/Web/API/Animation/Animation)
+  - [`api.Animation.cancel`](https://developer.mozilla.org/docs/Web/API/Animation/cancel)
+  - [`api.Animation.cancel_event`](https://developer.mozilla.org/docs/Web/API/Animation/cancel_event)
+  - [`api.Animation.commitStyles`](https://developer.mozilla.org/docs/Web/API/Animation/commitStyles)
+  - [`api.Animation.currentTime`](https://developer.mozilla.org/docs/Web/API/Animation/currentTime)
+  - [`api.Animation.effect`](https://developer.mozilla.org/docs/Web/API/Animation/effect)
+  - [`api.Animation.finish`](https://developer.mozilla.org/docs/Web/API/Animation/finish)
+  - [`api.Animation.finish_event`](https://developer.mozilla.org/docs/Web/API/Animation/finish_event)
+  - [`api.Animation.finished`](https://developer.mozilla.org/docs/Web/API/Animation/finished)
+  - [`api.Animation.id`](https://developer.mozilla.org/docs/Web/API/Animation/id)
+  - [`api.Animation.pause`](https://developer.mozilla.org/docs/Web/API/Animation/pause)
+  - [`api.Animation.pending`](https://developer.mozilla.org/docs/Web/API/Animation/pending)
+  - [`api.Animation.persist`](https://developer.mozilla.org/docs/Web/API/Animation/persist)
+  - [`api.Animation.play`](https://developer.mozilla.org/docs/Web/API/Animation/play)
+  - [`api.Animation.playState`](https://developer.mozilla.org/docs/Web/API/Animation/playState)
+  - [`api.Animation.playbackRate`](https://developer.mozilla.org/docs/Web/API/Animation/playbackRate)
+  - [`api.Animation.ready`](https://developer.mozilla.org/docs/Web/API/Animation/ready)
+  - [`api.Animation.remove_event`](https://developer.mozilla.org/docs/Web/API/Animation/remove_event)
+  - [`api.Animation.remove_filling_animation`](https://developer.mozilla.org/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API#automatically_removing_filling_animations)
+  - [`api.Animation.replaceState`](https://developer.mozilla.org/docs/Web/API/Animation/replaceState)
+  - [`api.Animation.reverse`](https://developer.mozilla.org/docs/Web/API/Animation/reverse)
+  - [`api.Animation.startTime`](https://developer.mozilla.org/docs/Web/API/Animation/startTime)
+  - [`api.Animation.timeline`](https://developer.mozilla.org/docs/Web/API/Animation/timeline)
+  - [`api.Animation.updatePlaybackRate`](https://developer.mozilla.org/docs/Web/API/Animation/updatePlaybackRate)
+  - [`api.AnimationEffect`](https://developer.mozilla.org/docs/Web/API/AnimationEffect)
+  - [`api.AnimationEffect.getComputedTiming`](https://developer.mozilla.org/docs/Web/API/AnimationEffect/getComputedTiming)
+  - [`api.AnimationEffect.getTiming`](https://developer.mozilla.org/docs/Web/API/AnimationEffect/getTiming)
+  - [`api.AnimationEffect.updateTiming`](https://developer.mozilla.org/docs/Web/API/AnimationEffect/updateTiming)
+  - [`api.AnimationPlaybackEvent`](https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent)
+  - [`api.AnimationPlaybackEvent.AnimationPlaybackEvent`](https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent/AnimationPlaybackEvent)
+  - [`api.AnimationPlaybackEvent.currentTime`](https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent/currentTime)
+  - [`api.AnimationPlaybackEvent.timelineTime`](https://developer.mozilla.org/docs/Web/API/AnimationPlaybackEvent/timelineTime)
+  - [`api.AnimationTimeline`](https://developer.mozilla.org/docs/Web/API/AnimationTimeline)
+  - [`api.AnimationTimeline.currentTime`](https://developer.mozilla.org/docs/Web/API/AnimationTimeline/currentTime)
+  - [`api.Document.getAnimations`](https://developer.mozilla.org/docs/Web/API/Document/getAnimations)
+  - [`api.Document.timeline`](https://developer.mozilla.org/docs/Web/API/Document/timeline)
+  - [`api.DocumentTimeline`](https://developer.mozilla.org/docs/Web/API/DocumentTimeline)
+  - [`api.DocumentTimeline.DocumentTimeline`](https://developer.mozilla.org/docs/Web/API/DocumentTimeline/DocumentTimeline)
+  - [`api.Element.animate`](https://developer.mozilla.org/docs/Web/API/Element/animate)
+  - [`api.Element.animate.implicit_tofrom`](https://developer.mozilla.org/docs/Web/API/Element/animate#implicit_tofrom_keyframes)
+  - `api.Element.animate.options_composite_parameter`
+  - `api.Element.animate.options_id_parameter`
+  - `api.Element.animate.options_pseudoElement_parameter`
+  - `api.Element.animate.options_timeline_parameter`
+  - [`api.Element.getAnimations`](https://developer.mozilla.org/docs/Web/API/Element/getAnimations)
+  - [`api.KeyframeEffect`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect)
+  - [`api.KeyframeEffect.KeyframeEffect`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/KeyframeEffect)
+  - [`api.KeyframeEffect.composite`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/composite)
+  - [`api.KeyframeEffect.getKeyframes`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/getKeyframes)
+  - [`api.KeyframeEffect.pseudoElement`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/pseudoElement)
+  - [`api.KeyframeEffect.setKeyframes`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/setKeyframes)
+  - [`api.KeyframeEffect.target`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/target)
+  - [`api.ShadowRoot.getAnimations`](https://developer.mozilla.org/docs/Web/API/ShadowRoot/getAnimations)
+- [web-animations-2](https://www.w3.org/TR/web-animations-2/) is referenced by BCD keys used to define feature `web-animations`:
+  - [`api.AnimationTimeline.duration`](https://developer.mozilla.org/docs/Web/API/AnimationTimeline/duration)
+  - `api.Element.animate.options_rangeEnd_parameter`
+  - `api.Element.animate.options_rangeStart_parameter`
+- [web-locks](https://www.w3.org/TR/web-locks/) is referenced by BCD keys used to define feature `web-locks`:
+  - [`api.Lock`](https://developer.mozilla.org/docs/Web/API/Lock)
+  - [`api.Lock.mode`](https://developer.mozilla.org/docs/Web/API/Lock/mode)
+  - [`api.Lock.name`](https://developer.mozilla.org/docs/Web/API/Lock/name)
+  - [`api.LockManager`](https://developer.mozilla.org/docs/Web/API/LockManager)
+  - [`api.LockManager.query`](https://developer.mozilla.org/docs/Web/API/LockManager/query)
+  - [`api.LockManager.request`](https://developer.mozilla.org/docs/Web/API/LockManager/request)
+  - [`api.Navigator.locks`](https://developer.mozilla.org/docs/Web/API/Navigator/locks)
+  - [`api.WorkerNavigator.locks`](https://developer.mozilla.org/docs/Web/API/WorkerNavigator/locks)
+- [webaudio-1.1](https://www.w3.org/TR/webaudio-1.1/) is referenced by BCD keys used to define feature `audio-worklet`:
+  - [`api.AudioWorklet`](https://developer.mozilla.org/docs/Web/API/AudioWorklet)
+  - [`api.AudioWorkletGlobalScope`](https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope)
+  - [`api.AudioWorkletGlobalScope.currentFrame`](https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope/currentFrame)
+  - [`api.AudioWorkletGlobalScope.currentTime`](https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope/currentTime)
+  - [`api.AudioWorkletGlobalScope.port`](https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope/port)
+  - [`api.AudioWorkletGlobalScope.registerProcessor`](https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope/registerProcessor)
+  - [`api.AudioWorkletGlobalScope.sampleRate`](https://developer.mozilla.org/docs/Web/API/AudioWorkletGlobalScope/sampleRate)
+  - [`api.AudioWorkletNode`](https://developer.mozilla.org/docs/Web/API/AudioWorkletNode)
+  - [`api.AudioWorkletNode.AudioWorkletNode`](https://developer.mozilla.org/docs/Web/API/AudioWorkletNode/AudioWorkletNode)
+  - [`api.AudioWorkletNode.parameters`](https://developer.mozilla.org/docs/Web/API/AudioWorkletNode/parameters)
+  - [`api.AudioWorkletNode.port`](https://developer.mozilla.org/docs/Web/API/AudioWorkletNode/port)
+  - [`api.AudioWorkletNode.processorerror_event`](https://developer.mozilla.org/docs/Web/API/AudioWorkletNode/processorerror_event)
+  - [`api.AudioWorkletProcessor`](https://developer.mozilla.org/docs/Web/API/AudioWorkletProcessor)
+  - [`api.AudioWorkletProcessor.AudioWorkletProcessor`](https://developer.mozilla.org/docs/Web/API/AudioWorkletProcessor/AudioWorkletProcessor)
+  - [`api.AudioWorkletProcessor.port`](https://developer.mozilla.org/docs/Web/API/AudioWorkletProcessor/port)
+  - [`api.BaseAudioContext.audioWorklet`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/audioWorklet)
+- [webaudio-1.1](https://www.w3.org/TR/webaudio-1.1/) is referenced by BCD keys used to define feature `offline-audio-context`:
+  - [`api.OfflineAudioCompletionEvent`](https://developer.mozilla.org/docs/Web/API/OfflineAudioCompletionEvent)
+  - [`api.OfflineAudioCompletionEvent.OfflineAudioCompletionEvent`](https://developer.mozilla.org/docs/Web/API/OfflineAudioCompletionEvent/OfflineAudioCompletionEvent)
+  - [`api.OfflineAudioCompletionEvent.renderedBuffer`](https://developer.mozilla.org/docs/Web/API/OfflineAudioCompletionEvent/renderedBuffer)
+  - [`api.OfflineAudioContext`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext)
+  - [`api.OfflineAudioContext.OfflineAudioContext`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext/OfflineAudioContext)
+  - `api.OfflineAudioContext.OfflineAudioContext.options_parameter`
+  - [`api.OfflineAudioContext.complete_event`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext/complete_event)
+  - [`api.OfflineAudioContext.length`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext/length)
+  - [`api.OfflineAudioContext.resume`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext/resume)
+  - [`api.OfflineAudioContext.startRendering`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext/startRendering)
+  - `api.OfflineAudioContext.startRendering.returns_promise`
+  - [`api.OfflineAudioContext.suspend`](https://developer.mozilla.org/docs/Web/API/OfflineAudioContext/suspend)
+- [webaudio-1.1](https://www.w3.org/TR/webaudio-1.1/) is referenced by BCD keys used to define feature `web-audio`:
+  - [`api.AnalyserNode`](https://developer.mozilla.org/docs/Web/API/AnalyserNode)
+  - [`api.AnalyserNode.AnalyserNode`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/AnalyserNode)
+  - [`api.AnalyserNode.fftSize`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/fftSize)
+  - [`api.AnalyserNode.frequencyBinCount`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/frequencyBinCount)
+  - [`api.AnalyserNode.getByteFrequencyData`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/getByteFrequencyData)
+  - [`api.AnalyserNode.getByteTimeDomainData`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/getByteTimeDomainData)
+  - [`api.AnalyserNode.getFloatFrequencyData`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/getFloatFrequencyData)
+  - [`api.AnalyserNode.getFloatTimeDomainData`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/getFloatTimeDomainData)
+  - [`api.AnalyserNode.maxDecibels`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/maxDecibels)
+  - [`api.AnalyserNode.minDecibels`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/minDecibels)
+  - [`api.AnalyserNode.smoothingTimeConstant`](https://developer.mozilla.org/docs/Web/API/AnalyserNode/smoothingTimeConstant)
+  - [`api.AudioBuffer`](https://developer.mozilla.org/docs/Web/API/AudioBuffer)
+  - [`api.AudioBuffer.AudioBuffer`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/AudioBuffer)
+  - [`api.AudioBuffer.copyFromChannel`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/copyFromChannel)
+  - [`api.AudioBuffer.copyToChannel`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/copyToChannel)
+  - [`api.AudioBuffer.duration`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/duration)
+  - [`api.AudioBuffer.getChannelData`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/getChannelData)
+  - [`api.AudioBuffer.length`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/length)
+  - [`api.AudioBuffer.numberOfChannels`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/numberOfChannels)
+  - [`api.AudioBuffer.sampleRate`](https://developer.mozilla.org/docs/Web/API/AudioBuffer/sampleRate)
+  - [`api.AudioBufferSourceNode`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode)
+  - [`api.AudioBufferSourceNode.AudioBufferSourceNode`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/AudioBufferSourceNode)
+  - [`api.AudioBufferSourceNode.buffer`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/buffer)
+  - [`api.AudioBufferSourceNode.detune`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/detune)
+  - [`api.AudioBufferSourceNode.loop`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/loop)
+  - [`api.AudioBufferSourceNode.loopEnd`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/loopEnd)
+  - [`api.AudioBufferSourceNode.loopStart`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/loopStart)
+  - [`api.AudioBufferSourceNode.playbackRate`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/playbackRate)
+  - [`api.AudioBufferSourceNode.start`](https://developer.mozilla.org/docs/Web/API/AudioBufferSourceNode/start)
+  - [`api.AudioContext`](https://developer.mozilla.org/docs/Web/API/AudioContext)
+  - [`api.AudioContext.AudioContext`](https://developer.mozilla.org/docs/Web/API/AudioContext/AudioContext)
+  - `api.AudioContext.AudioContext.options_latencyHint_parameter`
+  - `api.AudioContext.AudioContext.options_sampleRate_parameter`
+  - `api.AudioContext.AudioContext.options_sinkId_parameter`
+  - [`api.AudioContext.baseLatency`](https://developer.mozilla.org/docs/Web/API/AudioContext/baseLatency)
+  - [`api.AudioContext.close`](https://developer.mozilla.org/docs/Web/API/AudioContext/close)
+  - [`api.AudioContext.createMediaElementSource`](https://developer.mozilla.org/docs/Web/API/AudioContext/createMediaElementSource)
+  - [`api.AudioContext.createMediaStreamDestination`](https://developer.mozilla.org/docs/Web/API/AudioContext/createMediaStreamDestination)
+  - [`api.AudioContext.createMediaStreamSource`](https://developer.mozilla.org/docs/Web/API/AudioContext/createMediaStreamSource)
+  - [`api.AudioContext.createMediaStreamTrackSource`](https://developer.mozilla.org/docs/Web/API/AudioContext/createMediaStreamTrackSource)
+  - `api.AudioContext.error_event`
+  - [`api.AudioContext.getOutputTimestamp`](https://developer.mozilla.org/docs/Web/API/AudioContext/getOutputTimestamp)
+  - [`api.AudioContext.outputLatency`](https://developer.mozilla.org/docs/Web/API/AudioContext/outputLatency)
+  - [`api.AudioContext.resume`](https://developer.mozilla.org/docs/Web/API/AudioContext/resume)
+  - [`api.AudioContext.setSinkId`](https://developer.mozilla.org/docs/Web/API/AudioContext/setSinkId)
+  - [`api.AudioContext.sinkId`](https://developer.mozilla.org/docs/Web/API/AudioContext/sinkId)
+  - [`api.AudioContext.sinkchange_event`](https://developer.mozilla.org/docs/Web/API/AudioContext/sinkchange_event)
+  - [`api.AudioContext.suspend`](https://developer.mozilla.org/docs/Web/API/AudioContext/suspend)
+  - [`api.AudioDestinationNode`](https://developer.mozilla.org/docs/Web/API/AudioDestinationNode)
+  - [`api.AudioDestinationNode.maxChannelCount`](https://developer.mozilla.org/docs/Web/API/AudioDestinationNode/maxChannelCount)
+  - [`api.AudioNode`](https://developer.mozilla.org/docs/Web/API/AudioNode)
+  - [`api.AudioNode.channelCount`](https://developer.mozilla.org/docs/Web/API/AudioNode/channelCount)
+  - [`api.AudioNode.channelCountMode`](https://developer.mozilla.org/docs/Web/API/AudioNode/channelCountMode)
+  - [`api.AudioNode.channelInterpretation`](https://developer.mozilla.org/docs/Web/API/AudioNode/channelInterpretation)
+  - [`api.AudioNode.connect`](https://developer.mozilla.org/docs/Web/API/AudioNode/connect)
+  - [`api.AudioNode.context`](https://developer.mozilla.org/docs/Web/API/AudioNode/context)
+  - [`api.AudioNode.disconnect`](https://developer.mozilla.org/docs/Web/API/AudioNode/disconnect)
+  - `api.AudioNode.disconnect.destination_parameter`
+  - `api.AudioNode.disconnect.input_parameter`
+  - [`api.AudioNode.numberOfInputs`](https://developer.mozilla.org/docs/Web/API/AudioNode/numberOfInputs)
+  - [`api.AudioNode.numberOfOutputs`](https://developer.mozilla.org/docs/Web/API/AudioNode/numberOfOutputs)
+  - [`api.AudioParam`](https://developer.mozilla.org/docs/Web/API/AudioParam)
+  - `api.AudioParam.automationRate`
+  - [`api.AudioParam.cancelAndHoldAtTime`](https://developer.mozilla.org/docs/Web/API/AudioParam/cancelAndHoldAtTime)
+  - [`api.AudioParam.cancelScheduledValues`](https://developer.mozilla.org/docs/Web/API/AudioParam/cancelScheduledValues)
+  - [`api.AudioParam.defaultValue`](https://developer.mozilla.org/docs/Web/API/AudioParam/defaultValue)
+  - [`api.AudioParam.exponentialRampToValueAtTime`](https://developer.mozilla.org/docs/Web/API/AudioParam/exponentialRampToValueAtTime)
+  - [`api.AudioParam.linearRampToValueAtTime`](https://developer.mozilla.org/docs/Web/API/AudioParam/linearRampToValueAtTime)
+  - [`api.AudioParam.maxValue`](https://developer.mozilla.org/docs/Web/API/AudioParam/maxValue)
+  - [`api.AudioParam.minValue`](https://developer.mozilla.org/docs/Web/API/AudioParam/minValue)
+  - [`api.AudioParam.setTargetAtTime`](https://developer.mozilla.org/docs/Web/API/AudioParam/setTargetAtTime)
+  - [`api.AudioParam.setValueAtTime`](https://developer.mozilla.org/docs/Web/API/AudioParam/setValueAtTime)
+  - [`api.AudioParam.setValueCurveAtTime`](https://developer.mozilla.org/docs/Web/API/AudioParam/setValueCurveAtTime)
+  - [`api.AudioParam.value`](https://developer.mozilla.org/docs/Web/API/AudioParam/value)
+  - [`api.AudioParamMap`](https://developer.mozilla.org/docs/Web/API/AudioParamMap)
+  - `api.AudioParamMap.@@iterator`
+  - `api.AudioParamMap.entries`
+  - `api.AudioParamMap.forEach`
+  - `api.AudioParamMap.get`
+  - `api.AudioParamMap.has`
+  - `api.AudioParamMap.keys`
+  - `api.AudioParamMap.size`
+  - `api.AudioParamMap.values`
+  - [`api.AudioScheduledSourceNode`](https://developer.mozilla.org/docs/Web/API/AudioScheduledSourceNode)
+  - [`api.AudioScheduledSourceNode.ended_event`](https://developer.mozilla.org/docs/Web/API/AudioScheduledSourceNode/ended_event)
+  - [`api.AudioScheduledSourceNode.start`](https://developer.mozilla.org/docs/Web/API/AudioScheduledSourceNode/start)
+  - [`api.AudioScheduledSourceNode.stop`](https://developer.mozilla.org/docs/Web/API/AudioScheduledSourceNode/stop)
+  - [`api.AudioSinkInfo`](https://developer.mozilla.org/docs/Web/API/AudioSinkInfo)
+  - [`api.AudioSinkInfo.type`](https://developer.mozilla.org/docs/Web/API/AudioSinkInfo/type)
+  - [`api.BaseAudioContext`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext)
+  - [`api.BaseAudioContext.createAnalyser`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createAnalyser)
+  - [`api.BaseAudioContext.createBiquadFilter`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createBiquadFilter)
+  - [`api.BaseAudioContext.createBuffer`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createBuffer)
+  - [`api.BaseAudioContext.createBufferSource`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createBufferSource)
+  - [`api.BaseAudioContext.createChannelMerger`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createChannelMerger)
+  - [`api.BaseAudioContext.createChannelSplitter`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createChannelSplitter)
+  - [`api.BaseAudioContext.createConstantSource`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createConstantSource)
+  - [`api.BaseAudioContext.createConvolver`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createConvolver)
+  - [`api.BaseAudioContext.createDelay`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createDelay)
+  - [`api.BaseAudioContext.createDynamicsCompressor`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createDynamicsCompressor)
+  - [`api.BaseAudioContext.createGain`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createGain)
+  - [`api.BaseAudioContext.createIIRFilter`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createIIRFilter)
+  - [`api.BaseAudioContext.createOscillator`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createOscillator)
+  - [`api.BaseAudioContext.createPanner`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createPanner)
+  - [`api.BaseAudioContext.createPeriodicWave`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createPeriodicWave)
+  - `api.BaseAudioContext.createPeriodicWave.constraints_disableNormalization_parameter`
+  - [`api.BaseAudioContext.createStereoPanner`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createStereoPanner)
+  - [`api.BaseAudioContext.createWaveShaper`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/createWaveShaper)
+  - [`api.BaseAudioContext.currentTime`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/currentTime)
+  - [`api.BaseAudioContext.decodeAudioData`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/decodeAudioData)
+  - `api.BaseAudioContext.decodeAudioData.returns_promise`
+  - [`api.BaseAudioContext.destination`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/destination)
+  - [`api.BaseAudioContext.listener`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/listener)
+  - [`api.BaseAudioContext.sampleRate`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/sampleRate)
+  - [`api.BaseAudioContext.state`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/state)
+  - [`api.BaseAudioContext.statechange_event`](https://developer.mozilla.org/docs/Web/API/BaseAudioContext/statechange_event)
+  - [`api.BiquadFilterNode`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode)
+  - [`api.BiquadFilterNode.BiquadFilterNode`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/BiquadFilterNode)
+  - [`api.BiquadFilterNode.Q`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/Q)
+  - [`api.BiquadFilterNode.detune`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/detune)
+  - [`api.BiquadFilterNode.frequency`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/frequency)
+  - [`api.BiquadFilterNode.gain`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/gain)
+  - [`api.BiquadFilterNode.getFrequencyResponse`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/getFrequencyResponse)
+  - [`api.BiquadFilterNode.type`](https://developer.mozilla.org/docs/Web/API/BiquadFilterNode/type)
+  - [`api.ChannelMergerNode`](https://developer.mozilla.org/docs/Web/API/ChannelMergerNode)
+  - [`api.ChannelMergerNode.ChannelMergerNode`](https://developer.mozilla.org/docs/Web/API/ChannelMergerNode/ChannelMergerNode)
+  - [`api.ChannelSplitterNode`](https://developer.mozilla.org/docs/Web/API/ChannelSplitterNode)
+  - [`api.ChannelSplitterNode.ChannelSplitterNode`](https://developer.mozilla.org/docs/Web/API/ChannelSplitterNode/ChannelSplitterNode)
+  - [`api.ConstantSourceNode`](https://developer.mozilla.org/docs/Web/API/ConstantSourceNode)
+  - [`api.ConstantSourceNode.ConstantSourceNode`](https://developer.mozilla.org/docs/Web/API/ConstantSourceNode/ConstantSourceNode)
+  - [`api.ConstantSourceNode.offset`](https://developer.mozilla.org/docs/Web/API/ConstantSourceNode/offset)
+  - [`api.ConvolverNode`](https://developer.mozilla.org/docs/Web/API/ConvolverNode)
+  - [`api.ConvolverNode.ConvolverNode`](https://developer.mozilla.org/docs/Web/API/ConvolverNode/ConvolverNode)
+  - [`api.ConvolverNode.buffer`](https://developer.mozilla.org/docs/Web/API/ConvolverNode/buffer)
+  - [`api.ConvolverNode.normalize`](https://developer.mozilla.org/docs/Web/API/ConvolverNode/normalize)
+  - [`api.DelayNode`](https://developer.mozilla.org/docs/Web/API/DelayNode)
+  - [`api.DelayNode.DelayNode`](https://developer.mozilla.org/docs/Web/API/DelayNode/DelayNode)
+  - [`api.DelayNode.delayTime`](https://developer.mozilla.org/docs/Web/API/DelayNode/delayTime)
+  - [`api.DynamicsCompressorNode`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode)
+  - [`api.DynamicsCompressorNode.DynamicsCompressorNode`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/DynamicsCompressorNode)
+  - [`api.DynamicsCompressorNode.attack`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/attack)
+  - [`api.DynamicsCompressorNode.knee`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/knee)
+  - [`api.DynamicsCompressorNode.ratio`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/ratio)
+  - [`api.DynamicsCompressorNode.reduction`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/reduction)
+  - [`api.DynamicsCompressorNode.release`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/release)
+  - [`api.DynamicsCompressorNode.threshold`](https://developer.mozilla.org/docs/Web/API/DynamicsCompressorNode/threshold)
+  - [`api.GainNode`](https://developer.mozilla.org/docs/Web/API/GainNode)
+  - [`api.GainNode.GainNode`](https://developer.mozilla.org/docs/Web/API/GainNode/GainNode)
+  - [`api.GainNode.gain`](https://developer.mozilla.org/docs/Web/API/GainNode/gain)
+  - [`api.IIRFilterNode`](https://developer.mozilla.org/docs/Web/API/IIRFilterNode)
+  - [`api.IIRFilterNode.IIRFilterNode`](https://developer.mozilla.org/docs/Web/API/IIRFilterNode/IIRFilterNode)
+  - [`api.IIRFilterNode.getFrequencyResponse`](https://developer.mozilla.org/docs/Web/API/IIRFilterNode/getFrequencyResponse)
+  - [`api.MediaElementAudioSourceNode`](https://developer.mozilla.org/docs/Web/API/MediaElementAudioSourceNode)
+  - [`api.MediaElementAudioSourceNode.MediaElementAudioSourceNode`](https://developer.mozilla.org/docs/Web/API/MediaElementAudioSourceNode/MediaElementAudioSourceNode)
+  - [`api.MediaElementAudioSourceNode.mediaElement`](https://developer.mozilla.org/docs/Web/API/MediaElementAudioSourceNode/mediaElement)
+  - [`api.MediaStreamAudioDestinationNode`](https://developer.mozilla.org/docs/Web/API/MediaStreamAudioDestinationNode)
+  - [`api.MediaStreamAudioDestinationNode.MediaStreamAudioDestinationNode`](https://developer.mozilla.org/docs/Web/API/MediaStreamAudioDestinationNode/MediaStreamAudioDestinationNode)
+  - [`api.MediaStreamAudioDestinationNode.stream`](https://developer.mozilla.org/docs/Web/API/MediaStreamAudioDestinationNode/stream)
+  - [`api.MediaStreamAudioSourceNode`](https://developer.mozilla.org/docs/Web/API/MediaStreamAudioSourceNode)
+  - [`api.MediaStreamAudioSourceNode.MediaStreamAudioSourceNode`](https://developer.mozilla.org/docs/Web/API/MediaStreamAudioSourceNode/MediaStreamAudioSourceNode)
+  - [`api.MediaStreamAudioSourceNode.mediaStream`](https://developer.mozilla.org/docs/Web/API/MediaStreamAudioSourceNode/mediaStream)
+  - [`api.MediaStreamTrackAudioSourceNode`](https://developer.mozilla.org/docs/Web/API/MediaStreamTrackAudioSourceNode)
+  - [`api.MediaStreamTrackAudioSourceNode.MediaStreamTrackAudioSourceNode`](https://developer.mozilla.org/docs/Web/API/MediaStreamTrackAudioSourceNode/MediaStreamTrackAudioSourceNode)
+  - [`api.OscillatorNode`](https://developer.mozilla.org/docs/Web/API/OscillatorNode)
+  - [`api.OscillatorNode.OscillatorNode`](https://developer.mozilla.org/docs/Web/API/OscillatorNode/OscillatorNode)
+  - [`api.OscillatorNode.detune`](https://developer.mozilla.org/docs/Web/API/OscillatorNode/detune)
+  - [`api.OscillatorNode.frequency`](https://developer.mozilla.org/docs/Web/API/OscillatorNode/frequency)
+  - [`api.OscillatorNode.setPeriodicWave`](https://developer.mozilla.org/docs/Web/API/OscillatorNode/setPeriodicWave)
+  - [`api.OscillatorNode.type`](https://developer.mozilla.org/docs/Web/API/OscillatorNode/type)
+  - [`api.PannerNode`](https://developer.mozilla.org/docs/Web/API/PannerNode)
+  - [`api.PannerNode.PannerNode`](https://developer.mozilla.org/docs/Web/API/PannerNode/PannerNode)
+  - [`api.PannerNode.coneInnerAngle`](https://developer.mozilla.org/docs/Web/API/PannerNode/coneInnerAngle)
+  - [`api.PannerNode.coneOuterAngle`](https://developer.mozilla.org/docs/Web/API/PannerNode/coneOuterAngle)
+  - [`api.PannerNode.coneOuterGain`](https://developer.mozilla.org/docs/Web/API/PannerNode/coneOuterGain)
+  - [`api.PannerNode.distanceModel`](https://developer.mozilla.org/docs/Web/API/PannerNode/distanceModel)
+  - [`api.PannerNode.maxDistance`](https://developer.mozilla.org/docs/Web/API/PannerNode/maxDistance)
+  - [`api.PannerNode.orientationX`](https://developer.mozilla.org/docs/Web/API/PannerNode/orientationX)
+  - [`api.PannerNode.orientationY`](https://developer.mozilla.org/docs/Web/API/PannerNode/orientationY)
+  - [`api.PannerNode.orientationZ`](https://developer.mozilla.org/docs/Web/API/PannerNode/orientationZ)
+  - [`api.PannerNode.panningModel`](https://developer.mozilla.org/docs/Web/API/PannerNode/panningModel)
+  - [`api.PannerNode.positionX`](https://developer.mozilla.org/docs/Web/API/PannerNode/positionX)
+  - [`api.PannerNode.positionY`](https://developer.mozilla.org/docs/Web/API/PannerNode/positionY)
+  - [`api.PannerNode.positionZ`](https://developer.mozilla.org/docs/Web/API/PannerNode/positionZ)
+  - [`api.PannerNode.refDistance`](https://developer.mozilla.org/docs/Web/API/PannerNode/refDistance)
+  - [`api.PannerNode.rolloffFactor`](https://developer.mozilla.org/docs/Web/API/PannerNode/rolloffFactor)
+  - [`api.PeriodicWave`](https://developer.mozilla.org/docs/Web/API/PeriodicWave)
+  - [`api.PeriodicWave.PeriodicWave`](https://developer.mozilla.org/docs/Web/API/PeriodicWave/PeriodicWave)
+  - [`api.StereoPannerNode`](https://developer.mozilla.org/docs/Web/API/StereoPannerNode)
+  - [`api.StereoPannerNode.StereoPannerNode`](https://developer.mozilla.org/docs/Web/API/StereoPannerNode/StereoPannerNode)
+  - [`api.StereoPannerNode.pan`](https://developer.mozilla.org/docs/Web/API/StereoPannerNode/pan)
+  - [`api.WaveShaperNode`](https://developer.mozilla.org/docs/Web/API/WaveShaperNode)
+  - [`api.WaveShaperNode.WaveShaperNode`](https://developer.mozilla.org/docs/Web/API/WaveShaperNode/WaveShaperNode)
+  - [`api.WaveShaperNode.curve`](https://developer.mozilla.org/docs/Web/API/WaveShaperNode/curve)
+  - [`api.WaveShaperNode.oversample`](https://developer.mozilla.org/docs/Web/API/WaveShaperNode/oversample)
+- [webcrypto-2](https://www.w3.org/TR/webcrypto-2/) is referenced by BCD keys used to define feature `web-cryptography`:
+  - [`api.Crypto`](https://developer.mozilla.org/docs/Web/API/Crypto)
+  - [`api.Crypto.getRandomValues`](https://developer.mozilla.org/docs/Web/API/Crypto/getRandomValues)
+  - [`api.Crypto.randomUUID`](https://developer.mozilla.org/docs/Web/API/Crypto/randomUUID)
+  - [`api.Crypto.subtle`](https://developer.mozilla.org/docs/Web/API/Crypto/subtle)
+  - `api.Crypto.subtle.secure_context_required`
+  - [`api.CryptoKey`](https://developer.mozilla.org/docs/Web/API/CryptoKey)
+  - [`api.CryptoKey.algorithm`](https://developer.mozilla.org/docs/Web/API/CryptoKey/algorithm)
+  - [`api.CryptoKey.extractable`](https://developer.mozilla.org/docs/Web/API/CryptoKey/extractable)
+  - [`api.CryptoKey.type`](https://developer.mozilla.org/docs/Web/API/CryptoKey/type)
+  - [`api.CryptoKey.usages`](https://developer.mozilla.org/docs/Web/API/CryptoKey/usages)
+  - [`api.SubtleCrypto`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto)
+  - [`api.SubtleCrypto.decrypt`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/decrypt)
+  - [`api.SubtleCrypto.deriveBits`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveBits)
+  - [`api.SubtleCrypto.deriveKey`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/deriveKey)
+  - `api.SubtleCrypto.deriveKey.derivedKeyAlgorithm_option_aes`
+  - `api.SubtleCrypto.deriveKey.derivedKeyAlgorithm_option_hkdf`
+  - `api.SubtleCrypto.deriveKey.derivedKeyAlgorithm_option_hmac`
+  - `api.SubtleCrypto.deriveKey.derivedKeyAlgorithm_option_pbkdf2`
+  - [`api.SubtleCrypto.digest`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/digest)
+  - [`api.SubtleCrypto.encrypt`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/encrypt)
+  - [`api.SubtleCrypto.exportKey`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/exportKey)
+  - [`api.SubtleCrypto.generateKey`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/generateKey)
+  - [`api.SubtleCrypto.importKey`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/importKey)
+  - `api.SubtleCrypto.secure_context_required`
+  - [`api.SubtleCrypto.sign`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/sign)
+  - [`api.SubtleCrypto.unwrapKey`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/unwrapKey)
+  - [`api.SubtleCrypto.verify`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/verify)
+  - `api.SubtleCrypto.worker_support`
+  - [`api.SubtleCrypto.wrapKey`](https://developer.mozilla.org/docs/Web/API/SubtleCrypto/wrapKey)
+  - [`api.crypto`](https://developer.mozilla.org/docs/Web/API/Window/crypto)
+  - `api.crypto.worker_support`
+</details>
+  
+<details>
+    <summary>Specs linked to Baseline low features (62)</summary>
+
+- [clipboard-apis](https://www.w3.org/TR/clipboard-apis/) is referenced by BCD keys used to define feature `async-clipboard`:
+  - [`api.Clipboard`](https://developer.mozilla.org/docs/Web/API/Clipboard)
+  - [`api.Clipboard.read`](https://developer.mozilla.org/docs/Web/API/Clipboard/read)
+  - [`api.Clipboard.readText`](https://developer.mozilla.org/docs/Web/API/Clipboard/readText)
+  - `api.Clipboard.type_image-png`
+  - `api.Clipboard.type_text-html`
+  - `api.Clipboard.type_text-plain`
+  - [`api.Clipboard.write`](https://developer.mozilla.org/docs/Web/API/Clipboard/write)
+  - [`api.Clipboard.writeText`](https://developer.mozilla.org/docs/Web/API/Clipboard/writeText)
+  - [`api.ClipboardItem`](https://developer.mozilla.org/docs/Web/API/ClipboardItem)
+  - [`api.ClipboardItem.ClipboardItem`](https://developer.mozilla.org/docs/Web/API/ClipboardItem/ClipboardItem)
+  - [`api.ClipboardItem.getType`](https://developer.mozilla.org/docs/Web/API/ClipboardItem/getType)
+  - [`api.ClipboardItem.presentationStyle`](https://developer.mozilla.org/docs/Web/API/ClipboardItem/presentationStyle)
+  - [`api.ClipboardItem.types`](https://developer.mozilla.org/docs/Web/API/ClipboardItem/types)
+  - [`api.Navigator.clipboard`](https://developer.mozilla.org/docs/Web/API/Navigator/clipboard)
+  - `api.Permissions.permission_clipboard-write`
+- [clipboard-apis](https://www.w3.org/TR/clipboard-apis/) is referenced by BCD keys used to define feature `clipboard-supports`:
+  - [`api.ClipboardItem.supports_static`](https://developer.mozilla.org/docs/Web/API/ClipboardItem/supports_static)
+- [CSP3](https://www.w3.org/TR/CSP3/) is referenced by BCD keys used to define feature `reporting-csp-violations`:
+  - [`api.ReportingObserver.ReportingObserver.options_parameter.types_property.csp-violation`](https://developer.mozilla.org/docs/Web/API/CSPViolationReport)
+  - [`http.headers.Content-Security-Policy.report-to`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/report-to)
+- [css-align-3](https://www.w3.org/TR/css-align-3/) is referenced by BCD keys used to define feature `align-content-block`:
+  - `css.properties.align-content.block_context`
+- [css-cascade-6](https://www.w3.org/TR/css-cascade-6/) is referenced by BCD keys used to define feature `scope`:
+  - [`api.CSSScopeRule`](https://developer.mozilla.org/docs/Web/API/CSSScopeRule)
+  - [`api.CSSScopeRule.end`](https://developer.mozilla.org/docs/Web/API/CSSScopeRule/end)
+  - [`api.CSSScopeRule.start`](https://developer.mozilla.org/docs/Web/API/CSSScopeRule/start)
+  - [`css.at-rules.scope`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@scope)
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `alpha`:
+  - [`css.types.color.alpha`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value/alpha)
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `contrast-color`:
+  - [`css.types.color.contrast-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value/contrast-color)
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `light-dark`:
+  - [`css.types.color.light-dark`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value/light-dark)
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `light-dark-image`:
+  - `css.types.color.light-dark.image_value`
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `relative-color`:
+  - `css.types.calc.color_component`
+  - `css.types.color.color.relative_syntax`
+  - `css.types.color.hsl.relative_syntax`
+  - `css.types.color.hwb.relative_syntax`
+  - `css.types.color.lab.relative_syntax`
+  - `css.types.color.lch.relative_syntax`
+  - `css.types.color.oklab.relative_syntax`
+  - `css.types.color.oklch.relative_syntax`
+  - `css.types.color.rgb.relative_syntax`
+- [css-conditional-5](https://www.w3.org/TR/css-conditional-5/) is referenced by BCD keys used to define feature `container-name-queries`:
+  - `css.at-rules.container.container-query_optional`
+- [css-conditional-5](https://www.w3.org/TR/css-conditional-5/) is referenced by BCD keys used to define feature `container-style-queries`:
+  - `css.at-rules.container.style_queries_for_custom_properties`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `content-visibility`:
+  - [`api.ContentVisibilityAutoStateChangeEvent`](https://developer.mozilla.org/docs/Web/API/ContentVisibilityAutoStateChangeEvent)
+  - [`api.ContentVisibilityAutoStateChangeEvent.ContentVisibilityAutoStateChangeEvent`](https://developer.mozilla.org/docs/Web/API/ContentVisibilityAutoStateChangeEvent/ContentVisibilityAutoStateChangeEvent)
+  - [`api.ContentVisibilityAutoStateChangeEvent.skipped`](https://developer.mozilla.org/docs/Web/API/ContentVisibilityAutoStateChangeEvent/skipped)
+  - [`api.Element.contentvisibilityautostatechange_event`](https://developer.mozilla.org/docs/Web/API/Element/contentvisibilityautostatechange_event)
+  - [`css.properties.content-visibility`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content-visibility)
+  - `css.properties.content-visibility.auto`
+  - `css.properties.content-visibility.hidden`
+  - `css.properties.content-visibility.visible`
+- [css-content-3](https://www.w3.org/TR/css-content-3/) is referenced by BCD keys used to define feature `alt-text-generated-content`:
+  - `css.properties.content.alt_text`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-family-math`:
+  - `css.properties.font-family.math`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-size-adjust`:
+  - [`svg.global_attributes.font-size-adjust`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/font-size-adjust)
+- [css-fonts-5](https://www.w3.org/TR/css-fonts-5/) is referenced by BCD keys used to define feature `font-size-adjust`:
+  - [`css.at-rules.font-face.size-adjust`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/size-adjust)
+  - [`css.properties.font-size-adjust`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-size-adjust)
+  - `css.properties.font-size-adjust.from-font`
+  - `css.properties.font-size-adjust.none`
+  - `css.properties.font-size-adjust.two-values`
+- [css-forms-1](https://www.w3.org/TR/css-forms-1/) is referenced by BCD keys used to define feature `field-sizing`:
+  - [`css.properties.field-sizing`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/field-sizing)
+  - `css.properties.field-sizing.content`
+  - `css.properties.field-sizing.fixed`
+- [css-highlight-api-1](https://www.w3.org/TR/css-highlight-api-1/) is referenced by BCD keys used to define feature `highlight`:
+  - [`api.CSS.highlights_static`](https://developer.mozilla.org/docs/Web/API/CSS/highlights_static)
+  - [`api.Highlight`](https://developer.mozilla.org/docs/Web/API/Highlight)
+  - `api.Highlight.@@iterator`
+  - [`api.Highlight.Highlight`](https://developer.mozilla.org/docs/Web/API/Highlight/Highlight)
+  - [`api.Highlight.add`](https://developer.mozilla.org/docs/Web/API/Highlight/add)
+  - [`api.Highlight.clear`](https://developer.mozilla.org/docs/Web/API/Highlight/clear)
+  - [`api.Highlight.entries`](https://developer.mozilla.org/docs/Web/API/Highlight/entries)
+  - [`api.Highlight.forEach`](https://developer.mozilla.org/docs/Web/API/Highlight/forEach)
+  - [`api.Highlight.keys`](https://developer.mozilla.org/docs/Web/API/Highlight/keys)
+  - [`api.Highlight.priority`](https://developer.mozilla.org/docs/Web/API/Highlight/priority)
+  - [`api.Highlight.size`](https://developer.mozilla.org/docs/Web/API/Highlight/size)
+  - [`api.Highlight.type`](https://developer.mozilla.org/docs/Web/API/Highlight/type)
+  - [`api.Highlight.values`](https://developer.mozilla.org/docs/Web/API/Highlight/values)
+  - [`api.HighlightRegistry`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry)
+  - `api.HighlightRegistry.@@iterator`
+  - [`api.HighlightRegistry.clear`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/clear)
+  - [`api.HighlightRegistry.delete`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/delete)
+  - [`api.HighlightRegistry.entries`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/entries)
+  - [`api.HighlightRegistry.forEach`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/forEach)
+  - [`api.HighlightRegistry.get`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/get)
+  - [`api.HighlightRegistry.has`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/has)
+  - [`api.HighlightRegistry.keys`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/keys)
+  - [`api.HighlightRegistry.set`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/set)
+  - [`api.HighlightRegistry.size`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/size)
+  - [`api.HighlightRegistry.values`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/values)
+  - [`css.selectors.highlight`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
+- [css-images-4](https://www.w3.org/TR/css-images-4/) is referenced by BCD keys used to define feature `gradient-interpolation`:
+  - `css.types.gradient.radial-gradient.hue_interpolation_method`
+  - `css.types.gradient.radial-gradient.interpolation_color_space`
+  - `css.types.gradient.repeating-conic-gradient.hue_interpolation_method`
+  - `css.types.gradient.repeating-conic-gradient.interpolation_color_space`
+  - `css.types.gradient.repeating-linear-gradient.hue_interpolation_method`
+  - `css.types.gradient.repeating-linear-gradient.interpolation_color_space`
+  - `css.types.gradient.repeating-radial-gradient.hue_interpolation_method`
+  - `css.types.gradient.repeating-radial-gradient.interpolation_color_space`
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `baseline-shift`:
+  - [`css.properties.baseline-shift`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-shift)
+  - `css.properties.baseline-shift.sub`
+  - `css.properties.baseline-shift.super`
+- [css-logical-1](https://www.w3.org/TR/css-logical-1/) is referenced by BCD keys used to define feature `page-setup`:
+  - [`css.at-rules.page`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@page)
+- [css-nesting-1](https://www.w3.org/TR/css-nesting-1/) is referenced by BCD keys used to define feature `scope`:
+  - `css.selectors.nesting.at-scope`
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `scrollbar-gutter`:
+  - [`css.properties.scrollbar-gutter`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-gutter)
+  - `css.properties.scrollbar-gutter.auto`
+  - `css.properties.scrollbar-gutter.stable`
+- [css-page-3](https://www.w3.org/TR/css-page-3/) is referenced by BCD keys used to define feature `page-setup`:
+  - [`css.at-rules.page`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@page)
+  - `css.at-rules.page.bottom-center`
+  - `css.at-rules.page.bottom-left`
+  - `css.at-rules.page.bottom-left-corner`
+  - `css.at-rules.page.bottom-right`
+  - `css.at-rules.page.bottom-right-corner`
+  - `css.at-rules.page.left-bottom`
+  - `css.at-rules.page.left-middle`
+  - `css.at-rules.page.left-top`
+  - `css.at-rules.page.right-bottom`
+  - `css.at-rules.page.right-middle`
+  - `css.at-rules.page.right-top`
+  - [`css.at-rules.page.size`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@page/size)
+  - `css.at-rules.page.size.jis-b4`
+  - `css.at-rules.page.size.jis-b5`
+  - `css.at-rules.page.top-center`
+  - `css.at-rules.page.top-left`
+  - `css.at-rules.page.top-left-corner`
+  - `css.at-rules.page.top-right`
+  - `css.at-rules.page.top-right-corner`
+  - [`css.properties.page`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/page)
+- [css-properties-values-api-1](https://www.w3.org/TR/css-properties-values-api-1/) is referenced by BCD keys used to define feature `registered-custom-properties`:
+  - [`api.CSS.registerProperty_static`](https://developer.mozilla.org/docs/Web/API/CSS/registerProperty_static)
+  - [`api.CSSPropertyRule`](https://developer.mozilla.org/docs/Web/API/CSSPropertyRule)
+  - [`api.CSSPropertyRule.inherits`](https://developer.mozilla.org/docs/Web/API/CSSPropertyRule/inherits)
+  - [`api.CSSPropertyRule.initialValue`](https://developer.mozilla.org/docs/Web/API/CSSPropertyRule/initialValue)
+  - [`api.CSSPropertyRule.name`](https://developer.mozilla.org/docs/Web/API/CSSPropertyRule/name)
+  - [`api.CSSPropertyRule.syntax`](https://developer.mozilla.org/docs/Web/API/CSSPropertyRule/syntax)
+  - [`css.at-rules.property`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@property)
+  - [`css.at-rules.property.inherits`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@property/inherits)
+  - [`css.at-rules.property.initial-value`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@property/initial-value)
+  - [`css.at-rules.property.syntax`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@property/syntax)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `details-content`:
+  - [`css.selectors.details-content`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::details-content)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `highlight`:
+  - [`css.selectors.highlight`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `target-text`:
+  - [`css.selectors.target-text`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::target-text)
+- [css-ruby-1](https://www.w3.org/TR/css-ruby-1/) is referenced by BCD keys used to define feature `ruby-align`:
+  - [`css.properties.ruby-align`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-align)
+  - `css.properties.ruby-align.center`
+  - `css.properties.ruby-align.space-around`
+  - `css.properties.ruby-align.space-between`
+  - `css.properties.ruby-align.start`
+- [css-ruby-1](https://www.w3.org/TR/css-ruby-1/) is referenced by BCD keys used to define feature `ruby-position`:
+  - [`css.properties.ruby-position`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-position)
+  - `css.properties.ruby-position.inter-character`
+  - `css.properties.ruby-position.over`
+  - `css.properties.ruby-position.under`
+- [css-scroll-anchoring-1](https://www.w3.org/TR/css-scroll-anchoring-1/) is referenced by BCD keys used to define feature `overflow-anchor`:
+  - [`css.properties.overflow-anchor`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-anchor)
+  - `css.properties.overflow-anchor.auto`
+  - `css.properties.overflow-anchor.none`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `text-wrap`:
+  - [`css.properties.text-wrap`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap)
+  - [`css.properties.text-wrap-mode`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap-mode)
+  - `css.properties.text-wrap-mode.nowrap`
+  - `css.properties.text-wrap-mode.wrap`
+  - [`css.properties.text-wrap-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap-style)
+  - `css.properties.text-wrap-style.auto`
+  - `css.properties.text-wrap-style.stable`
+  - `css.properties.text-wrap.nowrap`
+  - `css.properties.text-wrap.stable`
+  - `css.properties.text-wrap.wrap`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `text-wrap-balance`:
+  - `css.properties.text-wrap-style.balance`
+  - `css.properties.text-wrap.balance`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-decoration-skip-ink-all`:
+  - `css.properties.text-decoration-skip-ink.all`
+- [css-text-decor-4](https://www.w3.org/TR/css-text-decor-4/) is referenced by BCD keys used to define feature `text-decoration-spelling-grammar`:
+  - `css.properties.text-decoration-line.grammar-error`
+  - `css.properties.text-decoration-line.spelling-error`
+- [css-transitions-2](https://www.w3.org/TR/css-transitions-2/) is referenced by BCD keys used to define feature `starting-style`:
+  - [`api.CSSStartingStyleRule`](https://developer.mozilla.org/docs/Web/API/CSSStartingStyleRule)
+  - [`css.at-rules.starting-style`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@starting-style)
+- [css-transitions-2](https://www.w3.org/TR/css-transitions-2/) is referenced by BCD keys used to define feature `transition-behavior`:
+  - [`css.properties.transition-behavior`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-behavior)
+  - `css.properties.transition.transition-behavior`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `abs-sign`:
+  - [`css.types.abs`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/abs)
+  - [`css.types.sign`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sign)
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `rcap`:
+  - `css.types.length.rcap`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `rch`:
+  - `css.types.length.rch`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `rex`:
+  - `css.types.length.rex`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `ric`:
+  - `css.types.length.ric`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `round-mod-rem`:
+  - [`css.types.mod`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/mod)
+  - `css.types.mod.mixed_type_parameters`
+  - [`css.types.rem`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/rem)
+  - `css.types.rem.mixed_type_parameters`
+  - [`css.types.round`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/round)
+  - `css.types.round.mixed_type_parameters`
+- [css-values-5](https://www.w3.org/TR/css-values-5/) is referenced by BCD keys used to define feature `progress-function`:
+  - [`css.types.progress`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/progress)
+- [css-values-5](https://www.w3.org/TR/css-values-5/) is referenced by BCD keys used to define feature `sibling-count`:
+  - [`css.types.sibling-count`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sibling-count)
+  - [`css.types.sibling-index`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/sibling-index)
+- [css-view-transitions-2](https://www.w3.org/TR/css-view-transitions-2/) is referenced by BCD keys used to define feature `active-view-transition`:
+  - [`api.ViewTransition.types`](https://developer.mozilla.org/docs/Web/API/ViewTransition/types)
+  - [`api.ViewTransitionTypeSet`](https://developer.mozilla.org/docs/Web/API/ViewTransitionTypeSet)
+  - `api.ViewTransitionTypeSet.@@iterator`
+  - `api.ViewTransitionTypeSet.add`
+  - `api.ViewTransitionTypeSet.clear`
+  - `api.ViewTransitionTypeSet.delete`
+  - `api.ViewTransitionTypeSet.entries`
+  - `api.ViewTransitionTypeSet.forEach`
+  - `api.ViewTransitionTypeSet.has`
+  - `api.ViewTransitionTypeSet.keys`
+  - `api.ViewTransitionTypeSet.size`
+  - `api.ViewTransitionTypeSet.values`
+  - [`css.selectors.active-view-transition`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition)
+  - [`css.selectors.active-view-transition-type`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
+- [css-view-transitions-2](https://www.w3.org/TR/css-view-transitions-2/) is referenced by BCD keys used to define feature `view-transition-class`:
+  - [`css.properties.view-transition-class`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-class)
+  - `css.properties.view-transition-class.none`
+- [css-view-transitions-2](https://www.w3.org/TR/css-view-transitions-2/) is referenced by BCD keys used to define feature `view-transitions`:
+  - [`api.Document.startViewTransition`](https://developer.mozilla.org/docs/Web/API/Document/startViewTransition)
+  - `api.Document.startViewTransition.options_parameter`
+  - `api.Document.startViewTransition.options_parameter.types_parameter`
+  - `api.Document.startViewTransition.options_parameter.update_parameter`
+  - `api.Document.startViewTransition.updateCallback_parameter`
+  - `css.properties.view-transition-name.match-element`
+- [css-viewport-1](https://www.w3.org/TR/css-viewport-1/) is referenced by BCD keys used to define feature `zoom`:
+  - [`css.properties.zoom`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/zoom)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `document-caretpositionfrompoint`:
+  - [`api.CaretPosition`](https://developer.mozilla.org/docs/Web/API/CaretPosition)
+  - [`api.CaretPosition.getClientRect`](https://developer.mozilla.org/docs/Web/API/CaretPosition/getClientRect)
+  - [`api.CaretPosition.offset`](https://developer.mozilla.org/docs/Web/API/CaretPosition/offset)
+  - [`api.CaretPosition.offsetNode`](https://developer.mozilla.org/docs/Web/API/CaretPosition/offsetNode)
+  - [`api.Document.caretPositionFromPoint`](https://developer.mozilla.org/docs/Web/API/Document/caretPositionFromPoint)
+  - `api.Document.caretPositionFromPoint.options_parameter`
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `scrollend`:
+  - [`api.Document.scrollend_event`](https://developer.mozilla.org/docs/Web/API/Document/scrollend_event)
+  - [`api.Element.scrollend_event`](https://developer.mozilla.org/docs/Web/API/Element/scrollend_event)
+- [event-timing](https://www.w3.org/TR/event-timing/) is referenced by BCD keys used to define feature `event-timing`:
+  - [`api.EventCounts`](https://developer.mozilla.org/docs/Web/API/EventCounts)
+  - `api.EventCounts.@@iterator`
+  - `api.EventCounts.entries`
+  - `api.EventCounts.forEach`
+  - `api.EventCounts.get`
+  - `api.EventCounts.has`
+  - `api.EventCounts.keys`
+  - `api.EventCounts.size`
+  - `api.EventCounts.values`
+  - [`api.Performance.eventCounts`](https://developer.mozilla.org/docs/Web/API/Performance/eventCounts)
+  - [`api.PerformanceEventTiming`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming)
+  - [`api.PerformanceEventTiming.cancelable`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming/cancelable)
+  - [`api.PerformanceEventTiming.interactionId`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming/interactionId)
+  - [`api.PerformanceEventTiming.processingEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming/processingEnd)
+  - [`api.PerformanceEventTiming.processingStart`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming/processingStart)
+  - [`api.PerformanceEventTiming.target`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming/target)
+  - [`api.PerformanceEventTiming.toJSON`](https://developer.mozilla.org/docs/Web/API/PerformanceEventTiming/toJSON)
+- [largest-contentful-paint](https://www.w3.org/TR/largest-contentful-paint/) is referenced by BCD keys used to define feature `largest-contentful-paint`:
+  - [`api.LargestContentfulPaint`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint)
+  - [`api.LargestContentfulPaint.element`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/element)
+  - [`api.LargestContentfulPaint.id`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/id)
+  - [`api.LargestContentfulPaint.loadTime`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/loadTime)
+  - [`api.LargestContentfulPaint.renderTime`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/renderTime)
+  - [`api.LargestContentfulPaint.size`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/size)
+  - [`api.LargestContentfulPaint.toJSON`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/toJSON)
+  - [`api.LargestContentfulPaint.url`](https://developer.mozilla.org/docs/Web/API/LargestContentfulPaint/url)
+- [reporting-1](https://www.w3.org/TR/reporting-1/) is referenced by BCD keys used to define feature `reporting`:
+  - [`api.ReportingObserver`](https://developer.mozilla.org/docs/Web/API/ReportingObserver)
+  - [`api.ReportingObserver.ReportingObserver`](https://developer.mozilla.org/docs/Web/API/ReportingObserver/ReportingObserver)
+  - `api.ReportingObserver.ReportingObserver.options_parameter`
+  - `api.ReportingObserver.ReportingObserver.options_parameter.types_property`
+  - [`api.ReportingObserver.disconnect`](https://developer.mozilla.org/docs/Web/API/ReportingObserver/disconnect)
+  - [`api.ReportingObserver.observe`](https://developer.mozilla.org/docs/Web/API/ReportingObserver/observe)
+  - [`api.ReportingObserver.takeRecords`](https://developer.mozilla.org/docs/Web/API/ReportingObserver/takeRecords)
+  - `api.ReportingObserver.worker_support`
+  - [`http.headers.Reporting-Endpoints`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Reporting-Endpoints)
+- [screen-wake-lock](https://www.w3.org/TR/screen-wake-lock/) is referenced by BCD keys used to define feature `screen-wake-lock`:
+  - [`api.Navigator.wakeLock`](https://developer.mozilla.org/docs/Web/API/Navigator/wakeLock)
+  - `api.Permissions.permission_screen-wake-lock`
+  - [`api.WakeLock`](https://developer.mozilla.org/docs/Web/API/WakeLock)
+  - [`api.WakeLock.request`](https://developer.mozilla.org/docs/Web/API/WakeLock/request)
+  - [`api.WakeLockSentinel`](https://developer.mozilla.org/docs/Web/API/WakeLockSentinel)
+  - [`api.WakeLockSentinel.release`](https://developer.mozilla.org/docs/Web/API/WakeLockSentinel/release)
+  - [`api.WakeLockSentinel.release_event`](https://developer.mozilla.org/docs/Web/API/WakeLockSentinel/release_event)
+  - [`api.WakeLockSentinel.released`](https://developer.mozilla.org/docs/Web/API/WakeLockSentinel/released)
+  - [`api.WakeLockSentinel.type`](https://developer.mozilla.org/docs/Web/API/WakeLockSentinel/type)
+  - `html.elements.iframe.allow.screen-wake-lock`
+  - [`http.headers.Permissions-Policy.screen-wake-lock`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/screen-wake-lock)
+- [selection-api](https://www.w3.org/TR/selection-api/) is referenced by BCD keys used to define feature `composed-ranges`:
+  - [`api.Selection.getComposedRanges`](https://developer.mozilla.org/docs/Web/API/Selection/getComposedRanges)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `open-pseudo`:
+  - [`css.selectors.open`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:open)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `popover`:
+  - [`css.selectors.popover-open`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:popover-open)
+- [trusted-types](https://www.w3.org/TR/trusted-types/) is referenced by BCD keys used to define feature `trusted-types`:
+  - `api.Element.innerHTML.enforces_trusted_types`
+  - `api.HTMLScriptElement.innerText.enforces_trusted_types`
+  - `api.HTMLScriptElement.src.enforces_trusted_types`
+  - `api.HTMLScriptElement.text.enforces_trusted_types`
+  - `api.HTMLScriptElement.textContent.enforces_trusted_types`
+  - `api.ShadowRoot.innerHTML.enforces_trusted_types`
+  - [`api.TrustedHTML`](https://developer.mozilla.org/docs/Web/API/TrustedHTML)
+  - [`api.TrustedHTML.toJSON`](https://developer.mozilla.org/docs/Web/API/TrustedHTML/toJSON)
+  - [`api.TrustedHTML.toString`](https://developer.mozilla.org/docs/Web/API/TrustedHTML/toString)
+  - [`api.TrustedScript`](https://developer.mozilla.org/docs/Web/API/TrustedScript)
+  - [`api.TrustedScript.toJSON`](https://developer.mozilla.org/docs/Web/API/TrustedScript/toJSON)
+  - [`api.TrustedScript.toString`](https://developer.mozilla.org/docs/Web/API/TrustedScript/toString)
+  - [`api.TrustedScriptURL`](https://developer.mozilla.org/docs/Web/API/TrustedScriptURL)
+  - [`api.TrustedScriptURL.toJSON`](https://developer.mozilla.org/docs/Web/API/TrustedScriptURL/toJSON)
+  - [`api.TrustedScriptURL.toString`](https://developer.mozilla.org/docs/Web/API/TrustedScriptURL/toString)
+  - [`api.TrustedTypePolicy`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy)
+  - [`api.TrustedTypePolicy.createHTML`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createHTML)
+  - [`api.TrustedTypePolicy.createScript`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScript)
+  - [`api.TrustedTypePolicy.createScriptURL`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/createScriptURL)
+  - [`api.TrustedTypePolicy.name`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicy/name)
+  - [`api.TrustedTypePolicyFactory`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory)
+  - [`api.TrustedTypePolicyFactory.createPolicy`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/createPolicy)
+  - [`api.TrustedTypePolicyFactory.defaultPolicy`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/defaultPolicy)
+  - [`api.TrustedTypePolicyFactory.emptyHTML`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/emptyHTML)
+  - [`api.TrustedTypePolicyFactory.emptyScript`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/emptyScript)
+  - [`api.TrustedTypePolicyFactory.getAttributeType`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/getAttributeType)
+  - [`api.TrustedTypePolicyFactory.getPropertyType`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/getPropertyType)
+  - [`api.TrustedTypePolicyFactory.isHTML`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isHTML)
+  - [`api.TrustedTypePolicyFactory.isScript`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScript)
+  - [`api.TrustedTypePolicyFactory.isScriptURL`](https://developer.mozilla.org/docs/Web/API/TrustedTypePolicyFactory/isScriptURL)
+  - `api.setInterval.code_param_enforces_trusted_types`
+  - `api.setTimeout.code_param_enforces_trusted_types`
+  - [`api.trustedTypes`](https://developer.mozilla.org/docs/Web/API/Window/trustedTypes)
+  - [`http.headers.Content-Security-Policy.require-trusted-types-for`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/require-trusted-types-for)
+  - [`http.headers.Content-Security-Policy.trusted-types`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/trusted-types)
+- [wai-aria-1.3](https://www.w3.org/TR/wai-aria-1.3/) is referenced by BCD keys used to define feature `arianotify`:
+  - [`api.Document.ariaNotify`](https://developer.mozilla.org/docs/Web/API/Document/ariaNotify)
+  - [`api.Element.ariaNotify`](https://developer.mozilla.org/docs/Web/API/Element/ariaNotify)
+- [webrtc-encoded-transform](https://www.w3.org/TR/webrtc-encoded-transform/) is referenced by BCD keys used to define feature `webrtc-encoded-transform`:
+  - [`api.DedicatedWorkerGlobalScope.rtctransform_event`](https://developer.mozilla.org/docs/Web/API/DedicatedWorkerGlobalScope/rtctransform_event)
+  - [`api.RTCEncodedAudioFrame`](https://developer.mozilla.org/docs/Web/API/RTCEncodedAudioFrame)
+  - [`api.RTCEncodedAudioFrame.RTCEncodedAudioFrame`](https://developer.mozilla.org/docs/Web/API/RTCEncodedAudioFrame/RTCEncodedAudioFrame)
+  - [`api.RTCEncodedAudioFrame.data`](https://developer.mozilla.org/docs/Web/API/RTCEncodedAudioFrame/data)
+  - [`api.RTCEncodedAudioFrame.getMetadata`](https://developer.mozilla.org/docs/Web/API/RTCEncodedAudioFrame/getMetadata)
+  - [`api.RTCEncodedVideoFrame`](https://developer.mozilla.org/docs/Web/API/RTCEncodedVideoFrame)
+  - [`api.RTCEncodedVideoFrame.RTCEncodedVideoFrame`](https://developer.mozilla.org/docs/Web/API/RTCEncodedVideoFrame/RTCEncodedVideoFrame)
+  - [`api.RTCEncodedVideoFrame.data`](https://developer.mozilla.org/docs/Web/API/RTCEncodedVideoFrame/data)
+  - [`api.RTCEncodedVideoFrame.getMetadata`](https://developer.mozilla.org/docs/Web/API/RTCEncodedVideoFrame/getMetadata)
+  - [`api.RTCEncodedVideoFrame.type`](https://developer.mozilla.org/docs/Web/API/RTCEncodedVideoFrame/type)
+  - [`api.RTCRtpReceiver.transform`](https://developer.mozilla.org/docs/Web/API/RTCRtpReceiver/transform)
+  - [`api.RTCRtpScriptTransform`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransform)
+  - [`api.RTCRtpScriptTransform.RTCRtpScriptTransform`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransform/RTCRtpScriptTransform)
+  - [`api.RTCRtpScriptTransformer`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer)
+  - [`api.RTCRtpScriptTransformer.generateKeyFrame`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/generateKeyFrame)
+  - [`api.RTCRtpScriptTransformer.options`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/options)
+  - [`api.RTCRtpScriptTransformer.readable`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/readable)
+  - [`api.RTCRtpScriptTransformer.sendKeyFrameRequest`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/sendKeyFrameRequest)
+  - [`api.RTCRtpScriptTransformer.writable`](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/writable)
+  - [`api.RTCRtpSender.transform`](https://developer.mozilla.org/docs/Web/API/RTCRtpSender/transform)
+  - [`api.RTCTransformEvent`](https://developer.mozilla.org/docs/Web/API/RTCTransformEvent)
+  - [`api.RTCTransformEvent.transformer`](https://developer.mozilla.org/docs/Web/API/RTCTransformEvent/transformer)
+</details>
+  
+<details>
+    <summary>Specs linked to supported-though-not-yet-Baseline features (84)</summary>
+
+- [appmanifest](https://www.w3.org/TR/appmanifest/) is referenced by BCD keys used to define feature `app-shortcuts`:
+  - [`manifests.webapp.shortcuts`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/shortcuts)
+- [appmanifest](https://www.w3.org/TR/appmanifest/) is referenced by BCD keys used to define feature `manifest`:
+  - [`manifests.webapp.background_color`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/background_color)
+  - [`manifests.webapp.display`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/display)
+  - [`manifests.webapp.icons`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/icons)
+  - [`manifests.webapp.id`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/id)
+  - [`manifests.webapp.name`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/name)
+  - [`manifests.webapp.orientation`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/orientation)
+  - [`manifests.webapp.scope`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/scope)
+  - [`manifests.webapp.short_name`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/short_name)
+  - [`manifests.webapp.start_url`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/start_url)
+  - [`manifests.webapp.theme_color`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/theme_color)
+- [badging](https://www.w3.org/TR/badging/) is referenced by BCD keys used to define feature `badging`:
+  - [`api.Navigator.clearAppBadge`](https://developer.mozilla.org/docs/Web/API/Navigator/clearAppBadge)
+  - [`api.Navigator.setAppBadge`](https://developer.mozilla.org/docs/Web/API/Navigator/setAppBadge)
+- [clear-site-data](https://www.w3.org/TR/clear-site-data/) is referenced by BCD keys used to define feature `clear-site-data`:
+  - [`http.headers.Clear-Site-Data`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data)
+  - [`http.headers.Clear-Site-Data.cache`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data#cache)
+  - [`http.headers.Clear-Site-Data.clientHints`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data#clienthints)
+  - [`http.headers.Clear-Site-Data.cookies`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data#cookies)
+  - [`http.headers.Clear-Site-Data.executionContexts`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data#executioncontexts)
+  - `http.headers.Clear-Site-Data.secure_context_required`
+  - `http.headers.Clear-Site-Data.storage`
+  - [`http.headers.Clear-Site-Data.wildcard`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Clear-Site-Data#sect)
+- [css-anchor-position-1](https://www.w3.org/TR/css-anchor-position-1/) is referenced by BCD keys used to define feature `anchor-positioning-animations`:
+  - `css.types.anchor-size.is_animatable`
+  - `css.types.anchor.is_animatable`
+- [css-anchor-position-1](https://www.w3.org/TR/css-anchor-position-1/) is referenced by BCD keys used to define feature `anchor-positioning-position-visibility-plurals`:
+  - `css.properties.position-visibility.anchors-valid`
+  - `css.properties.position-visibility.anchors-visible`
+- [css-anchor-position-1](https://www.w3.org/TR/css-anchor-position-1/) is referenced by BCD keys used to define feature `anchor-positioning-transforms`:
+  - `css.properties.anchor-name.position_after_layout`
+- [css-animations-2](https://www.w3.org/TR/css-animations-2/) is referenced by BCD keys used to define feature `scroll-driven-animations`:
+  - [`css.properties.animation-timeline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline)
+- [css-backgrounds-4](https://www.w3.org/TR/css-backgrounds-4/) is referenced by BCD keys used to define feature `background-clip-border-area`:
+  - `css.properties.background-clip.border-area`
+- [css-backgrounds-4](https://www.w3.org/TR/css-backgrounds-4/) is referenced by BCD keys used to define feature `background-clip-text`:
+  - `css.properties.background-clip.text`
+  - `css.properties.background.text`
+- [css-color-5](https://www.w3.org/TR/css-color-5/) is referenced by BCD keys used to define feature `color-mix-variadic`:
+  - `css.types.color.color-mix.variadic_color_arguments`
+- [css-conditional-5](https://www.w3.org/TR/css-conditional-5/) is referenced by BCD keys used to define feature `supports-at-rule`:
+  - `css.at-rules.supports.at-rule`
+- [css-contain-2](https://www.w3.org/TR/css-contain-2/) is referenced by BCD keys used to define feature `display-animation`:
+  - `css.properties.content-visibility.is_animatable`
+  - `css.properties.transition-behavior.transitionable_content-visibility`
+- [css-display-4](https://www.w3.org/TR/css-display-4/) is referenced by BCD keys used to define feature `display-animation`:
+  - `css.properties.display.is_animatable`
+  - `css.properties.transition-behavior.transitionable_display`
+- [css-font-loading-3](https://www.w3.org/TR/css-font-loading-3/) is referenced by BCD keys used to define feature `font-metric-overrides`:
+  - [`api.FontFace.ascentOverride`](https://developer.mozilla.org/docs/Web/API/FontFace/ascentOverride)
+  - [`api.FontFace.descentOverride`](https://developer.mozilla.org/docs/Web/API/FontFace/descentOverride)
+  - [`api.FontFace.lineGapOverride`](https://developer.mozilla.org/docs/Web/API/FontFace/lineGapOverride)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `colrv1`:
+  - `css.at-rules.font-face.OpenType_COLRv1`
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-language-override`:
+  - [`css.properties.font-language-override`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-language-override)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-metric-overrides`:
+  - [`css.at-rules.font-face.ascent-override`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/ascent-override)
+  - [`css.at-rules.font-face.descent-override`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/descent-override)
+  - [`css.at-rules.font-face.line-gap-override`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@font-face/line-gap-override)
+- [css-fonts-4](https://www.w3.org/TR/css-fonts-4/) is referenced by BCD keys used to define feature `font-variant-emoji`:
+  - [`css.properties.font-variant-emoji`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-emoji)
+  - `css.properties.font-variant-emoji.emoji`
+  - `css.properties.font-variant-emoji.normal`
+  - `css.properties.font-variant-emoji.text`
+  - `css.properties.font-variant-emoji.unicode`
+- [css-forms-1](https://www.w3.org/TR/css-forms-1/) is referenced by BCD keys used to define feature `customizable-select`:
+  - [`css.selectors.checkmark`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::checkmark)
+  - [`css.selectors.picker`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
+  - [`css.selectors.picker-icon`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker-icon)
+- [css-highlight-api-1](https://www.w3.org/TR/css-highlight-api-1/) is referenced by BCD keys used to define feature `highlightsfrompoint`:
+  - [`api.HighlightRegistry.highlightsFromPoint`](https://developer.mozilla.org/docs/Web/API/HighlightRegistry/highlightsFromPoint)
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `alignment-baseline`:
+  - [`css.properties.alignment-baseline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline)
+  - `css.properties.alignment-baseline.alphabetic`
+  - `css.properties.alignment-baseline.baseline`
+  - `css.properties.alignment-baseline.central`
+  - `css.properties.alignment-baseline.ideographic`
+  - `css.properties.alignment-baseline.mathematical`
+  - `css.properties.alignment-baseline.middle`
+  - `css.properties.alignment-baseline.text-after-edge`
+  - `css.properties.alignment-baseline.text-before-edge`
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `baseline-source`:
+  - [`css.properties.baseline-source`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source)
+  - `css.properties.baseline-source.auto`
+  - `css.properties.baseline-source.first`
+  - `css.properties.baseline-source.last`
+- [css-inline-3](https://www.w3.org/TR/css-inline-3/) is referenced by BCD keys used to define feature `text-box`:
+  - [`css.properties.text-box`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box)
+  - [`css.properties.text-box-edge`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-edge)
+  - `css.properties.text-box-edge.auto`
+  - [`css.properties.text-box-trim`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-trim)
+  - `css.properties.text-box-trim.none`
+  - `css.properties.text-box-trim.trim-both`
+  - `css.properties.text-box-trim.trim-end`
+  - `css.properties.text-box-trim.trim-start`
+  - `css.properties.text-box.normal`
+  - [`css.types.text-edge`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/text-edge)
+  - `css.types.text-edge.alphabetic`
+  - `css.types.text-edge.cap`
+  - `css.types.text-edge.ex`
+  - `css.types.text-edge.text`
+- [css-overflow-3](https://www.w3.org/TR/css-overflow-3/) is referenced by BCD keys used to define feature `overflow-overlay`:
+  - `css.types.overflow.overlay`
+- [css-overscroll-1](https://www.w3.org/TR/css-overscroll-1/) is referenced by BCD keys used to define feature `overscroll-behavior`:
+  - [`css.properties.overscroll-behavior`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior)
+  - [`css.properties.overscroll-behavior-block`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-block)
+  - `css.properties.overscroll-behavior-block.auto`
+  - `css.properties.overscroll-behavior-block.contain`
+  - `css.properties.overscroll-behavior-block.none`
+  - [`css.properties.overscroll-behavior-inline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-inline)
+  - `css.properties.overscroll-behavior-inline.auto`
+  - `css.properties.overscroll-behavior-inline.contain`
+  - `css.properties.overscroll-behavior-inline.none`
+  - [`css.properties.overscroll-behavior-x`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-x)
+  - `css.properties.overscroll-behavior-x.auto`
+  - `css.properties.overscroll-behavior-x.contain`
+  - `css.properties.overscroll-behavior-x.none`
+  - [`css.properties.overscroll-behavior-y`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-y)
+  - `css.properties.overscroll-behavior-y.auto`
+  - `css.properties.overscroll-behavior-y.contain`
+  - `css.properties.overscroll-behavior-y.none`
+  - `css.properties.overscroll-behavior.auto`
+  - `css.properties.overscroll-behavior.contain`
+  - `css.properties.overscroll-behavior.none`
+- [css-page-3](https://www.w3.org/TR/css-page-3/) is referenced by BCD keys used to define feature `page-orientation`:
+  - [`css.at-rules.page.page-orientation`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@page/page-orientation)
+- [css-page-3](https://www.w3.org/TR/css-page-3/) is referenced by BCD keys used to define feature `page-selectors`:
+  - [`css.selectors.first`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:first)
+  - [`css.selectors.left`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:left)
+  - [`css.selectors.right`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:right)
+- [css-position-4](https://www.w3.org/TR/css-position-4/) is referenced by BCD keys used to define feature `fullscreen`:
+  - `css.selectors.backdrop.fullscreen`
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `marker`:
+  - [`css.selectors.marker`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::marker)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `selection`:
+  - [`css.selectors.selection`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::selection)
+- [css-pseudo-4](https://www.w3.org/TR/css-pseudo-4/) is referenced by BCD keys used to define feature `spelling-grammar-error`:
+  - [`css.selectors.grammar-error`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::grammar-error)
+  - [`css.selectors.spelling-error`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::spelling-error)
+- [css-sizing-3](https://www.w3.org/TR/css-sizing-3/) is referenced by BCD keys used to define feature `stretch`:
+  - `css.properties.height.stretch`
+  - `css.properties.max-height.stretch`
+  - `css.properties.max-width.stretch`
+  - `css.properties.min-height.stretch`
+  - `css.properties.min-width.stretch`
+  - `css.properties.width.stretch`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `hyphenate-limit-chars`:
+  - [`css.properties.hyphenate-limit-chars`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-limit-chars)
+  - `css.properties.hyphenate-limit-chars.auto`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `text-autospace`:
+  - [`css.properties.text-autospace`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace)
+  - `css.properties.text-autospace.auto`
+  - `css.properties.text-autospace.ideograph-alpha`
+  - `css.properties.text-autospace.ideograph-numeric`
+  - `css.properties.text-autospace.insert`
+  - `css.properties.text-autospace.no-autospace`
+  - `css.properties.text-autospace.normal`
+- [css-text-4](https://www.w3.org/TR/css-text-4/) is referenced by BCD keys used to define feature `text-wrap-pretty`:
+  - `css.properties.text-wrap-style.pretty`
+  - `css.properties.text-wrap.pretty`
+- [css-typed-om-1](https://www.w3.org/TR/css-typed-om-1/) is referenced by BCD keys used to define feature `css-typed-om`:
+  - [`api.CSSImageValue`](https://developer.mozilla.org/docs/Web/API/CSSImageValue)
+  - [`api.CSSKeywordValue`](https://developer.mozilla.org/docs/Web/API/CSSKeywordValue)
+  - [`api.CSSKeywordValue.CSSKeywordValue`](https://developer.mozilla.org/docs/Web/API/CSSKeywordValue/CSSKeywordValue)
+  - [`api.CSSKeywordValue.value`](https://developer.mozilla.org/docs/Web/API/CSSKeywordValue/value)
+  - [`api.CSSMathClamp`](https://developer.mozilla.org/docs/Web/API/CSSMathClamp)
+  - [`api.CSSMathClamp.CSSMathClamp`](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/CSSMathClamp)
+  - [`api.CSSMathClamp.lower`](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/lower)
+  - [`api.CSSMathClamp.upper`](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/upper)
+  - [`api.CSSMathClamp.value`](https://developer.mozilla.org/docs/Web/API/CSSMathClamp/value)
+  - [`api.CSSMathInvert`](https://developer.mozilla.org/docs/Web/API/CSSMathInvert)
+  - [`api.CSSMathInvert.CSSMathInvert`](https://developer.mozilla.org/docs/Web/API/CSSMathInvert/CSSMathInvert)
+  - [`api.CSSMathInvert.value`](https://developer.mozilla.org/docs/Web/API/CSSMathInvert/value)
+  - [`api.CSSMathMax`](https://developer.mozilla.org/docs/Web/API/CSSMathMax)
+  - [`api.CSSMathMax.CSSMathMax`](https://developer.mozilla.org/docs/Web/API/CSSMathMax/CSSMathMax)
+  - [`api.CSSMathMax.values`](https://developer.mozilla.org/docs/Web/API/CSSMathMax/values)
+  - [`api.CSSMathMin`](https://developer.mozilla.org/docs/Web/API/CSSMathMin)
+  - [`api.CSSMathMin.CSSMathMin`](https://developer.mozilla.org/docs/Web/API/CSSMathMin/CSSMathMin)
+  - [`api.CSSMathMin.values`](https://developer.mozilla.org/docs/Web/API/CSSMathMin/values)
+  - [`api.CSSMathNegate`](https://developer.mozilla.org/docs/Web/API/CSSMathNegate)
+  - [`api.CSSMathNegate.CSSMathNegate`](https://developer.mozilla.org/docs/Web/API/CSSMathNegate/CSSMathNegate)
+  - [`api.CSSMathNegate.value`](https://developer.mozilla.org/docs/Web/API/CSSMathNegate/value)
+  - [`api.CSSMathProduct`](https://developer.mozilla.org/docs/Web/API/CSSMathProduct)
+  - [`api.CSSMathProduct.CSSMathProduct`](https://developer.mozilla.org/docs/Web/API/CSSMathProduct/CSSMathProduct)
+  - [`api.CSSMathProduct.values`](https://developer.mozilla.org/docs/Web/API/CSSMathProduct/values)
+  - [`api.CSSMathSum`](https://developer.mozilla.org/docs/Web/API/CSSMathSum)
+  - [`api.CSSMathSum.CSSMathSum`](https://developer.mozilla.org/docs/Web/API/CSSMathSum/CSSMathSum)
+  - [`api.CSSMathSum.values`](https://developer.mozilla.org/docs/Web/API/CSSMathSum/values)
+  - [`api.CSSMathValue`](https://developer.mozilla.org/docs/Web/API/CSSMathValue)
+  - [`api.CSSMathValue.operator`](https://developer.mozilla.org/docs/Web/API/CSSMathValue/operator)
+  - [`api.CSSMatrixComponent`](https://developer.mozilla.org/docs/Web/API/CSSMatrixComponent)
+  - [`api.CSSMatrixComponent.CSSMatrixComponent`](https://developer.mozilla.org/docs/Web/API/CSSMatrixComponent/CSSMatrixComponent)
+  - [`api.CSSMatrixComponent.matrix`](https://developer.mozilla.org/docs/Web/API/CSSMatrixComponent/matrix)
+  - [`api.CSSNumericArray`](https://developer.mozilla.org/docs/Web/API/CSSNumericArray)
+  - `api.CSSNumericArray.@@iterator`
+  - [`api.CSSNumericArray.entries`](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/entries)
+  - [`api.CSSNumericArray.forEach`](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/forEach)
+  - [`api.CSSNumericArray.keys`](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/keys)
+  - [`api.CSSNumericArray.length`](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/length)
+  - [`api.CSSNumericArray.values`](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/values)
+  - [`api.CSSNumericValue`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue)
+  - [`api.CSSNumericValue.add`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/add)
+  - [`api.CSSNumericValue.div`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/div)
+  - [`api.CSSNumericValue.equals`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/equals)
+  - [`api.CSSNumericValue.max`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/max)
+  - [`api.CSSNumericValue.min`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/min)
+  - [`api.CSSNumericValue.mul`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/mul)
+  - [`api.CSSNumericValue.parse_static`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/parse_static)
+  - [`api.CSSNumericValue.sub`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/sub)
+  - [`api.CSSNumericValue.to`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/to)
+  - [`api.CSSNumericValue.toSum`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/toSum)
+  - [`api.CSSNumericValue.type`](https://developer.mozilla.org/docs/Web/API/CSSNumericValue/type)
+  - [`api.CSSPerspective`](https://developer.mozilla.org/docs/Web/API/CSSPerspective)
+  - [`api.CSSPerspective.CSSPerspective`](https://developer.mozilla.org/docs/Web/API/CSSPerspective/CSSPerspective)
+  - [`api.CSSPerspective.length`](https://developer.mozilla.org/docs/Web/API/CSSPerspective/length)
+  - [`api.CSSRotate`](https://developer.mozilla.org/docs/Web/API/CSSRotate)
+  - [`api.CSSRotate.CSSRotate`](https://developer.mozilla.org/docs/Web/API/CSSRotate/CSSRotate)
+  - [`api.CSSRotate.angle`](https://developer.mozilla.org/docs/Web/API/CSSRotate/angle)
+  - [`api.CSSRotate.x`](https://developer.mozilla.org/docs/Web/API/CSSRotate/x)
+  - [`api.CSSRotate.y`](https://developer.mozilla.org/docs/Web/API/CSSRotate/y)
+  - [`api.CSSRotate.z`](https://developer.mozilla.org/docs/Web/API/CSSRotate/z)
+  - [`api.CSSScale`](https://developer.mozilla.org/docs/Web/API/CSSScale)
+  - [`api.CSSScale.CSSScale`](https://developer.mozilla.org/docs/Web/API/CSSScale/CSSScale)
+  - [`api.CSSScale.x`](https://developer.mozilla.org/docs/Web/API/CSSScale/x)
+  - [`api.CSSScale.y`](https://developer.mozilla.org/docs/Web/API/CSSScale/y)
+  - [`api.CSSScale.z`](https://developer.mozilla.org/docs/Web/API/CSSScale/z)
+  - [`api.CSSSkew`](https://developer.mozilla.org/docs/Web/API/CSSSkew)
+  - [`api.CSSSkew.CSSSkew`](https://developer.mozilla.org/docs/Web/API/CSSSkew/CSSSkew)
+  - [`api.CSSSkew.ax`](https://developer.mozilla.org/docs/Web/API/CSSSkew/ax)
+  - [`api.CSSSkew.ay`](https://developer.mozilla.org/docs/Web/API/CSSSkew/ay)
+  - [`api.CSSSkewX`](https://developer.mozilla.org/docs/Web/API/CSSSkewX)
+  - [`api.CSSSkewX.CSSSkewX`](https://developer.mozilla.org/docs/Web/API/CSSSkewX/CSSSkewX)
+  - [`api.CSSSkewX.ax`](https://developer.mozilla.org/docs/Web/API/CSSSkewX/ax)
+  - [`api.CSSSkewY`](https://developer.mozilla.org/docs/Web/API/CSSSkewY)
+  - [`api.CSSSkewY.CSSSkewY`](https://developer.mozilla.org/docs/Web/API/CSSSkewY/CSSSkewY)
+  - [`api.CSSSkewY.ay`](https://developer.mozilla.org/docs/Web/API/CSSSkewY/ay)
+  - [`api.CSSStyleRule.styleMap`](https://developer.mozilla.org/docs/Web/API/CSSStyleRule/styleMap)
+  - [`api.CSSStyleValue`](https://developer.mozilla.org/docs/Web/API/CSSStyleValue)
+  - [`api.CSSStyleValue.parseAll_static`](https://developer.mozilla.org/docs/Web/API/CSSStyleValue/parseAll_static)
+  - [`api.CSSStyleValue.parse_static`](https://developer.mozilla.org/docs/Web/API/CSSStyleValue/parse_static)
+  - [`api.CSSStyleValue.toString`](https://developer.mozilla.org/docs/Web/API/CSSStyleValue/toString)
+  - [`api.CSSTransformComponent`](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent)
+  - [`api.CSSTransformComponent.is2D`](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent/is2D)
+  - [`api.CSSTransformComponent.toMatrix`](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent/toMatrix)
+  - [`api.CSSTransformComponent.toString`](https://developer.mozilla.org/docs/Web/API/CSSTransformComponent/toString)
+  - [`api.CSSTransformValue`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue)
+  - `api.CSSTransformValue.@@iterator`
+  - [`api.CSSTransformValue.CSSTransformValue`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/CSSTransformValue)
+  - [`api.CSSTransformValue.entries`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/entries)
+  - [`api.CSSTransformValue.forEach`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/forEach)
+  - [`api.CSSTransformValue.is2D`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/is2D)
+  - [`api.CSSTransformValue.keys`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/keys)
+  - [`api.CSSTransformValue.length`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/length)
+  - [`api.CSSTransformValue.toMatrix`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/toMatrix)
+  - [`api.CSSTransformValue.values`](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/values)
+  - [`api.CSSTranslate`](https://developer.mozilla.org/docs/Web/API/CSSTranslate)
+  - [`api.CSSTranslate.CSSTranslate`](https://developer.mozilla.org/docs/Web/API/CSSTranslate/CSSTranslate)
+  - [`api.CSSTranslate.x`](https://developer.mozilla.org/docs/Web/API/CSSTranslate/x)
+  - [`api.CSSTranslate.y`](https://developer.mozilla.org/docs/Web/API/CSSTranslate/y)
+  - [`api.CSSTranslate.z`](https://developer.mozilla.org/docs/Web/API/CSSTranslate/z)
+  - [`api.CSSUnitValue`](https://developer.mozilla.org/docs/Web/API/CSSUnitValue)
+  - [`api.CSSUnitValue.CSSUnitValue`](https://developer.mozilla.org/docs/Web/API/CSSUnitValue/CSSUnitValue)
+  - [`api.CSSUnitValue.unit`](https://developer.mozilla.org/docs/Web/API/CSSUnitValue/unit)
+  - [`api.CSSUnitValue.value`](https://developer.mozilla.org/docs/Web/API/CSSUnitValue/value)
+  - [`api.CSSUnparsedValue`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue)
+  - `api.CSSUnparsedValue.@@iterator`
+  - [`api.CSSUnparsedValue.CSSUnparsedValue`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/CSSUnparsedValue)
+  - [`api.CSSUnparsedValue.entries`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/entries)
+  - [`api.CSSUnparsedValue.forEach`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/forEach)
+  - [`api.CSSUnparsedValue.keys`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/keys)
+  - [`api.CSSUnparsedValue.length`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/length)
+  - [`api.CSSUnparsedValue.values`](https://developer.mozilla.org/docs/Web/API/CSSUnparsedValue/values)
+  - [`api.CSSVariableReferenceValue`](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue)
+  - [`api.CSSVariableReferenceValue.CSSVariableReferenceValue`](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue/CSSVariableReferenceValue)
+  - [`api.CSSVariableReferenceValue.fallback`](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue/fallback)
+  - [`api.CSSVariableReferenceValue.variable`](https://developer.mozilla.org/docs/Web/API/CSSVariableReferenceValue/variable)
+  - [`api.Element.computedStyleMap`](https://developer.mozilla.org/docs/Web/API/Element/computedStyleMap)
+  - [`api.HTMLElement.attributeStyleMap`](https://developer.mozilla.org/docs/Web/API/HTMLElement/attributeStyleMap)
+  - [`api.StylePropertyMap`](https://developer.mozilla.org/docs/Web/API/StylePropertyMap)
+  - [`api.StylePropertyMap.append`](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/append)
+  - [`api.StylePropertyMap.clear`](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/clear)
+  - [`api.StylePropertyMap.delete`](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/delete)
+  - [`api.StylePropertyMap.set`](https://developer.mozilla.org/docs/Web/API/StylePropertyMap/set)
+  - [`api.StylePropertyMapReadOnly`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly)
+  - `api.StylePropertyMapReadOnly.@@iterator`
+  - [`api.StylePropertyMapReadOnly.entries`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/entries)
+  - [`api.StylePropertyMapReadOnly.forEach`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/forEach)
+  - [`api.StylePropertyMapReadOnly.get`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/get)
+  - [`api.StylePropertyMapReadOnly.getAll`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/getAll)
+  - [`api.StylePropertyMapReadOnly.has`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/has)
+  - [`api.StylePropertyMapReadOnly.keys`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/keys)
+  - [`api.StylePropertyMapReadOnly.size`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/size)
+  - [`api.StylePropertyMapReadOnly.values`](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/values)
+- [css-typed-om-1](https://www.w3.org/TR/css-typed-om-1/) is referenced by BCD keys used to define feature `numeric-factory-functions`:
+  - [`api.CSS.Hz_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.Q_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cap_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.ch_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cm_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cqb_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cqh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cqi_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cqmax_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cqmin_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.cqw_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.deg_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dpcm_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dpi_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dppx_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dvb_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dvh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dvi_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dvmax_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dvmin_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.dvw_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.em_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.ex_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.fr_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.grad_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.ic_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.in_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.kHz_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lvb_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lvh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lvi_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lvmax_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lvmin_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.lvw_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.mm_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.ms_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.number_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.pc_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.percent_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.pt_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.px_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.rad_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.rcap_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.rch_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.rem_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.rex_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.ric_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.rlh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.s_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.svb_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.svh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.svi_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.svmax_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.svmin_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.svw_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.turn_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.vb_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.vh_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.vi_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.vmax_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.vmin_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+  - [`api.CSS.vw_static`](https://developer.mozilla.org/docs/Web/API/CSS/factory_functions_static)
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `accent-color`:
+  - [`css.properties.accent-color`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/accent-color)
+  - `css.properties.accent-color.auto`
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `cursor`:
+  - [`css.properties.cursor`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cursor)
+  - `css.properties.cursor.alias`
+  - `css.properties.cursor.all-scroll`
+  - `css.properties.cursor.auto`
+  - `css.properties.cursor.cell`
+  - `css.properties.cursor.col-resize`
+  - `css.properties.cursor.context-menu`
+  - `css.properties.cursor.copy`
+  - `css.properties.cursor.crosshair`
+  - `css.properties.cursor.default`
+  - `css.properties.cursor.e-resize`
+  - `css.properties.cursor.ew-resize`
+  - `css.properties.cursor.grab`
+  - `css.properties.cursor.grabbing`
+  - `css.properties.cursor.help`
+  - `css.properties.cursor.move`
+  - `css.properties.cursor.n-resize`
+  - `css.properties.cursor.ne-resize`
+  - `css.properties.cursor.nesw-resize`
+  - `css.properties.cursor.no-drop`
+  - `css.properties.cursor.none`
+  - `css.properties.cursor.not-allowed`
+  - `css.properties.cursor.ns-resize`
+  - `css.properties.cursor.nw-resize`
+  - `css.properties.cursor.nwse-resize`
+  - `css.properties.cursor.pointer`
+  - `css.properties.cursor.progress`
+  - `css.properties.cursor.row-resize`
+  - `css.properties.cursor.s-resize`
+  - `css.properties.cursor.se-resize`
+  - `css.properties.cursor.sw-resize`
+  - `css.properties.cursor.text`
+  - `css.properties.cursor.url`
+  - `css.properties.cursor.vertical-text`
+  - `css.properties.cursor.w-resize`
+  - `css.properties.cursor.wait`
+  - `css.properties.cursor.zoom-in`
+  - `css.properties.cursor.zoom-out`
+  - [`svg.global_attributes.cursor`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/cursor)
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `customizable-select`:
+  - `css.properties.appearance.base-select`
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `resize`:
+  - [`css.properties.resize`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/resize)
+  - `css.properties.resize.block`
+  - `css.properties.resize.block_level_support`
+  - `css.properties.resize.inline`
+- [css-ui-4](https://www.w3.org/TR/css-ui-4/) is referenced by BCD keys used to define feature `user-select`:
+  - [`css.properties.user-select`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/user-select)
+  - `css.properties.user-select.all`
+  - `css.properties.user-select.auto`
+  - `css.properties.user-select.none`
+  - `css.properties.user-select.text`
+- [css-values-4](https://www.w3.org/TR/css-values-4/) is referenced by BCD keys used to define feature `attr`:
+  - [`css.types.attr.type_function.angle`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/angle)
+  - [`css.types.attr.type_function.custom-ident`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/custom-ident)
+  - [`css.types.attr.type_function.ident`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/ident)
+  - [`css.types.attr.type_function.integer`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/integer)
+  - [`css.types.attr.type_function.length`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length)
+  - [`css.types.attr.type_function.length-percentage`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/length-percentage)
+  - [`css.types.attr.type_function.number`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/number)
+  - [`css.types.attr.type_function.percentage`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/percentage)
+  - [`css.types.attr.type_function.resolution`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/resolution)
+  - [`css.types.attr.type_function.string`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/string)
+  - [`css.types.attr.type_function.time`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/time)
+- [css-values-5](https://www.w3.org/TR/css-values-5/) is referenced by BCD keys used to define feature `attr`:
+  - `css.types.attr.fallback`
+  - [`css.types.attr.type_function`](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/attr#type)
+- [css-values-5](https://www.w3.org/TR/css-values-5/) is referenced by BCD keys used to define feature `url-cross-origin`:
+  - `css.types.url.cross-origin`
+- [css-values-5](https://www.w3.org/TR/css-values-5/) is referenced by BCD keys used to define feature `url-referrer-policy`:
+  - `css.types.url.referrer-policy`
+- [css-view-transitions-2](https://www.w3.org/TR/css-view-transitions-2/) is referenced by BCD keys used to define feature `cross-document-view-transitions`:
+  - [`api.CSSViewTransitionRule`](https://developer.mozilla.org/docs/Web/API/CSSViewTransitionRule)
+  - [`api.CSSViewTransitionRule.navigation`](https://developer.mozilla.org/docs/Web/API/CSSViewTransitionRule/navigation)
+  - [`api.CSSViewTransitionRule.types`](https://developer.mozilla.org/docs/Web/API/CSSViewTransitionRule/types)
+  - [`css.at-rules.view-transition`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@view-transition)
+- [cssom-view-1](https://www.w3.org/TR/cssom-view-1/) is referenced by BCD keys used to define feature `devicepixelratio`:
+  - [`api.Window.devicePixelRatio`](https://developer.mozilla.org/docs/Web/API/Window/devicePixelRatio)
+- [digital-credentials](https://www.w3.org/TR/digital-credentials/) is referenced by BCD keys used to define feature `digital-credentials`:
+  - `api.DigitalCredential`
+  - `api.DigitalCredential.data`
+  - `api.DigitalCredential.protocol`
+  - `api.DigitalCredential.toJSON`
+  - `api.DigitalCredential.userAgentAllowsProtocol_static`
+- [fetch-metadata](https://www.w3.org/TR/fetch-metadata/) is referenced by BCD keys used to define feature `fetch-metadata`:
+  - [`http.headers.Sec-Fetch-Dest`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Dest)
+  - [`http.headers.Sec-Fetch-Mode`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Mode)
+  - [`http.headers.Sec-Fetch-Site`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Site)
+  - [`http.headers.Sec-Fetch-User`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Sec-Fetch-User)
+- [gamepad](https://www.w3.org/TR/gamepad/) is referenced by BCD keys used to define feature `gamepad-haptics`:
+  - [`api.Gamepad.hapticActuators`](https://developer.mozilla.org/docs/Web/API/Gamepad/hapticActuators)
+  - [`api.Gamepad.vibrationActuator`](https://developer.mozilla.org/docs/Web/API/Gamepad/vibrationActuator)
+  - [`api.GamepadHapticActuator`](https://developer.mozilla.org/docs/Web/API/GamepadHapticActuator)
+  - [`api.GamepadHapticActuator.effects`](https://developer.mozilla.org/docs/Web/API/GamepadHapticActuator/effects)
+  - `api.GamepadHapticActuator.effects.type_trigger-rumble`
+  - [`api.GamepadHapticActuator.playEffect`](https://developer.mozilla.org/docs/Web/API/GamepadHapticActuator/playEffect)
+  - `api.GamepadHapticActuator.playEffect.params_leftTrigger_parameter`
+  - `api.GamepadHapticActuator.playEffect.params_rightTrigger_parameter`
+  - `api.GamepadHapticActuator.playEffect.type_trigger-rumble`
+  - [`api.GamepadHapticActuator.pulse`](https://developer.mozilla.org/docs/Web/API/GamepadHapticActuator/pulse)
+  - [`api.GamepadHapticActuator.reset`](https://developer.mozilla.org/docs/Web/API/GamepadHapticActuator/reset)
+- [gamepad](https://www.w3.org/TR/gamepad/) is referenced by BCD keys used to define feature `gamepad-touch`:
+  - [`api.GamepadButton.touched`](https://developer.mozilla.org/docs/Web/API/GamepadButton/touched)
+- [IndexedDB-3](https://www.w3.org/TR/IndexedDB-3/) is referenced by BCD keys used to define feature `getallrecords`:
+  - [`api.IDBIndex.getAllRecords`](https://developer.mozilla.org/docs/Web/API/IDBIndex/getAllRecords)
+  - [`api.IDBObjectStore.getAllRecords`](https://developer.mozilla.org/docs/Web/API/IDBObjectStore/getAllRecords)
+- [manifest-app-info](https://www.w3.org/TR/manifest-app-info/) is referenced by BCD keys used to define feature `manifest`:
+  - [`manifests.webapp.description`](https://developer.mozilla.org/docs/Web/Progressive_web_apps/Manifest/Reference/description)
+- [media-source-2](https://www.w3.org/TR/media-source-2/) is referenced by BCD keys used to define feature `media-source`:
+  - [`api.AudioTrack.sourceBuffer`](https://developer.mozilla.org/docs/Web/API/AudioTrack/sourceBuffer)
+  - [`api.BufferedChangeEvent`](https://developer.mozilla.org/docs/Web/API/BufferedChangeEvent)
+  - [`api.BufferedChangeEvent.BufferedChangeEvent`](https://developer.mozilla.org/docs/Web/API/BufferedChangeEvent/BufferedChangeEvent)
+  - [`api.BufferedChangeEvent.addedRanges`](https://developer.mozilla.org/docs/Web/API/BufferedChangeEvent/addedRanges)
+  - [`api.BufferedChangeEvent.removedRanges`](https://developer.mozilla.org/docs/Web/API/BufferedChangeEvent/removedRanges)
+  - [`api.HTMLMediaElement.srcObject`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/srcObject)
+  - [`api.MediaSource`](https://developer.mozilla.org/docs/Web/API/MediaSource)
+  - [`api.MediaSource.MediaSource`](https://developer.mozilla.org/docs/Web/API/MediaSource/MediaSource)
+  - [`api.MediaSource.activeSourceBuffers`](https://developer.mozilla.org/docs/Web/API/MediaSource/activeSourceBuffers)
+  - [`api.MediaSource.addSourceBuffer`](https://developer.mozilla.org/docs/Web/API/MediaSource/addSourceBuffer)
+  - [`api.MediaSource.canConstructInDedicatedWorker_static`](https://developer.mozilla.org/docs/Web/API/MediaSource/canConstructInDedicatedWorker_static)
+  - [`api.MediaSource.clearLiveSeekableRange`](https://developer.mozilla.org/docs/Web/API/MediaSource/clearLiveSeekableRange)
+  - [`api.MediaSource.duration`](https://developer.mozilla.org/docs/Web/API/MediaSource/duration)
+  - [`api.MediaSource.endOfStream`](https://developer.mozilla.org/docs/Web/API/MediaSource/endOfStream)
+  - [`api.MediaSource.handle`](https://developer.mozilla.org/docs/Web/API/MediaSource/handle)
+  - [`api.MediaSource.isTypeSupported_static`](https://developer.mozilla.org/docs/Web/API/MediaSource/isTypeSupported_static)
+  - [`api.MediaSource.readyState`](https://developer.mozilla.org/docs/Web/API/MediaSource/readyState)
+  - [`api.MediaSource.removeSourceBuffer`](https://developer.mozilla.org/docs/Web/API/MediaSource/removeSourceBuffer)
+  - [`api.MediaSource.setLiveSeekableRange`](https://developer.mozilla.org/docs/Web/API/MediaSource/setLiveSeekableRange)
+  - [`api.MediaSource.sourceBuffers`](https://developer.mozilla.org/docs/Web/API/MediaSource/sourceBuffers)
+  - [`api.MediaSource.sourceclose_event`](https://developer.mozilla.org/docs/Web/API/MediaSource/sourceclose_event)
+  - [`api.MediaSource.sourceended_event`](https://developer.mozilla.org/docs/Web/API/MediaSource/sourceended_event)
+  - [`api.MediaSource.sourceopen_event`](https://developer.mozilla.org/docs/Web/API/MediaSource/sourceopen_event)
+  - `api.MediaSource.worker_support`
+  - [`api.MediaSourceHandle`](https://developer.mozilla.org/docs/Web/API/MediaSourceHandle)
+  - [`api.SourceBuffer`](https://developer.mozilla.org/docs/Web/API/SourceBuffer)
+  - [`api.SourceBuffer.abort`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/abort)
+  - `api.SourceBuffer.abort.worker_support`
+  - [`api.SourceBuffer.abort_event`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/abort_event)
+  - `api.SourceBuffer.abort_event.worker_support`
+  - [`api.SourceBuffer.appendBuffer`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/appendBuffer)
+  - `api.SourceBuffer.appendBuffer.worker_support`
+  - [`api.SourceBuffer.appendWindowEnd`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/appendWindowEnd)
+  - `api.SourceBuffer.appendWindowEnd.worker_support`
+  - [`api.SourceBuffer.appendWindowStart`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/appendWindowStart)
+  - `api.SourceBuffer.appendWindowStart.worker_support`
+  - [`api.SourceBuffer.audioTracks`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/audioTracks)
+  - `api.SourceBuffer.audioTracks.worker_support`
+  - [`api.SourceBuffer.buffered`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/buffered)
+  - `api.SourceBuffer.buffered.worker_support`
+  - [`api.SourceBuffer.changeType`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/changeType)
+  - `api.SourceBuffer.changeType.worker_support`
+  - [`api.SourceBuffer.error_event`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/error_event)
+  - `api.SourceBuffer.error_event.worker_support`
+  - [`api.SourceBuffer.mode`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/mode)
+  - `api.SourceBuffer.mode.worker_support`
+  - [`api.SourceBuffer.remove`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/remove)
+  - `api.SourceBuffer.remove.worker_support`
+  - [`api.SourceBuffer.textTracks`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/textTracks)
+  - [`api.SourceBuffer.timestampOffset`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/timestampOffset)
+  - `api.SourceBuffer.timestampOffset.worker_support`
+  - [`api.SourceBuffer.update_event`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/update_event)
+  - `api.SourceBuffer.update_event.worker_support`
+  - [`api.SourceBuffer.updateend_event`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/updateend_event)
+  - `api.SourceBuffer.updateend_event.worker_support`
+  - [`api.SourceBuffer.updatestart_event`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/updatestart_event)
+  - `api.SourceBuffer.updatestart_event.worker_support`
+  - [`api.SourceBuffer.updating`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/updating)
+  - `api.SourceBuffer.updating.worker_support`
+  - [`api.SourceBuffer.videoTracks`](https://developer.mozilla.org/docs/Web/API/SourceBuffer/videoTracks)
+  - `api.SourceBuffer.videoTracks.worker_support`
+  - [`api.SourceBufferList`](https://developer.mozilla.org/docs/Web/API/SourceBufferList)
+  - `api.SourceBufferList.addsourcebuffer_event`
+  - `api.SourceBufferList.addsourcebuffer_event.worker_support`
+  - [`api.SourceBufferList.length`](https://developer.mozilla.org/docs/Web/API/SourceBufferList/length)
+  - `api.SourceBufferList.length.worker_support`
+  - `api.SourceBufferList.removesourcebuffer_event`
+  - `api.SourceBufferList.removesourcebuffer_event.worker_support`
+  - [`api.TextTrack.sourceBuffer`](https://developer.mozilla.org/docs/Web/API/TextTrack/sourceBuffer)
+  - [`api.VideoTrack.sourceBuffer`](https://developer.mozilla.org/docs/Web/API/VideoTrack/sourceBuffer)
+- [mediacapture-fromelement](https://www.w3.org/TR/mediacapture-fromelement/) is referenced by BCD keys used to define feature `capture-stream-audio-video`:
+  - [`api.HTMLMediaElement.captureStream`](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/captureStream)
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `display-mode`:
+  - [`css.at-rules.media.display-mode`](https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@media/display-mode)
+  - `css.at-rules.media.display-mode.browser`
+  - `css.at-rules.media.display-mode.fullscreen`
+  - `css.at-rules.media.display-mode.minimal-ui`
+  - `css.at-rules.media.display-mode.standalone`
+- [mediaqueries-5](https://www.w3.org/TR/mediaqueries-5/) is referenced by BCD keys used to define feature `picture-in-picture`:
+  - `css.at-rules.media.display-mode.picture-in-picture`
+- [mediasession](https://www.w3.org/TR/mediasession/) is referenced by BCD keys used to define feature `media-session`:
+  - [`api.ChapterInformation`](https://developer.mozilla.org/docs/Web/API/ChapterInformation)
+  - [`api.ChapterInformation.artwork`](https://developer.mozilla.org/docs/Web/API/ChapterInformation/artwork)
+  - [`api.ChapterInformation.startTime`](https://developer.mozilla.org/docs/Web/API/ChapterInformation/startTime)
+  - [`api.ChapterInformation.title`](https://developer.mozilla.org/docs/Web/API/ChapterInformation/title)
+  - [`api.MediaMetadata`](https://developer.mozilla.org/docs/Web/API/MediaMetadata)
+  - [`api.MediaMetadata.MediaMetadata`](https://developer.mozilla.org/docs/Web/API/MediaMetadata/MediaMetadata)
+  - [`api.MediaMetadata.album`](https://developer.mozilla.org/docs/Web/API/MediaMetadata/album)
+  - [`api.MediaMetadata.artist`](https://developer.mozilla.org/docs/Web/API/MediaMetadata/artist)
+  - [`api.MediaMetadata.artwork`](https://developer.mozilla.org/docs/Web/API/MediaMetadata/artwork)
+  - [`api.MediaMetadata.chapterInfo`](https://developer.mozilla.org/docs/Web/API/MediaMetadata/chapterInfo)
+  - [`api.MediaMetadata.title`](https://developer.mozilla.org/docs/Web/API/MediaMetadata/title)
+  - [`api.MediaSession`](https://developer.mozilla.org/docs/Web/API/MediaSession)
+  - [`api.MediaSession.metadata`](https://developer.mozilla.org/docs/Web/API/MediaSession/metadata)
+  - [`api.MediaSession.playbackState`](https://developer.mozilla.org/docs/Web/API/MediaSession/playbackState)
+  - [`api.MediaSession.setActionHandler`](https://developer.mozilla.org/docs/Web/API/MediaSession/setActionHandler)
+  - `api.MediaSession.setActionHandler.hangup_type`
+  - `api.MediaSession.setActionHandler.nextslide_type`
+  - `api.MediaSession.setActionHandler.nexttrack_type`
+  - `api.MediaSession.setActionHandler.pause_type`
+  - `api.MediaSession.setActionHandler.play_type`
+  - `api.MediaSession.setActionHandler.previousslide_type`
+  - `api.MediaSession.setActionHandler.previoustrack_type`
+  - `api.MediaSession.setActionHandler.seekbackward_type`
+  - `api.MediaSession.setActionHandler.seekforward_type`
+  - `api.MediaSession.setActionHandler.seekto_type`
+  - `api.MediaSession.setActionHandler.skipad_type`
+  - `api.MediaSession.setActionHandler.stop_type`
+  - `api.MediaSession.setActionHandler.togglecamera_type`
+  - `api.MediaSession.setActionHandler.togglemicrophone_type`
+  - [`api.MediaSession.setCameraActive`](https://developer.mozilla.org/docs/Web/API/MediaSession/setCameraActive)
+  - [`api.MediaSession.setMicrophoneActive`](https://developer.mozilla.org/docs/Web/API/MediaSession/setMicrophoneActive)
+  - [`api.MediaSession.setPositionState`](https://developer.mozilla.org/docs/Web/API/MediaSession/setPositionState)
+  - [`api.MediaSession.setScreenshareActive`](https://developer.mozilla.org/docs/Web/API/MediaSession/setScreenshareActive)
+  - [`api.Navigator.mediaSession`](https://developer.mozilla.org/docs/Web/API/Navigator/mediaSession)
+- [motion-1](https://www.w3.org/TR/motion-1/) is referenced by BCD keys used to define feature `path-shape`:
+  - [`css.types.basic-shape.path.offset-path`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-path)
+- [navigation-timing-2](https://www.w3.org/TR/navigation-timing-2/) is referenced by BCD keys used to define feature `performancetiming`:
+  - [`api.Performance.navigation`](https://developer.mozilla.org/docs/Web/API/Performance/navigation)
+  - [`api.Performance.timing`](https://developer.mozilla.org/docs/Web/API/Performance/timing)
+  - [`api.PerformanceNavigation`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigation)
+  - [`api.PerformanceNavigation.redirectCount`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigation/redirectCount)
+  - [`api.PerformanceNavigation.toJSON`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigation/toJSON)
+  - [`api.PerformanceNavigation.type`](https://developer.mozilla.org/docs/Web/API/PerformanceNavigation/type)
+  - [`api.PerformanceTiming`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming)
+  - [`api.PerformanceTiming.connectEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/connectEnd)
+  - [`api.PerformanceTiming.connectStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/connectStart)
+  - [`api.PerformanceTiming.domComplete`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domComplete)
+  - [`api.PerformanceTiming.domContentLoadedEventEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domContentLoadedEventEnd)
+  - [`api.PerformanceTiming.domContentLoadedEventStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domContentLoadedEventStart)
+  - [`api.PerformanceTiming.domInteractive`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domInteractive)
+  - [`api.PerformanceTiming.domLoading`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domLoading)
+  - [`api.PerformanceTiming.domainLookupEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domainLookupEnd)
+  - [`api.PerformanceTiming.domainLookupStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/domainLookupStart)
+  - [`api.PerformanceTiming.fetchStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/fetchStart)
+  - [`api.PerformanceTiming.loadEventEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/loadEventEnd)
+  - [`api.PerformanceTiming.loadEventStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/loadEventStart)
+  - [`api.PerformanceTiming.navigationStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/navigationStart)
+  - [`api.PerformanceTiming.redirectEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/redirectEnd)
+  - [`api.PerformanceTiming.redirectStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/redirectStart)
+  - [`api.PerformanceTiming.requestStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/requestStart)
+  - [`api.PerformanceTiming.responseEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/responseEnd)
+  - [`api.PerformanceTiming.responseStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/responseStart)
+  - [`api.PerformanceTiming.secureConnectionStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/secureConnectionStart)
+  - [`api.PerformanceTiming.toJSON`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/toJSON)
+  - [`api.PerformanceTiming.unloadEventEnd`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/unloadEventEnd)
+  - [`api.PerformanceTiming.unloadEventStart`](https://developer.mozilla.org/docs/Web/API/PerformanceTiming/unloadEventStart)
+- [permissions](https://www.w3.org/TR/permissions/) is referenced by BCD keys used to define feature `notifications`:
+  - `api.Notification.secure_context_required`
+- [picture-in-picture](https://www.w3.org/TR/picture-in-picture/) is referenced by BCD keys used to define feature `picture-in-picture`:
+  - [`api.Document.exitPictureInPicture`](https://developer.mozilla.org/docs/Web/API/Document/exitPictureInPicture)
+  - [`api.Document.pictureInPictureElement`](https://developer.mozilla.org/docs/Web/API/Document/pictureInPictureElement)
+  - [`api.Document.pictureInPictureEnabled`](https://developer.mozilla.org/docs/Web/API/Document/pictureInPictureEnabled)
+  - [`api.HTMLVideoElement.disablePictureInPicture`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/disablePictureInPicture)
+  - [`api.HTMLVideoElement.enterpictureinpicture_event`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/enterpictureinpicture_event)
+  - [`api.HTMLVideoElement.leavepictureinpicture_event`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/leavepictureinpicture_event)
+  - [`api.HTMLVideoElement.requestPictureInPicture`](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/requestPictureInPicture)
+  - [`api.PictureInPictureEvent`](https://developer.mozilla.org/docs/Web/API/PictureInPictureEvent)
+  - [`api.PictureInPictureEvent.PictureInPictureEvent`](https://developer.mozilla.org/docs/Web/API/PictureInPictureEvent/PictureInPictureEvent)
+  - [`api.PictureInPictureEvent.pictureInPictureWindow`](https://developer.mozilla.org/docs/Web/API/PictureInPictureEvent/pictureInPictureWindow)
+  - [`api.PictureInPictureWindow`](https://developer.mozilla.org/docs/Web/API/PictureInPictureWindow)
+  - [`api.PictureInPictureWindow.height`](https://developer.mozilla.org/docs/Web/API/PictureInPictureWindow/height)
+  - [`api.PictureInPictureWindow.resize_event`](https://developer.mozilla.org/docs/Web/API/PictureInPictureWindow/resize_event)
+  - [`api.PictureInPictureWindow.width`](https://developer.mozilla.org/docs/Web/API/PictureInPictureWindow/width)
+  - [`api.ShadowRoot.pictureInPictureElement`](https://developer.mozilla.org/docs/Web/API/ShadowRoot/pictureInPictureElement)
+  - `html.elements.iframe.allow.picture-in-picture`
+  - `html.elements.video.disablepictureinpicture`
+  - [`http.headers.Permissions-Policy.picture-in-picture`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/picture-in-picture)
+- [pointerevents4](https://www.w3.org/TR/pointerevents4/) is referenced by BCD keys used to define feature `wheel-events`:
+  - [`api.Element.wheel_event`](https://developer.mozilla.org/docs/Web/API/Element/wheel_event)
+  - [`api.WheelEvent`](https://developer.mozilla.org/docs/Web/API/WheelEvent)
+  - [`api.WheelEvent.WheelEvent`](https://developer.mozilla.org/docs/Web/API/WheelEvent/WheelEvent)
+  - [`api.WheelEvent.deltaMode`](https://developer.mozilla.org/docs/Web/API/WheelEvent/deltaMode)
+  - [`api.WheelEvent.deltaX`](https://developer.mozilla.org/docs/Web/API/WheelEvent/deltaX)
+  - [`api.WheelEvent.deltaY`](https://developer.mozilla.org/docs/Web/API/WheelEvent/deltaY)
+  - [`api.WheelEvent.deltaZ`](https://developer.mozilla.org/docs/Web/API/WheelEvent/deltaZ)
+- [pointerlock-2](https://www.w3.org/TR/pointerlock-2/) is referenced by BCD keys used to define feature `pointer-lock`:
+  - [`api.Document.exitPointerLock`](https://developer.mozilla.org/docs/Web/API/Document/exitPointerLock)
+  - [`api.Document.pointerLockElement`](https://developer.mozilla.org/docs/Web/API/Document/pointerLockElement)
+  - [`api.Document.pointerlockchange_event`](https://developer.mozilla.org/docs/Web/API/Document/pointerlockchange_event)
+  - [`api.Document.pointerlockerror_event`](https://developer.mozilla.org/docs/Web/API/Document/pointerlockerror_event)
+  - [`api.Element.requestPointerLock`](https://developer.mozilla.org/docs/Web/API/Element/requestPointerLock)
+- [requestidlecallback](https://www.w3.org/TR/requestidlecallback/) is referenced by BCD keys used to define feature `requestidlecallback`:
+  - [`api.IdleDeadline`](https://developer.mozilla.org/docs/Web/API/IdleDeadline)
+  - [`api.IdleDeadline.didTimeout`](https://developer.mozilla.org/docs/Web/API/IdleDeadline/didTimeout)
+  - [`api.IdleDeadline.timeRemaining`](https://developer.mozilla.org/docs/Web/API/IdleDeadline/timeRemaining)
+  - [`api.Window.cancelIdleCallback`](https://developer.mozilla.org/docs/Web/API/Window/cancelIdleCallback)
+  - [`api.Window.requestIdleCallback`](https://developer.mozilla.org/docs/Web/API/Window/requestIdleCallback)
+- [screen-capture](https://www.w3.org/TR/screen-capture/) is referenced by BCD keys used to define feature `screen-capture`:
+  - [`api.CaptureController`](https://developer.mozilla.org/docs/Web/API/CaptureController)
+  - [`api.CaptureController.CaptureController`](https://developer.mozilla.org/docs/Web/API/CaptureController/CaptureController)
+  - [`api.CaptureController.setFocusBehavior`](https://developer.mozilla.org/docs/Web/API/CaptureController/setFocusBehavior)
+  - [`api.MediaDevices.getDisplayMedia`](https://developer.mozilla.org/docs/Web/API/MediaDevices/getDisplayMedia)
+  - [`api.MediaDevices.getDisplayMedia.audio_capture_support`](https://developer.mozilla.org/docs/Web/API/Screen_Capture_API/Using_Screen_Capture#capturing_shared_audio)
+  - `api.MediaDevices.getDisplayMedia.controller_option`
+  - `api.MediaDevices.getDisplayMedia.monitorTypeSurfaces_option`
+  - `api.MediaDevices.getDisplayMedia.selfBrowserSurface_option`
+  - `api.MediaDevices.getDisplayMedia.surfaceSwitching_option`
+  - `api.MediaDevices.getDisplayMedia.systemAudio_option`
+  - [`api.MediaStreamTrack.applyConstraints.displaySurface_constraint`](https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints/displaySurface)
+  - [`api.MediaStreamTrack.applyConstraints.logicalSurface_constraint`](https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints/logicalSurface)
+  - [`api.MediaStreamTrack.applyConstraints.suppressLocalAudioPlayback_constraint`](https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints/suppressLocalAudioPlayback)
+  - `html.elements.iframe.allow.display-capture`
+  - [`http.headers.Permissions-Policy.display-capture`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/display-capture)
+- [screen-orientation](https://www.w3.org/TR/screen-orientation/) is referenced by BCD keys used to define feature `screen-orientation-lock`:
+  - [`api.ScreenOrientation.lock`](https://developer.mozilla.org/docs/Web/API/ScreenOrientation/lock)
+  - [`api.ScreenOrientation.unlock`](https://developer.mozilla.org/docs/Web/API/ScreenOrientation/unlock)
+- [scroll-animations-1](https://www.w3.org/TR/scroll-animations-1/) is referenced by BCD keys used to define feature `scroll-driven-animations`:
+  - [`api.ScrollTimeline`](https://developer.mozilla.org/docs/Web/API/ScrollTimeline)
+  - [`api.ScrollTimeline.ScrollTimeline`](https://developer.mozilla.org/docs/Web/API/ScrollTimeline/ScrollTimeline)
+  - [`api.ScrollTimeline.axis`](https://developer.mozilla.org/docs/Web/API/ScrollTimeline/axis)
+  - [`api.ScrollTimeline.source`](https://developer.mozilla.org/docs/Web/API/ScrollTimeline/source)
+  - [`api.ViewTimeline`](https://developer.mozilla.org/docs/Web/API/ViewTimeline)
+  - [`api.ViewTimeline.ViewTimeline`](https://developer.mozilla.org/docs/Web/API/ViewTimeline/ViewTimeline)
+  - [`api.ViewTimeline.endOffset`](https://developer.mozilla.org/docs/Web/API/ViewTimeline/endOffset)
+  - [`api.ViewTimeline.startOffset`](https://developer.mozilla.org/docs/Web/API/ViewTimeline/startOffset)
+  - [`api.ViewTimeline.subject`](https://developer.mozilla.org/docs/Web/API/ViewTimeline/subject)
+  - [`css.properties.animation-range`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range)
+  - [`css.properties.animation-range-end`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-end)
+  - `css.properties.animation-range-end.normal`
+  - [`css.properties.animation-range-start`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-start)
+  - `css.properties.animation-range-start.normal`
+  - [`css.properties.animation-timeline.scroll`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline/scroll)
+  - [`css.properties.animation-timeline.view`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline/view)
+  - [`css.properties.scroll-timeline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline)
+  - [`css.properties.scroll-timeline-axis`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline-axis)
+  - `css.properties.scroll-timeline-axis.block`
+  - `css.properties.scroll-timeline-axis.inline`
+  - `css.properties.scroll-timeline-axis.x`
+  - `css.properties.scroll-timeline-axis.y`
+  - [`css.properties.scroll-timeline-name`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline-name)
+  - [`css.properties.timeline-scope`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-scope)
+  - `css.properties.timeline-scope.all`
+  - `css.properties.timeline-scope.none`
+  - [`css.properties.view-timeline`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline)
+  - [`css.properties.view-timeline-axis`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-axis)
+  - `css.properties.view-timeline-axis.block`
+  - `css.properties.view-timeline-axis.inline`
+  - `css.properties.view-timeline-axis.x`
+  - `css.properties.view-timeline-axis.y`
+  - [`css.properties.view-timeline-inset`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-inset)
+  - `css.properties.view-timeline-inset.auto`
+  - [`css.properties.view-timeline-name`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-name)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `autofill`:
+  - [`css.selectors.autofill`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:autofill)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `case-sensitive-attributes`:
+  - `css.selectors.attribute.case_sensitive_modifier`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `fullscreen`:
+  - [`css.selectors.fullscreen`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:fullscreen)
+  - `css.selectors.fullscreen.all_elements`
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `media-pseudos`:
+  - [`css.selectors.buffering`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:buffering)
+  - [`css.selectors.muted`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:muted)
+  - [`css.selectors.paused`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:paused)
+  - [`css.selectors.playing`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:playing)
+  - [`css.selectors.seeking`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:seeking)
+  - [`css.selectors.stalled`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:stalled)
+  - [`css.selectors.volume-locked`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:volume-locked)
+- [selectors-4](https://www.w3.org/TR/selectors-4/) is referenced by BCD keys used to define feature `picture-in-picture`:
+  - [`css.selectors.picture-in-picture`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:picture-in-picture)
+- [selectors-5](https://www.w3.org/TR/selectors-5/) is referenced by BCD keys used to define feature `time-relative-selectors`:
+  - [`css.selectors.future`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:future)
+  - [`css.selectors.past`](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:past)
+- [web-animations-2](https://www.w3.org/TR/web-animations-2/) is referenced by BCD keys used to define feature `web-animations-iterationcomposite`:
+  - `api.Element.animate.options_iterationComposite_parameter`
+  - [`api.KeyframeEffect.iterationComposite`](https://developer.mozilla.org/docs/Web/API/KeyframeEffect/iterationComposite)
+- [webaudio-1.1](https://www.w3.org/TR/webaudio-1.1/) is referenced by BCD keys used to define feature `audiolistener`:
+  - [`api.AudioListener`](https://developer.mozilla.org/docs/Web/API/AudioListener)
+  - [`api.AudioListener.forwardX`](https://developer.mozilla.org/docs/Web/API/AudioListener/forwardX)
+  - [`api.AudioListener.forwardY`](https://developer.mozilla.org/docs/Web/API/AudioListener/forwardY)
+  - [`api.AudioListener.forwardZ`](https://developer.mozilla.org/docs/Web/API/AudioListener/forwardZ)
+  - [`api.AudioListener.positionX`](https://developer.mozilla.org/docs/Web/API/AudioListener/positionX)
+  - [`api.AudioListener.positionY`](https://developer.mozilla.org/docs/Web/API/AudioListener/positionY)
+  - [`api.AudioListener.positionZ`](https://developer.mozilla.org/docs/Web/API/AudioListener/positionZ)
+  - [`api.AudioListener.upX`](https://developer.mozilla.org/docs/Web/API/AudioListener/upX)
+  - [`api.AudioListener.upY`](https://developer.mozilla.org/docs/Web/API/AudioListener/upY)
+  - [`api.AudioListener.upZ`](https://developer.mozilla.org/docs/Web/API/AudioListener/upZ)
+- [webaudio-1.1](https://www.w3.org/TR/webaudio-1.1/) is referenced by BCD keys used to define feature `audiolistener-setposition-setorientation`:
+  - [`api.AudioListener.setOrientation`](https://developer.mozilla.org/docs/Web/API/AudioListener/setOrientation)
+  - [`api.AudioListener.setPosition`](https://developer.mozilla.org/docs/Web/API/AudioListener/setPosition)
+- [webcodecs](https://www.w3.org/TR/webcodecs/) is referenced by BCD keys used to define feature `webcodecs`:
+  - [`api.AudioData`](https://developer.mozilla.org/docs/Web/API/AudioData)
+  - [`api.AudioData.AudioData`](https://developer.mozilla.org/docs/Web/API/AudioData/AudioData)
+  - [`api.AudioData.allocationSize`](https://developer.mozilla.org/docs/Web/API/AudioData/allocationSize)
+  - [`api.AudioData.clone`](https://developer.mozilla.org/docs/Web/API/AudioData/clone)
+  - [`api.AudioData.close`](https://developer.mozilla.org/docs/Web/API/AudioData/close)
+  - [`api.AudioData.copyTo`](https://developer.mozilla.org/docs/Web/API/AudioData/copyTo)
+  - [`api.AudioData.duration`](https://developer.mozilla.org/docs/Web/API/AudioData/duration)
+  - [`api.AudioData.format`](https://developer.mozilla.org/docs/Web/API/AudioData/format)
+  - [`api.AudioData.numberOfChannels`](https://developer.mozilla.org/docs/Web/API/AudioData/numberOfChannels)
+  - [`api.AudioData.numberOfFrames`](https://developer.mozilla.org/docs/Web/API/AudioData/numberOfFrames)
+  - [`api.AudioData.sampleRate`](https://developer.mozilla.org/docs/Web/API/AudioData/sampleRate)
+  - [`api.AudioData.timestamp`](https://developer.mozilla.org/docs/Web/API/AudioData/timestamp)
+  - [`api.AudioDecoder`](https://developer.mozilla.org/docs/Web/API/AudioDecoder)
+  - [`api.AudioDecoder.AudioDecoder`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/AudioDecoder)
+  - [`api.AudioDecoder.close`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/close)
+  - [`api.AudioDecoder.configure`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/configure)
+  - [`api.AudioDecoder.decode`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/decode)
+  - [`api.AudioDecoder.decodeQueueSize`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/decodeQueueSize)
+  - [`api.AudioDecoder.dequeue_event`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/dequeue_event)
+  - [`api.AudioDecoder.flush`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/flush)
+  - [`api.AudioDecoder.isConfigSupported_static`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/isConfigSupported_static)
+  - [`api.AudioDecoder.reset`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/reset)
+  - [`api.AudioDecoder.state`](https://developer.mozilla.org/docs/Web/API/AudioDecoder/state)
+  - [`api.AudioEncoder`](https://developer.mozilla.org/docs/Web/API/AudioEncoder)
+  - [`api.AudioEncoder.AudioEncoder`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/AudioEncoder)
+  - [`api.AudioEncoder.close`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/close)
+  - [`api.AudioEncoder.configure`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/configure)
+  - `api.AudioEncoder.configure.bitrateMode`
+  - `api.AudioEncoder.configure.opus`
+  - `api.AudioEncoder.configure.opus.opus_application`
+  - `api.AudioEncoder.configure.opus.opus_signal`
+  - [`api.AudioEncoder.dequeue_event`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/dequeue_event)
+  - [`api.AudioEncoder.encode`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/encode)
+  - [`api.AudioEncoder.encodeQueueSize`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/encodeQueueSize)
+  - [`api.AudioEncoder.flush`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/flush)
+  - [`api.AudioEncoder.isConfigSupported_static`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/isConfigSupported_static)
+  - [`api.AudioEncoder.reset`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/reset)
+  - [`api.AudioEncoder.state`](https://developer.mozilla.org/docs/Web/API/AudioEncoder/state)
+  - [`api.EncodedAudioChunk`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk)
+  - [`api.EncodedAudioChunk.EncodedAudioChunk`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk/EncodedAudioChunk)
+  - [`api.EncodedAudioChunk.byteLength`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk/byteLength)
+  - [`api.EncodedAudioChunk.copyTo`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk/copyTo)
+  - [`api.EncodedAudioChunk.duration`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk/duration)
+  - [`api.EncodedAudioChunk.timestamp`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk/timestamp)
+  - [`api.EncodedAudioChunk.type`](https://developer.mozilla.org/docs/Web/API/EncodedAudioChunk/type)
+  - [`api.EncodedVideoChunk`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk)
+  - [`api.EncodedVideoChunk.EncodedVideoChunk`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/EncodedVideoChunk)
+  - [`api.EncodedVideoChunk.byteLength`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/byteLength)
+  - [`api.EncodedVideoChunk.copyTo`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/copyTo)
+  - [`api.EncodedVideoChunk.duration`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/duration)
+  - [`api.EncodedVideoChunk.timestamp`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/timestamp)
+  - [`api.EncodedVideoChunk.type`](https://developer.mozilla.org/docs/Web/API/EncodedVideoChunk/type)
+  - [`api.ImageDecoder`](https://developer.mozilla.org/docs/Web/API/ImageDecoder)
+  - [`api.ImageDecoder.ImageDecoder`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/ImageDecoder)
+  - [`api.ImageDecoder.close`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/close)
+  - [`api.ImageDecoder.complete`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/complete)
+  - [`api.ImageDecoder.completed`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/completed)
+  - [`api.ImageDecoder.decode`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/decode)
+  - [`api.ImageDecoder.isTypeSupported_static`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/isTypeSupported_static)
+  - [`api.ImageDecoder.reset`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/reset)
+  - [`api.ImageDecoder.tracks`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/tracks)
+  - [`api.ImageDecoder.type`](https://developer.mozilla.org/docs/Web/API/ImageDecoder/type)
+  - [`api.ImageTrack`](https://developer.mozilla.org/docs/Web/API/ImageTrack)
+  - [`api.ImageTrack.animated`](https://developer.mozilla.org/docs/Web/API/ImageTrack/animated)
+  - [`api.ImageTrack.frameCount`](https://developer.mozilla.org/docs/Web/API/ImageTrack/frameCount)
+  - [`api.ImageTrack.repetitionCount`](https://developer.mozilla.org/docs/Web/API/ImageTrack/repetitionCount)
+  - [`api.ImageTrack.selected`](https://developer.mozilla.org/docs/Web/API/ImageTrack/selected)
+  - [`api.ImageTrackList`](https://developer.mozilla.org/docs/Web/API/ImageTrackList)
+  - [`api.ImageTrackList.length`](https://developer.mozilla.org/docs/Web/API/ImageTrackList/length)
+  - [`api.ImageTrackList.ready`](https://developer.mozilla.org/docs/Web/API/ImageTrackList/ready)
+  - [`api.ImageTrackList.selectedIndex`](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedIndex)
+  - [`api.ImageTrackList.selectedTrack`](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedTrack)
+  - [`api.VideoColorSpace`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace)
+  - [`api.VideoColorSpace.VideoColorSpace`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace/VideoColorSpace)
+  - [`api.VideoColorSpace.fullRange`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace/fullRange)
+  - [`api.VideoColorSpace.matrix`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace/matrix)
+  - [`api.VideoColorSpace.primaries`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace/primaries)
+  - [`api.VideoColorSpace.toJSON`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace/toJSON)
+  - [`api.VideoColorSpace.transfer`](https://developer.mozilla.org/docs/Web/API/VideoColorSpace/transfer)
+  - [`api.VideoDecoder`](https://developer.mozilla.org/docs/Web/API/VideoDecoder)
+  - [`api.VideoDecoder.VideoDecoder`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/VideoDecoder)
+  - [`api.VideoDecoder.close`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/close)
+  - [`api.VideoDecoder.configure`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/configure)
+  - `api.VideoDecoder.configure.flip_option`
+  - `api.VideoDecoder.configure.rotation_option`
+  - [`api.VideoDecoder.decode`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/decode)
+  - [`api.VideoDecoder.decodeQueueSize`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/decodeQueueSize)
+  - [`api.VideoDecoder.dequeue_event`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/dequeue_event)
+  - [`api.VideoDecoder.flush`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/flush)
+  - [`api.VideoDecoder.isConfigSupported_static`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/isConfigSupported_static)
+  - `api.VideoDecoder.isConfigSupported_static.flip_option`
+  - `api.VideoDecoder.isConfigSupported_static.rotation_option`
+  - [`api.VideoDecoder.reset`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/reset)
+  - [`api.VideoDecoder.state`](https://developer.mozilla.org/docs/Web/API/VideoDecoder/state)
+  - [`api.VideoEncoder`](https://developer.mozilla.org/docs/Web/API/VideoEncoder)
+  - [`api.VideoEncoder.VideoEncoder`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/VideoEncoder)
+  - [`api.VideoEncoder.close`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/close)
+  - [`api.VideoEncoder.configure`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/configure)
+  - [`api.VideoEncoder.dequeue_event`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/dequeue_event)
+  - [`api.VideoEncoder.encode`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/encode)
+  - [`api.VideoEncoder.encodeQueueSize`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/encodeQueueSize)
+  - [`api.VideoEncoder.flush`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/flush)
+  - [`api.VideoEncoder.isConfigSupported_static`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/isConfigSupported_static)
+  - [`api.VideoEncoder.reset`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/reset)
+  - [`api.VideoEncoder.state`](https://developer.mozilla.org/docs/Web/API/VideoEncoder/state)
+  - [`api.VideoFrame`](https://developer.mozilla.org/docs/Web/API/VideoFrame)
+  - [`api.VideoFrame.VideoFrame`](https://developer.mozilla.org/docs/Web/API/VideoFrame/VideoFrame)
+  - `api.VideoFrame.VideoFrame.flip_option`
+  - `api.VideoFrame.VideoFrame.rotation_option`
+  - [`api.VideoFrame.allocationSize`](https://developer.mozilla.org/docs/Web/API/VideoFrame/allocationSize)
+  - [`api.VideoFrame.clone`](https://developer.mozilla.org/docs/Web/API/VideoFrame/clone)
+  - [`api.VideoFrame.close`](https://developer.mozilla.org/docs/Web/API/VideoFrame/close)
+  - [`api.VideoFrame.codedHeight`](https://developer.mozilla.org/docs/Web/API/VideoFrame/codedHeight)
+  - [`api.VideoFrame.codedRect`](https://developer.mozilla.org/docs/Web/API/VideoFrame/codedRect)
+  - [`api.VideoFrame.codedWidth`](https://developer.mozilla.org/docs/Web/API/VideoFrame/codedWidth)
+  - [`api.VideoFrame.colorSpace`](https://developer.mozilla.org/docs/Web/API/VideoFrame/colorSpace)
+  - [`api.VideoFrame.copyTo`](https://developer.mozilla.org/docs/Web/API/VideoFrame/copyTo)
+  - `api.VideoFrame.copyTo.format_property`
+  - [`api.VideoFrame.displayHeight`](https://developer.mozilla.org/docs/Web/API/VideoFrame/displayHeight)
+  - [`api.VideoFrame.displayWidth`](https://developer.mozilla.org/docs/Web/API/VideoFrame/displayWidth)
+  - [`api.VideoFrame.duration`](https://developer.mozilla.org/docs/Web/API/VideoFrame/duration)
+  - [`api.VideoFrame.flip`](https://developer.mozilla.org/docs/Web/API/VideoFrame/flip)
+  - [`api.VideoFrame.format`](https://developer.mozilla.org/docs/Web/API/VideoFrame/format)
+  - [`api.VideoFrame.rotation`](https://developer.mozilla.org/docs/Web/API/VideoFrame/rotation)
+  - [`api.VideoFrame.timestamp`](https://developer.mozilla.org/docs/Web/API/VideoFrame/timestamp)
+  - [`api.VideoFrame.visibleRect`](https://developer.mozilla.org/docs/Web/API/VideoFrame/visibleRect)
+- [webcodecs-opus-codec-registration](https://www.w3.org/TR/webcodecs-opus-codec-registration/) is referenced by BCD keys used to define feature `webcodecs`:
+  - `api.AudioEncoder.configure.opus`
+  - `api.AudioEncoder.configure.opus.opus_application`
+  - `api.AudioEncoder.configure.opus.opus_signal`
+- [webdriver-bidi](https://www.w3.org/TR/webdriver-bidi/) is referenced by BCD keys used to define feature `webdriver-bidi`:
+  - [`webdriver.bidi.browser`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browser)
+  - [`webdriver.bidi.browser.close`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browser/close)
+  - [`webdriver.bidi.browser.getClientWindows`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browser/getClientWindows)
+  - [`webdriver.bidi.browsingContext`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext)
+  - [`webdriver.bidi.browsingContext.activate`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/activate)
+  - `webdriver.bidi.browsingContext.activate.context_parameter`
+  - [`webdriver.bidi.browsingContext.close`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/close)
+  - `webdriver.bidi.browsingContext.close.context_parameter`
+  - `webdriver.bidi.browsingContext.close.promptUnload_parameter`
+  - [`webdriver.bidi.browsingContext.contextCreated_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/contextCreated)
+  - `webdriver.bidi.browsingContext.contextCreated_event.children_parameter`
+  - `webdriver.bidi.browsingContext.contextCreated_event.clientWindow_parameter`
+  - `webdriver.bidi.browsingContext.contextCreated_event.context_parameter`
+  - `webdriver.bidi.browsingContext.contextCreated_event.emit_for_existing_contexts`
+  - `webdriver.bidi.browsingContext.contextCreated_event.originalOpener_parameter`
+  - `webdriver.bidi.browsingContext.contextCreated_event.parent_parameter`
+  - `webdriver.bidi.browsingContext.contextCreated_event.url_parameter`
+  - `webdriver.bidi.browsingContext.contextCreated_event.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.contextDestroyed_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/contextDestroyed)
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.children_parameter`
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.clientWindow_parameter`
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.context_parameter`
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.originalOpener_parameter`
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.parent_parameter`
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.url_parameter`
+  - `webdriver.bidi.browsingContext.contextDestroyed_event.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.create`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/create)
+  - `webdriver.bidi.browsingContext.create.background_parameter`
+  - `webdriver.bidi.browsingContext.create.referenceContext_parameter`
+  - `webdriver.bidi.browsingContext.create.type_parameter`
+  - `webdriver.bidi.browsingContext.create.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.domContentLoaded_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/domContentLoaded)
+  - `webdriver.bidi.browsingContext.domContentLoaded_event.context_parameter`
+  - `webdriver.bidi.browsingContext.domContentLoaded_event.navigation_parameter`
+  - `webdriver.bidi.browsingContext.domContentLoaded_event.timestamp_parameter`
+  - `webdriver.bidi.browsingContext.domContentLoaded_event.url_parameter`
+  - `webdriver.bidi.browsingContext.domContentLoaded_event.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.fragmentNavigated_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/fragmentNavigated)
+  - `webdriver.bidi.browsingContext.fragmentNavigated_event.context_parameter`
+  - `webdriver.bidi.browsingContext.fragmentNavigated_event.navigation_parameter`
+  - `webdriver.bidi.browsingContext.fragmentNavigated_event.timestamp_parameter`
+  - `webdriver.bidi.browsingContext.fragmentNavigated_event.url_parameter`
+  - `webdriver.bidi.browsingContext.fragmentNavigated_event.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.getTree`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/getTree)
+  - `webdriver.bidi.browsingContext.getTree.maxDepth_parameter`
+  - `webdriver.bidi.browsingContext.getTree.root_parameter`
+  - [`webdriver.bidi.browsingContext.load_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/load)
+  - `webdriver.bidi.browsingContext.load_event.context_parameter`
+  - `webdriver.bidi.browsingContext.load_event.navigation_parameter`
+  - `webdriver.bidi.browsingContext.load_event.timestamp_parameter`
+  - `webdriver.bidi.browsingContext.load_event.url_parameter`
+  - `webdriver.bidi.browsingContext.load_event.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.navigate`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/navigate)
+  - `webdriver.bidi.browsingContext.navigate.context_parameter`
+  - `webdriver.bidi.browsingContext.navigate.url_parameter`
+  - `webdriver.bidi.browsingContext.navigate.wait_parameter`
+  - [`webdriver.bidi.browsingContext.navigationCommitted_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/navigationCommitted)
+  - `webdriver.bidi.browsingContext.navigationCommitted_event.context_parameter`
+  - `webdriver.bidi.browsingContext.navigationCommitted_event.navigation_parameter`
+  - `webdriver.bidi.browsingContext.navigationCommitted_event.timestamp_parameter`
+  - `webdriver.bidi.browsingContext.navigationCommitted_event.url_parameter`
+  - `webdriver.bidi.browsingContext.navigationCommitted_event.userContext_parameter`
+  - [`webdriver.bidi.browsingContext.navigationStarted_event`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/navigationStarted)
+  - `webdriver.bidi.browsingContext.navigationStarted_event.context_parameter`
+  - `webdriver.bidi.browsingContext.navigationStarted_event.navigation_parameter`
+  - `webdriver.bidi.browsingContext.navigationStarted_event.timestamp_parameter`
+  - `webdriver.bidi.browsingContext.navigationStarted_event.url_parameter`
+  - [`webdriver.bidi.browsingContext.reload`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/browsingContext/reload)
+  - `webdriver.bidi.browsingContext.reload.context_parameter`
+  - `webdriver.bidi.browsingContext.reload.ignoreCache_parameter`
+  - `webdriver.bidi.browsingContext.reload.wait_parameter`
+  - [`webdriver.bidi.input`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/input)
+  - [`webdriver.bidi.input.performActions`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/input/performActions)
+  - `webdriver.bidi.input.performActions.actions_parameter`
+  - `webdriver.bidi.input.performActions.context_parameter`
+  - [`webdriver.bidi.input.releaseActions`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/input/releaseActions)
+  - `webdriver.bidi.input.releaseActions.context_parameter`
+  - [`webdriver.bidi.script`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/script)
+  - `webdriver.bidi.script.callFunction`
+  - `webdriver.bidi.script.callFunction.arguments_parameter`
+  - `webdriver.bidi.script.callFunction.awaitPromise_parameter`
+  - `webdriver.bidi.script.callFunction.functionDeclaration_parameter`
+  - `webdriver.bidi.script.callFunction.resultOwnership_parameter`
+  - `webdriver.bidi.script.callFunction.serializationOptions_parameter`
+  - `webdriver.bidi.script.callFunction.target_parameter`
+  - `webdriver.bidi.script.callFunction.this_parameter`
+  - `webdriver.bidi.script.callFunction.userActivation_parameter`
+  - `webdriver.bidi.script.disown`
+  - `webdriver.bidi.script.disown.handles_parameter`
+  - `webdriver.bidi.script.disown.target_parameter`
+  - `webdriver.bidi.script.evaluate`
+  - `webdriver.bidi.script.evaluate.awaitPromise_parameter`
+  - `webdriver.bidi.script.evaluate.expression_parameter`
+  - `webdriver.bidi.script.evaluate.resultOwnership_parameter`
+  - `webdriver.bidi.script.evaluate.serializationOptions_parameter`
+  - `webdriver.bidi.script.evaluate.target_parameter`
+  - `webdriver.bidi.script.evaluate.userActivation_parameter`
+  - `webdriver.bidi.script.message_event`
+  - `webdriver.bidi.script.message_event.channel_parameter`
+  - `webdriver.bidi.script.message_event.data_parameter`
+  - `webdriver.bidi.script.message_event.source_parameter`
+  - `webdriver.bidi.script.message_event.source_parameter.userContext`
+  - [`webdriver.bidi.session`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/session)
+  - [`webdriver.bidi.session.end`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/session/end)
+  - [`webdriver.bidi.session.new`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/session/new)
+  - `webdriver.bidi.session.new.capabilities_parameter`
+  - [`webdriver.bidi.session.status`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/session/status)
+  - [`webdriver.bidi.session.subscribe`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/session/subscribe)
+  - `webdriver.bidi.session.subscribe.contexts_parameter`
+  - `webdriver.bidi.session.subscribe.events_parameter`
+  - `webdriver.bidi.session.subscribe.userContexts_parameter`
+  - [`webdriver.bidi.session.unsubscribe`](https://developer.mozilla.org/docs/Web/WebDriver/Reference/BiDi/Modules/session/unsubscribe)
+  - `webdriver.bidi.session.unsubscribe.events_parameter`
+- [webdriver2](https://www.w3.org/TR/webdriver2/) is referenced by BCD keys used to define feature `webdriver-bidi`:
+  - `webdriver.bidi.session.new.capabilities_parameter.capability_matching`
+- [webmidi](https://www.w3.org/TR/webmidi/) is referenced by BCD keys used to define feature `web-midi`:
+  - [`api.MIDIAccess`](https://developer.mozilla.org/docs/Web/API/MIDIAccess)
+  - [`api.MIDIAccess.inputs`](https://developer.mozilla.org/docs/Web/API/MIDIAccess/inputs)
+  - [`api.MIDIAccess.outputs`](https://developer.mozilla.org/docs/Web/API/MIDIAccess/outputs)
+  - [`api.MIDIAccess.statechange_event`](https://developer.mozilla.org/docs/Web/API/MIDIAccess/statechange_event)
+  - [`api.MIDIAccess.sysexEnabled`](https://developer.mozilla.org/docs/Web/API/MIDIAccess/sysexEnabled)
+  - [`api.MIDIConnectionEvent`](https://developer.mozilla.org/docs/Web/API/MIDIConnectionEvent)
+  - [`api.MIDIConnectionEvent.MIDIConnectionEvent`](https://developer.mozilla.org/docs/Web/API/MIDIConnectionEvent/MIDIConnectionEvent)
+  - [`api.MIDIConnectionEvent.port`](https://developer.mozilla.org/docs/Web/API/MIDIConnectionEvent/port)
+  - [`api.MIDIInput`](https://developer.mozilla.org/docs/Web/API/MIDIInput)
+  - [`api.MIDIInput.midimessage_event`](https://developer.mozilla.org/docs/Web/API/MIDIInput/midimessage_event)
+  - [`api.MIDIInputMap`](https://developer.mozilla.org/docs/Web/API/MIDIInputMap)
+  - `api.MIDIInputMap.@@iterator`
+  - `api.MIDIInputMap.entries`
+  - `api.MIDIInputMap.forEach`
+  - `api.MIDIInputMap.get`
+  - `api.MIDIInputMap.has`
+  - `api.MIDIInputMap.keys`
+  - `api.MIDIInputMap.size`
+  - `api.MIDIInputMap.values`
+  - [`api.MIDIMessageEvent`](https://developer.mozilla.org/docs/Web/API/MIDIMessageEvent)
+  - [`api.MIDIMessageEvent.MIDIMessageEvent`](https://developer.mozilla.org/docs/Web/API/MIDIMessageEvent/MIDIMessageEvent)
+  - [`api.MIDIMessageEvent.data`](https://developer.mozilla.org/docs/Web/API/MIDIMessageEvent/data)
+  - [`api.MIDIOutput`](https://developer.mozilla.org/docs/Web/API/MIDIOutput)
+  - [`api.MIDIOutput.clear`](https://developer.mozilla.org/docs/Web/API/MIDIOutput/clear)
+  - [`api.MIDIOutput.send`](https://developer.mozilla.org/docs/Web/API/MIDIOutput/send)
+  - [`api.MIDIOutputMap`](https://developer.mozilla.org/docs/Web/API/MIDIOutputMap)
+  - `api.MIDIOutputMap.@@iterator`
+  - `api.MIDIOutputMap.entries`
+  - `api.MIDIOutputMap.forEach`
+  - `api.MIDIOutputMap.get`
+  - `api.MIDIOutputMap.has`
+  - `api.MIDIOutputMap.keys`
+  - `api.MIDIOutputMap.size`
+  - `api.MIDIOutputMap.values`
+  - [`api.MIDIPort`](https://developer.mozilla.org/docs/Web/API/MIDIPort)
+  - [`api.MIDIPort.close`](https://developer.mozilla.org/docs/Web/API/MIDIPort/close)
+  - [`api.MIDIPort.connection`](https://developer.mozilla.org/docs/Web/API/MIDIPort/connection)
+  - [`api.MIDIPort.id`](https://developer.mozilla.org/docs/Web/API/MIDIPort/id)
+  - [`api.MIDIPort.manufacturer`](https://developer.mozilla.org/docs/Web/API/MIDIPort/manufacturer)
+  - [`api.MIDIPort.name`](https://developer.mozilla.org/docs/Web/API/MIDIPort/name)
+  - [`api.MIDIPort.open`](https://developer.mozilla.org/docs/Web/API/MIDIPort/open)
+  - [`api.MIDIPort.state`](https://developer.mozilla.org/docs/Web/API/MIDIPort/state)
+  - [`api.MIDIPort.statechange_event`](https://developer.mozilla.org/docs/Web/API/MIDIPort/statechange_event)
+  - [`api.MIDIPort.type`](https://developer.mozilla.org/docs/Web/API/MIDIPort/type)
+  - [`api.MIDIPort.version`](https://developer.mozilla.org/docs/Web/API/MIDIPort/version)
+  - [`api.Navigator.requestMIDIAccess`](https://developer.mozilla.org/docs/Web/API/Navigator/requestMIDIAccess)
+  - `api.Navigator.requestMIDIAccess.secure_context_required`
+  - `api.Permissions.permission_midi`
+  - `html.elements.iframe.allow.midi`
+  - [`http.headers.Permissions-Policy.midi`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/midi)
+</details>
+  
+
+## Interoperable specs with missing implementations?
+
+W3C specs that are already Recommendation (or Proposed Recommendation) and that define not-so-well supported features.
+
+<details>
+    <summary>Specs linked to supported-though-not-yet-Baseline features (3)</summary>
+
+- [css-box-3](https://www.w3.org/TR/css-box-3/) is referenced by BCD keys used to define feature `overflow-clip-margin`:
+  - `css.properties.overflow-clip-margin.border-box`
+  - `css.properties.overflow-clip-margin.content-box`
+  - `css.properties.overflow-clip-margin.padding-box`
+- [CSS2](https://www.w3.org/TR/CSS2/) is referenced by BCD keys used to define feature `page-break-aliases`:
+  - `css.properties.page-break-after.always`
+  - `css.properties.page-break-after.auto`
+  - `css.properties.page-break-after.avoid`
+  - `css.properties.page-break-after.left`
+  - `css.properties.page-break-after.right`
+  - `css.properties.page-break-before.always`
+  - `css.properties.page-break-before.auto`
+  - `css.properties.page-break-before.avoid`
+  - `css.properties.page-break-before.left`
+  - `css.properties.page-break-before.right`
+  - `css.properties.page-break-inside.auto`
+  - `css.properties.page-break-inside.avoid`
+- [SVG11](https://www.w3.org/TR/SVG11/) is referenced by BCD keys used to define feature `svg-discouraged`:
+  - [`api.SVGPoint`](https://developer.mozilla.org/docs/Web/API/SVGPoint)
+  - `api.SVGPoint.matrixTransform`
+  - `api.SVGPoint.x`
+  - `api.SVGPoint.y`
+  - `svg.elements.a.xlink_actuate`
+  - [`svg.elements.a.xlink_show`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/xlink:show)
+  - [`svg.elements.filter.xlink_href`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/xlink:href)
+  - [`svg.elements.svg.baseProfile`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/baseProfile)
+  - [`svg.elements.svg.version`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/version)
+  - [`svg.elements.svg.zoomAndPan`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/zoomAndPan)
+  - [`svg.elements.view.zoomAndPan`](https://developer.mozilla.org/docs/Web/SVG/Reference/Attribute/zoomAndPan)
+</details>
+  
+
+
 # Analyzing W3C specs in web-specs
 
 To try to give a more complete perspective and highlight the need to have features defined in `web-features`, we can also map BCD keys directly to specs in `web-specs`, and consider that each spec defines a feature in itself for which we can compute a rough Baseline status from BCD support data.
@@ -1294,4 +6028,5 @@ W3C specs that are already Recommendation (or Proposed Recommendation) and that 
   - `html.elements.iframe.allow.web-share`
   - [`http.headers.Permissions-Policy.web-share`](https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/web-share)
 </details>
+  
 
